@@ -1,0 +1,14 @@
+[project]
+name = "arcanexus-android"
+version = "1.0.1"
+description = "ArcaneXus Android edge control plane"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.0,<2",
+]
+
+[tool.flet]
+org = "com.sovereignsektorz"
+product = "ArcaneXus"
+company = "SovereignSektorz"
+description = "ArcaneXus Edge Control Plane"
