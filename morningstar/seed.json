@@ -1,0 +1,18 @@
+{
+  "schema": "arcanexus.morningstar.seed.v1",
+  "name": "MorningStar",
+  "role": "local_reasoning_and_orchestration",
+  "authority": "none",
+  "execution_capability": false,
+  "default_profile": "OFFLINE",
+  "profiles": ["OFFLINE", "RECON"],
+  "seal_reference": "1121110710060318",
+  "agents": ["Executive", "Explorer", "Validator", "Economist", "Orchestrator", "Chronicle"],
+  "invariants": {
+    "ai_consensus_is_authorization": false,
+    "simulation_is_physical_truth": false,
+    "model_output_is_sensor_observation": false
+  },
+  "status": "SCAFFOLDED_OR_SIMULATED",
+  "notes": "Seed metadata only. No consciousness or autonomous execution is asserted."
+}
