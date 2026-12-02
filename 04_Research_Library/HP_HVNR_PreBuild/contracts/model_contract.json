@@ -1,0 +1,24 @@
+{
+  "schema": "anx.hp-hvnr.model-contract.v1",
+  "model_id": "HP-HVNR",
+  "source_spec": "SPEC-ANX-UNIFIED-THEORY-SIM-2026",
+  "source_date": "2026-10-22",
+  "license_boundary": "Adapter only. Do not copy, modify, or redistribute protected engine equations or source. Invoke only an explicitly licensed engine.",
+  "status": "SCAFFOLDED_NOT_SIMULATED",
+  "evidence_class": "SIMULATION",
+  "reported_reference_values": {
+    "flow_rate_l_s": {"value": 255.0, "unit": "L/s", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "net_head_m": {"value": 3.4832, "unit": "m", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "circulation_m2_s": {"value": 4.7242, "unit": "m^2/s", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "cavitation_number": {"value": 2.3283, "unit": "1", "reported_guard_minimum": 0.25, "status": "SPEC_REPORTED_UNVERIFIED"},
+    "shaft_power_kw": {"value": 7.5812, "unit": "kW", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "efficiency_fraction": {"value": 0.8403, "unit": "1", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "torque_nm": {"value": 64.581, "unit": "N*m", "reported_limit": 450.0, "status": "SPEC_REPORTED_UNVERIFIED"},
+    "waste_heat_input_w": {"value": 1890.79, "unit": "W", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "recovered_heat_w": {"value": 1575.36, "unit": "W", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "reservoir_equilibrium_c": {"value": 48.475, "unit": "degC", "status": "SPEC_REPORTED_UNVERIFIED"},
+    "cradle_outlet_c": {"value": 37.101, "unit": "degC", "status": "SPEC_REPORTED_UNVERIFIED"}
+  },
+  "required_engine_outputs": ["flow_rate_l_s", "net_head_m", "circulation_m2_s", "cavitation_number", "shaft_power_kw", "efficiency_fraction", "torque_nm", "waste_heat_input_w", "recovered_heat_w", "reservoir_equilibrium_c", "cradle_outlet_c"],
+  "safety_invariants": {"hardware_actuation": false, "potel_minting": false, "production_ledger_write": false, "sensor_observation_claim": false, "torque_limit_nm": 450.0, "cavitation_number_minimum": 0.25}
+}
