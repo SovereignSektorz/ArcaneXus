@@ -1,0 +1,16 @@
+name: arx_audit CI
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+    branches: [main]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m py_compile $(find arx_audit -name "*.py" ! -path "*/__pycache__/*")
+      - run: python -m unittest discover -s arx_audit/tests -v
