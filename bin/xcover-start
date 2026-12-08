@@ -1,0 +1,15 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+mkdir -p "$HOME/ArcaneXus/logs"
+
+if command -v termux-wake-lock >/dev/null 2>&1; then
+    termux-wake-lock 2>/dev/null || true
+fi
+
+# SSH intentionally not started: remote shell access requires explicit authorization.
+
+if [ -n "${TMUX:-}" ]; then
+    exec zsh
+else
+    exec tmux new-session -A -s ArcaneXus
+fi

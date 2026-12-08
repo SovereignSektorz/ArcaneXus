@@ -1,0 +1,61 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -u
+
+ROOT="$HOME/ArcaneXus"
+STAMP="$(date +%Y%m%d-%H%M%S)"
+OUT="$ROOT/audit/health-$STAMP.txt"
+mkdir -p "$ROOT/audit"
+
+{
+    echo "ArcaneXus XCover Health Report"
+    echo "Identity: SOV-MS-001"
+    echo "State: OMNISCOPED"
+    echo "Generated: $(date -Iseconds)"
+    echo
+    echo "=== SYSTEM ==="
+    uname -a
+    getprop ro.product.manufacturer
+    getprop ro.product.model
+    getprop ro.build.version.release
+    echo
+    echo "=== STORAGE ==="
+    df -h
+    echo
+    echo "=== MEMORY ==="
+    if command -v free >/dev/null 2>&1; then
+        free -h
+    else
+        cat /proc/meminfo | head -n 15
+    fi
+    echo
+    echo "=== LOAD ==="
+    uptime
+    echo
+    echo "=== NETWORK ==="
+    ip -brief addr 2>/dev/null || ip addr 2>/dev/null || true
+    echo
+    echo "=== LISTENING PORTS ==="
+    ss -tulpn 2>/dev/null || true
+    echo
+    echo "=== TERMUX PACKAGES ==="
+    pkg list-installed 2>/dev/null || true
+    echo
+    echo "=== PROOT DISTRIBUTIONS ==="
+    proot-distro list 2>/dev/null || true
+    echo
+    echo "=== ARCANEXUS TREE ==="
+    find "$ROOT" -maxdepth 2 -type d 2>/dev/null | sort
+    echo
+    echo "=== COMMAND VERIFICATION ==="
+    for cmd in bash zsh git python node ssh sshd tmux curl jq rg clang make proot-distro; do
+        if command -v "$cmd" >/dev/null 2>&1; then
+            printf "%-16s PASS  %s\n" "$cmd" "$(command -v "$cmd")"
+        else
+            printf "%-16s FAIL\n" "$cmd"
+        fi
+    done
+} > "$OUT"
+
+cat "$OUT"
+echo
+echo "Saved: $OUT"

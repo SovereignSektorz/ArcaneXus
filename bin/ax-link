@@ -1,0 +1,81 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# ArcaneXus Remote Link Menu - Termux
+set -u
+
+BASE="$HOME/ArcaneXus"
+PIDFILE="$BASE/.remote-link.pid"
+LOGFILE="$BASE/.remote-link.log"
+REMOTE_PACKAGE="@wonderwhy-er/desktop-commander@latest"
+
+start_link() {
+  if [ -f "$PIDFILE" ]; then
+    oldpid="$(cat "$PIDFILE" 2>/dev/null || true)"
+    if [ -n "$oldpid" ] && kill -0 "$oldpid" 2>/dev/null; then
+      echo "Managed connection already running (PID $oldpid)."
+      return
+    fi
+    rm -f "$PIDFILE"
+  fi
+
+  echo "Starting Desktop Commander Remote..."
+  echo "The first run may display a verification link and code."
+  echo "Verify only when the browser code exactly matches Termux."
+  setsid npx -y "$REMOTE_PACKAGE" remote >>"$LOGFILE" 2>&1 &
+  pid=$!
+  printf '%s\n' "$pid" > "$PIDFILE"
+  sleep 2
+  if kill -0 "$pid" 2>/dev/null; then
+    echo "Started. PID: $pid"
+    echo "Log: $LOGFILE"
+  else
+    rm -f "$PIDFILE"
+    echo "Startup exited. Recent log:"
+    tail -n 25 "$LOGFILE" 2>/dev/null || true
+  fi
+}
+
+stop_link() {
+  if [ ! -f "$PIDFILE" ]; then
+    echo "No connection started by this menu is recorded."
+    echo "If a different Termux session started Remote, stop it in that session."
+    return
+  fi
+  pid="$(cat "$PIDFILE" 2>/dev/null || true)"
+  if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then
+    echo "Stopping managed Remote connection (process group $pid)..."
+    kill -TERM -- "-$pid" 2>/dev/null || kill -TERM "$pid" 2>/dev/null || true
+    sleep 1
+    kill -KILL -- "-$pid" 2>/dev/null || true
+  fi
+  rm -f "$PIDFILE"
+  echo "Stop request sent. Check device list to confirm it is offline."
+}
+
+status_link() {
+  if [ -f "$PIDFILE" ]; then
+    pid="$(cat "$PIDFILE" 2>/dev/null || true)"
+    if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then
+      echo "Managed connection process is running (PID $pid)."
+      return
+    fi
+    rm -f "$PIDFILE"
+  fi
+  echo "No managed connection is running."
+}
+
+while true; do
+  printf '\n=== ArcaneXus Remote Link ===\n'
+  printf '1) Start phone connection\n'
+  printf '2) Stop phone connection\n'
+  printf '3) Check connection status\n'
+  printf '4) Exit menu\n'
+  printf 'Select: '
+  IFS= read -r choice || exit 0
+  case "$choice" in
+    1) start_link ;;
+    2) stop_link ;;
+    3) status_link ;;
+    4) echo "Menu closed."; exit 0 ;;
+    *) echo "Invalid selection." ;;
+  esac
+done

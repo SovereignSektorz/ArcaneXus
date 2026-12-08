@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+<title>MorningStar AI</title>
+<style>
+:root{--bg:#0b0d12;--surf:#131722;--card:#1a2030;--bd:#263046;--txt:#eef2ff;--mut:#8b98b8;--acc:#5b8cff;--acc2:#9b6dff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-system,sans-serif;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100%}
+header{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--surf);border-bottom:1px solid var(--bd)}
+.ibtn{background:var(--card);color:var(--txt);border:1px solid var(--bd);border-radius:10px;padding:7px 11px;font-size:14px;cursor:pointer}
+.ibtn.on{border-color:var(--acc);background:rgba(91,140,255,.18);color:#cfe0ff}
+select{flex:1;min-width:0;background:var(--card);color:var(--txt);border:1px solid var(--bd);border-radius:10px;padding:7px 9px;font-size:13px}
+#dot{width:9px;height:9px;border-radius:50%;background:#ef4444;flex-shrink:0}
+#dot.ok{background:#22c55e}
+#chat{flex:1;overflow-y:auto;padding:14px 12px 18px;display:flex;flex-direction:column;gap:12px}
+.empty{margin:auto;text-align:center;max-width:300px;color:var(--mut)}
+.empty h2{margin:0 0 6px;font-size:22px;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.msg{max-width:88%;padding:11px 14px;border-radius:16px;word-wrap:break-word;white-space:pre-wrap}
+.msg.user{align-self:flex-end;background:linear-gradient(135deg,#2b58d9,#6546d6);color:#fff;border-bottom-right-radius:4px}
+.msg.assistant{align-self:flex-start;background:var(--surf);border:1px solid var(--bd);border-bottom-left-radius:4px;max-width:96%}
+.msg pre{background:#090b10;border:1px solid var(--bd);border-radius:10px;padding:10px;overflow-x:auto;position:relative;white-space:pre;font:12.5px/1.4 monospace}
+.cp{position:absolute;top:6px;right:6px;background:var(--card);color:var(--txt);border:1px solid var(--bd);border-radius:6px;padding:2px 7px;font-size:11px}
+.mact{display:flex;gap:8px;margin-top:6px}
+.mact button{background:none;border:none;color:var(--mut);font-size:12px;padding:2px 4px}
+footer{padding:8px 10px 10px;background:var(--surf);border-top:1px solid var(--bd)}
+.bar{display:flex;align-items:flex-end;gap:7px;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:6px 8px}
+textarea{flex:1;background:none;border:none;color:var(--txt);font:15px/1.4 system-ui;resize:none;max-height:120px;outline:none;padding:4px}
+.send{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:12px;padding:8px 13px;font-weight:600}
+.send.stop{background:#dc2626}
+#drawer{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:20}
+#drawer.open{display:flex}
+.dpanel{width:78%;max-width:300px;background:var(--surf);height:100%;padding:14px;display:flex;flex-direction:column;gap:10px;border-right:1px solid var(--bd)}
+.clist{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:6px}
+.citem{display:flex;align-items:center;justify-content:space-between;background:var(--card);padding:9px 10px;border-radius:10px;font-size:13px}
+.citem span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+  <button class="ibtn" onclick="toggleDrawer(true)">☰</button>
+  <span id="dot" title="Backend status"></span>
+  <select id="model"></select>
+  <button id="cbtn" class="ibtn" onclick="toggleCouncil()">6-Core</button>
+  <button id="tbtn" class="ibtn" onclick="toggleTTS()">🔊</button>
+</header>
+<main id="chat">
+  <div class="empty" id="empty">
+    <h2>MorningStar AI</h2>
+    <div>1121 ROOT • Local Sovereign Node</div>
+  </div>
+</main>
+<footer>
+  <div class="bar">
+    <button class="ibtn" onclick="attachFile()">📎</button>
+    <button class="ibtn" onclick="voiceIn()">🎤</button>
+    <textarea id="inp" rows="1" placeholder="Ask MorningStar..."></textarea>
+    <button id="sbtn" class="send" onclick="sendOrStop()">Send</button>
+  </div>
+</footer>
+</div>
+<div id="drawer" onclick="if(event.target===this)toggleDrawer(false)">
+  <div class="dpanel">
+    <button class="send" onclick="newChat()">+ New Chat</button>
+    <div class="clist" id="clist"></div>
+  </div>
+</div>
+<script>
+const API="http://127.0.0.1:1121";
+const OLLAMA="http://127.0.0.1:11434";
+let chatId=null, msgs=[], council=false, tts=false, ctrl=null, backendOk=false;
+
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function renderMd(t){
+  const parts=t.split(/```([\s\S]*?)```/g);
+  return parts.map((p,i)=>{
+    if(i%2===1){
+      const code=p.replace(/^[a-zA-Z0-9_-]*\n/,'');
+      const id="c"+Math.random().toString(36).slice(2,8);
+      return `<pre><button class="cp" onclick="cp('${id}')">Copy</button><code id="${id}">${esc(code)}</code></pre>`;
+    }
+    return esc(p).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>');
+  }).join('');
+}
+function cp(id){
+  const txt=document.getElementById(id)?.innerText||"";
+  if(window.ArcaneXusBridge) ArcaneXusBridge.copyText(txt);
+  else navigator.clipboard?.writeText(txt);
+}
+function addMsg(role,text){
+  document.getElementById("empty")?.remove();
+  const d=document.createElement("div");
+  d.className="msg "+role;
+  d.innerHTML=role==="user"?esc(text):renderMd(text);
+  if(role==="assistant"){
+    const a=document.createElement("div");
+    a.className="mact";
+    a.innerHTML=`<button onclick="copyRaw(this)">Copy</button>`;
+    d.appendChild(a);
+  }
+  const c=document.getElementById("chat");
+  c.appendChild(d);
+  c.scrollTop=c.scrollHeight;
+  return d;
+}
+function copyRaw(btn){
+  const t=btn.closest(".msg").innerText.replace(/Copy$/,'').trim();
+  if(window.ArcaneXusBridge) ArcaneXusBridge.copyText(t);
+  else navigator.clipboard?.writeText(t);
+}
+async function init(){
+  const sel=document.getElementById("model");
+  try{
+    const r=await fetch(API+"/api/health");
+    const j=await r.json();
+    backendOk=true;
+    document.getElementById("dot").className=j.ollama?"ok":"";
+    (j.models.length?j.models:["morningstar:latest","qwen2.5:0.5b"]).forEach(m=>{
+      const o=document.createElement("option");o.value=o.textContent=m;sel.appendChild(o);
+    });
+    loadChats();
+  }catch{
+    try{
+      const r=await fetch(OLLAMA+"/api/tags");
+      const j=await r.json();
+      document.getElementById("dot").className="ok";
+      (j.models||[]).forEach(m=>{
+        const o=document.createElement("option");o.value=o.textContent=m.name;sel.appendChild(o);
+      });
+    }catch{
+      ["morningstar:latest","qwen2.5:0.5b"].forEach(m=>{
+        const o=document.createElement("option");o.value=o.textContent=m;sel.appendChild(o);
+      });
+    }
+  }
+}
+async function loadChats(){
+  if(!backendOk) return;
+  const r=await fetch(API+"/api/chats");
+  const list=await r.json();
+  const el=document.getElementById("clist");
+  el.innerHTML="";
+  list.forEach(c=>{
+    const row=document.createElement("div");row.className="citem";
+    row.innerHTML=`<span onclick="openChat('${c.id}')">${esc(c.title)}</span><button class="ibtn" onclick="delChat('${c.id}')">✕</button>`;
+    el.appendChild(row);
+  });
+}
+async function openChat(id){
+  toggleDrawer(false);
+  const r=await fetch(API+"/api/chats/"+id);
+  const rows=await r.json();
+  chatId=id; msgs=rows.map(x=>({role:x.role,content:x.content}));
+  const c=document.getElementById("chat"); c.innerHTML="";
+  msgs.forEach(m=>addMsg(m.role,m.content));
+}
+async function delChat(id){
+  await fetch(API+"/api/chats/"+id,{method:"DELETE"});
+  if(chatId===id) newChat();
+  loadChats();
+}
+function newChat(){
+  chatId=null; msgs=[];
+  document.getElementById("chat").innerHTML=`<div class="empty" id="empty"><h2>MorningStar AI</h2><div>1121 ROOT • Local Sovereign Node</div></div>`;
+  toggleDrawer(false);
+}
+function toggleDrawer(v){document.getElementById("drawer").classList.toggle("open",v)}
+function toggleCouncil(){council=!council;document.getElementById("cbtn").classList.toggle("on",council)}
+function toggleTTS(){tts=!tts;document.getElementById("tbtn").classList.toggle("on",tts);if(!tts&&window.ArcaneXusBridge)ArcaneXusBridge.stopSpeak()}
+function voiceIn(){if(window.ArcaneXusBridge)ArcaneXusBridge.startVoice()}
+function attachFile(){if(window.ArcaneXusBridge)ArcaneXusBridge.pickFile()}
+window.onNativeVoice=t=>{const i=document.getElementById("inp");i.value=(i.value?i.value+" ":"")+t;i.focus()}
+window.onNativeFile=(n,c)=>{const i=document.getElementById("inp");i.value+=`\n[File: ${n}]\n${c.slice(0,4000)}`;i.focus()}
+
+async function sendOrStop(){
+  if(ctrl){ctrl.abort();ctrl=null;setBusy(false);return}
+  const inp=document.getElementById("inp");
+  const prompt=inp.value.trim();
+  if(!prompt) return;
+  inp.value=""; inp.style.height="auto";
+  addMsg("user",prompt);
+  msgs.push({role:"user",content:prompt});
+  const bubble=addMsg("assistant","...");
+  let acc="";
+  ctrl=new AbortController(); setBusy(true);
+  const model=document.getElementById("model").value||"morningstar:latest";
+  try{
+    const url=backendOk?(API+"/api/chat"):(OLLAMA+"/api/chat");
+    const payload=backendOk?{chat_id:chatId,model,council,prompt,messages:msgs}:{model,messages:msgs,stream:true};
+    const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),signal:ctrl.signal});
+    const reader=r.body.getReader(), dec=new TextDecoder();
+    let buf="";
+    while(true){
+      const {value,done}=await reader.read();
+      if(done) break;
+      buf+=dec.decode(value,{stream:true});
+      const lines=buf.split("\n"); buf=lines.pop();
+      for(const ln of lines){
+        if(!ln.trim()) continue;
+        try{
+          const j=JSON.parse(ln);
+          if(j.chat_id) chatId=j.chat_id;
+          const tok=j.token||(j.message&&j.message.content)||"";
+          if(tok){acc+=tok;bubble.innerHTML=renderMd(acc);document.getElementById("chat").scrollTop=1e9}
+        }catch{}
+      }
+    }
+    if(acc){
+      msgs.push({role:"assistant",content:acc});
+      const a=document.createElement("div");a.className="mact";a.innerHTML=`<button onclick="copyRaw(this)">Copy</button>`;
+      bubble.appendChild(a);
+      if(tts&&window.ArcaneXusBridge) ArcaneXusBridge.speak(acc.slice(0,600));
+    }
+    loadChats();
+  }catch(e){
+    if(e.name!=="AbortError") bubble.textContent="Connection error: "+e.message;
+  }finally{ctrl=null;setBusy(false)}
+}
+function setBusy(b){
+  const s=document.getElementById("sbtn");
+  s.textContent=b?"Stop":"Send"; s.classList.toggle("stop",b);
+}
+const inp=document.getElementById("inp");
+inp.addEventListener("input",()=>{inp.style.height="auto";inp.style.height=Math.min(inp.scrollHeight,120)+"px"});
+inp.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendOrStop()}});
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "model": "huihui_ai/qwen3-abliterated:0.6b",
+  "stream": false,
+  "think": false,
+  "options": {
+    "num_ctx": 1024,
+    "num_predict": 48
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "/no_think Answer in one short sentence."
+    },
+    {
+      "role": "user",
+      "content": "Say: ArcaneXus local model online."
+    }
+  ]
+}

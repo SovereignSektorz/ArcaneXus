@@ -1,0 +1,6 @@
+#!/data/data/com.termux/files/usr/bin/bash
+exec proot-distro login debian \
+    --shared-tmp \
+    --bind "$HOME/ArcaneXus:/opt/ArcaneXus" \
+    --bind "$HOME/storage/shared:/mnt/shared" \
+    -- "$@"
