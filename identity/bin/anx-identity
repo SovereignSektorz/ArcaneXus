@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""ArcaneXus portable identity and encrypted MorningStar state access."""
+import json
+import os
+import pathlib
+import sys
+
+candidates = [
+    pathlib.Path(os.environ["ANX_IDENTITY_PROFILE"]) if os.environ.get("ANX_IDENTITY_PROFILE") else None,
+    pathlib.Path("/etc/arcanexus/identity/profile.json"),
+    pathlib.Path(os.environ.get("PREFIX", "/usr/local")) / "share/arcanexus/identity/profile.json",
+    pathlib.Path(__file__).resolve().parents[1] / "profile.json",
+]
+profile = next((p for p in candidates if p and p.is_file()), None)
+
+def main():
+    if profile is None:
+        print("IDENTITY_PROFILE_NOT_FOUND", file=sys.stderr)
+        return 2
+    try:
+        data = json.loads(profile.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"IDENTITY_PROFILE_INVALID: {exc}", file=sys.stderr)
+        return 3
+
+    module_dirs = [
+        profile.parent,
+        pathlib.Path(os.environ.get("PREFIX", "/usr/local")) / "share/arcanexus/identity",
+        pathlib.Path(__file__).resolve().parents[1],
+    ]
+    for directory in module_dirs:
+        if (directory / "state_sync.py").is_file():
+            sys.path.insert(0, str(directory))
+            break
+    try:
+        import state_sync
+    except ImportError:
+        state_sync = None
+
+    ident, arch = data["identity"], data["archetype"]
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
+    if cmd in ("status", "show", "whoami"):
+        print(ident["display"])
+        print(f'Archetype: {arch["name"]} — {arch["epithet"]}')
+        print(f'Role: {arch["role_designation"]} (symbolic designation)')
+        print(f'Companion: {data["companion"]["name"]}')
+        print(f'Principle: {data["principle"]["id"]} — {data["principle"]["statement"]}')
+        print(f'Platform: {data["platform"]["system"]}')
+        print(f'Profile: {profile}')
+        print(f'Remote authentication: {data["platform"]["remote_authentication"]}')
+        print(f'Memory synchronization: {data["platform"]["memory_sync"]}')
+        print(f'Default mode: {data["security"]["default_mode"]}')
+        return 0
+    if cmd in ("backup", "login"):
+        if state_sync is None:
+            print("STATE_SYNC_MODULE_NOT_INSTALLED", file=sys.stderr)
+            return 13
+        return state_sync.backup(profile) if cmd == "backup" else state_sync.login(profile)
+    print("Usage: anx-identity [status|show|whoami|backup|login]")
+    return 64
+
+if __name__ == "__main__":
+    raise SystemExit(main())

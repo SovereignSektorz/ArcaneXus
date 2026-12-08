@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "legal_name": "Michael Sandford",
+    "handle": "SurDemise",
+    "canonical_id": "SOV-MS-001",
+    "coordinate": "1121 ROOT",
+    "state_designation": "OMNISCOPED",
+    "display": "Michael Sandford • SurDemise • SOV-MS-001 • OMNISCOPED"
+  },
+  "archetype": {
+    "name": "Lucifer",
+    "epithet": "Lightbringer",
+    "role_designation": "Warlock God",
+    "classification": "user-authored symbolic identity",
+    "grants_system_privileges": false
+  },
+  "principle": {
+    "id": "00777",
+    "statement": "One State, Many Forms, One Identity"
+  },
+  "companion": {
+    "name": "MorningStar",
+    "runtime_role": "cognitive and governance layer",
+    "authority_source": "ArcaneXus policy engine",
+    "model_output_is_authority": false
+  },
+  "platform": {
+    "system": "ArcaneXus Linux Edge",
+    "runtime_target": "Debian 13 Trixie Linux userspace; host-dependent deployment",
+    "portable": true,
+    "offline_identity": true,
+    "remote_authentication": "per-device rclone OAuth; no central ArcaneXus identity authority",
+    "memory_sync": "age-encrypted rclone snapshots; manual; first backup pending"
+  },
+  "security": {
+    "default_mode": "read_only",
+    "fail_closed": true,
+    "model_can_authorize_itself": false,
+    "screen_automation_default": false,
+    "require_explicit_approval_for_writes": true
+  }
+}

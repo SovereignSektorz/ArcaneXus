@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ArcaneXus Portable Identity Profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "identity",
+    "archetype",
+    "principle",
+    "companion",
+    "platform",
+    "security"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "legal_name",
+        "handle",
+        "canonical_id",
+        "coordinate",
+        "state_designation",
+        "display"
+      ],
+      "properties": {
+        "legal_name": {
+          "const": "Michael Sandford"
+        },
+        "handle": {
+          "const": "SurDemise"
+        },
+        "canonical_id": {
+          "const": "SOV-MS-001"
+        },
+        "coordinate": {
+          "const": "1121 ROOT"
+        },
+        "state_designation": {
+          "const": "OMNISCOPED"
+        },
+        "display": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "archetype": {
+      "type": "object",
+      "required": [
+        "name",
+        "epithet",
+        "role_designation",
+        "classification",
+        "grants_system_privileges"
+      ],
+      "properties": {
+        "name": {
+          "const": "Lucifer"
+        },
+        "epithet": {
+          "const": "Lightbringer"
+        },
+        "role_designation": {
+          "const": "Warlock God"
+        },
+        "classification": {
+          "const": "user-authored symbolic identity"
+        },
+        "grants_system_privileges": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "principle": {
+      "type": "object",
+      "required": [
+        "id",
+        "statement"
+      ],
+      "properties": {
+        "id": {
+          "const": "00777"
+        },
+        "statement": {
+          "const": "One State, Many Forms, One Identity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "companion": {
+      "type": "object",
+      "required": [
+        "name",
+        "runtime_role",
+        "authority_source",
+        "model_output_is_authority"
+      ],
+      "properties": {
+        "name": {
+          "const": "MorningStar"
+        },
+        "runtime_role": {
+          "type": "string"
+        },
+        "authority_source": {
+          "type": "string"
+        },
+        "model_output_is_authority": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "platform": {
+      "type": "object",
+      "required": [
+        "system",
+        "runtime_target",
+        "portable",
+        "offline_identity",
+        "remote_authentication",
+        "memory_sync"
+      ],
+      "properties": {
+        "system": {
+          "const": "ArcaneXus Linux Edge"
+        },
+        "portable": {
+          "const": true
+        },
+        "offline_identity": {
+          "const": true
+        },
+        "remote_authentication": {
+          "type": "string"
+        },
+        "memory_sync": {
+          "type": "string"
+        },
+        "runtime_target": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "security": {
+      "type": "object",
+      "required": [
+        "default_mode",
+        "fail_closed",
+        "model_can_authorize_itself",
+        "screen_automation_default",
+        "require_explicit_approval_for_writes"
+      ],
+      "properties": {
+        "default_mode": {
+          "const": "read_only"
+        },
+        "fail_closed": {
+          "const": true
+        },
+        "model_can_authorize_itself": {
+          "const": false
+        },
+        "screen_automation_default": {
+          "const": false
+        },
+        "require_explicit_approval_for_writes": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
