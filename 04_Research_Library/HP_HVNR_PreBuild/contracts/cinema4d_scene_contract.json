@@ -1,0 +1,18 @@
+{
+  "schema": "anx.hp-hvnr.cinema4d-scene-contract.v1",
+  "scene_name": "HP-HVNR_PREBUILD",
+  "status": "PARAMETER_BINDINGS_ONLY_NO_GEOMETRY_AUTHORED",
+  "units": {"length": "m", "mass": "kg", "time": "s", "temperature": "K", "angle": "rad"},
+  "objects": [
+    {"id": "INLET_FLOW", "role": "fluid_boundary", "bind": {"flow_rate_l_s": "L/s"}, "geometry_parameters": null},
+    {"id": "FORCED_VORTEX_CORE", "role": "rotating_core_region", "bind": {"circulation_m2_s": "m^2/s"}, "geometry_parameters": null},
+    {"id": "FREE_VORTEX_ANNULUS", "role": "outer_vortex_region", "bind": {"circulation_m2_s": "m^2/s"}, "geometry_parameters": null},
+    {"id": "VOLUTE_DIFFUSER", "role": "pressure_recovery_boundary", "bind": {"net_head_m": "m"}, "geometry_parameters": null},
+    {"id": "CAVITATION_GUARD", "role": "analysis_constraint", "bind": {"cavitation_number": "1"}, "minimum": 0.25},
+    {"id": "MAGNETIC_SLIP_CLUTCH", "role": "mechanical_safety_constraint", "bind": {"torque_nm": "N*m"}, "maximum": 450.0},
+    {"id": "THERMAL_LOOP", "role": "thermal_boundary", "bind": {"waste_heat_input_w": "W", "recovered_heat_w": "W", "reservoir_equilibrium_c": "degC", "cradle_outlet_c": "degC"}, "geometry_parameters": null},
+    {"id": "TELEMETRY_OVERLAY", "role": "non-actuating_visualization", "bind": {"evidence_class": "SIMULATION", "run_id": "string"}}
+  ],
+  "unprovided_parameters": ["impeller_diameter_m", "blade_count", "blade_profile", "clearance_m", "volute_cross_section_m2", "pipe_roughness_m", "pipe_length_m", "pipe_diameter_m", "fluid_density_kg_m3", "fluid_viscosity_pa_s", "ambient_pressure_pa", "vapor_pressure_pa", "heat_exchanger_area_m2", "heat_capacity_j_kg_k", "sensor_calibration_records"],
+  "rendering_note": "Do not infer geometry or fill missing dimensions from screenshots. Import only approved engineering CAD and bind measured dimensions explicitly."
+}

@@ -1,0 +1,99 @@
+ArcaneXus corrected test run 2026-12-04T04:27:07Z
+=== SymbioticFabric (package-local imports) ===
+test_authentication_fails_closed_without_verifier (test_protocol.ProtocolTests.test_authentication_fails_closed_without_verifier) ... ok
+test_dominating_state_reconciles (test_protocol.ProtocolTests.test_dominating_state_reconciles) ... ok
+test_event_digest_and_tamper (test_protocol.ProtocolTests.test_event_digest_and_tamper) ... ok
+test_offline_node_has_no_route (test_protocol.ProtocolTests.test_offline_node_has_no_route) ... ok
+test_reconcile_preserves_concurrent_conflict (test_protocol.ProtocolTests.test_reconcile_preserves_concurrent_conflict) ... ok
+test_route_is_candidate_only (test_protocol.ProtocolTests.test_route_is_candidate_only) ... ok
+test_vector_clock_order (test_protocol.ProtocolTests.test_vector_clock_order) ... ok
+test_verifier_must_explicitly_accept (test_protocol.ProtocolTests.test_verifier_must_explicitly_accept) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK
+SYMBIOTIC_EXIT=0
+=== HP-HVNR telemetry (tools-local imports) ===
+test_cavitation_guard_rejected (test_hp_hvnr_telemetry.HpHvnrAdapterTests.test_cavitation_guard_rejected) ... ok
+test_incomplete_outputs_rejected (test_hp_hvnr_telemetry.HpHvnrAdapterTests.test_incomplete_outputs_rejected) ... ok
+test_missing_license_rejected (test_hp_hvnr_telemetry.HpHvnrAdapterTests.test_missing_license_rejected) ... ok
+test_sensor_claim_rejected (test_hp_hvnr_telemetry.HpHvnrAdapterTests.test_sensor_claim_rejected) ... ok
+test_torque_guard_rejected (test_hp_hvnr_telemetry.HpHvnrAdapterTests.test_torque_guard_rejected) ... ok
+test_valid_simulation_receipt_is_non_actuating (test_hp_hvnr_telemetry.HpHvnrAdapterTests.test_valid_simulation_receipt_is_non_actuating) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.024s
+
+OK
+HP_HVNR_EXIT=0
+=== UKC gate (tools-local imports) ===
+test_append_and_chain (test_ukc_gate.GateTests.test_append_and_chain) ... ok
+test_e4_actuation_denied (test_ukc_gate.GateTests.test_e4_actuation_denied) ... ok
+test_e4_sandbox_allowed (test_ukc_gate.GateTests.test_e4_sandbox_allowed) ... ok
+test_e5_t7_denied (test_ukc_gate.GateTests.test_e5_t7_denied) ... ok
+test_hash_tamper_detected (test_ukc_gate.GateTests.test_hash_tamper_detected) ... ok
+test_schema_exactly_11 (test_ukc_gate.GateTests.test_schema_exactly_11) ... ok
+test_volume_tier_restriction (test_ukc_gate.GateTests.test_volume_tier_restriction) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.012s
+
+OK
+UKC_EXIT=0
+=== OneStack (project-relative fixtures) ===
+test_bad_signature_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_bad_signature_fails_closed) ... ok
+test_expired_evidence_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_expired_evidence_fails_closed) ... ok
+test_missing_evidence_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_missing_evidence_fails_closed) ... ok
+test_unpinned_public_key_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_unpinned_public_key_fails_closed) ... ok
+test_valid_signed_evidence_is_accepted_and_transaction_bound (test_authority.SignedAuthorityEvidenceTests.test_valid_signed_evidence_is_accepted_and_transaction_bound) ... ok
+test_wrong_transaction_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_wrong_transaction_fails_closed) ... ok
+test_compile_only (test_cli.CliTests.test_compile_only) ... ok
+test_simulate_does_not_commit (test_cli.CliTests.test_simulate_does_not_commit) ... ok
+test_status_is_fail_closed (test_cli.CliTests.test_status_is_fail_closed) ... ok
+test_closed_write_gate_blocks_t6 (test_commit.T6T7IntegrationTests.test_closed_write_gate_blocks_t6) ... ok
+test_corrupt_ledger_blocks_t6 (test_commit.T6T7IntegrationTests.test_corrupt_ledger_blocks_t6) ... ok
+test_default_authority_absent_blocks_t6_and_ledger_unchanged (test_commit.T6T7IntegrationTests.test_default_authority_absent_blocks_t6_and_ledger_unchanged) ... ok
+test_head_change_during_validation_aborts_before_commit (test_commit.T6T7IntegrationTests.test_head_change_during_validation_aborts_before_commit) ... ok
+test_invalid_authority_blocks_t6 (test_commit.T6T7IntegrationTests.test_invalid_authority_blocks_t6) ... ok
+test_repeated_candidate_cannot_duplicate_commit (test_commit.T6T7IntegrationTests.test_repeated_candidate_cannot_duplicate_commit) ... ok
+test_successful_t6_appends_exactly_one_chain_v2_record (test_commit.T6T7IntegrationTests.test_successful_t6_appends_exactly_one_chain_v2_record) ... ok
+test_successful_t6_t7_projection_correlates_to_receipt (test_commit.T6T7IntegrationTests.test_successful_t6_t7_projection_correlates_to_receipt) ... ok
+test_t6_append_failure_never_publishes_t7 (test_commit.T6T7IntegrationTests.test_t6_append_failure_never_publishes_t7) ... ok
+test_unavailable_t7_target_preflights_before_t6 (test_commit.T6T7IntegrationTests.test_unavailable_t7_target_preflights_before_t6) ... ok
+test_wrong_subject_or_scope_blocks_t6 (test_commit.T6T7IntegrationTests.test_wrong_subject_or_scope_blocks_t6) ... ok
+test_wrong_transaction_binding_blocks_t6 (test_commit.T6T7IntegrationTests.test_wrong_transaction_binding_blocks_t6) ... ok
+test_bad_expect_shape (test_governed.GovernedAdapterTests.test_bad_expect_shape) ... ok
+test_head_change_detected (test_governed.GovernedAdapterTests.test_head_change_detected) ... ok
+test_mutation_verb_denied (test_governed.GovernedAdapterTests.test_mutation_verb_denied) ... ok
+test_output_mismatch_denied (test_governed.GovernedAdapterTests.test_output_mismatch_denied) ... ok
+test_principle_required_when_theta_declared (test_governed.GovernedAdapterTests.test_principle_required_when_theta_declared) ... ok
+test_source_actor_must_match_request_actor (test_governed.GovernedAdapterTests.test_source_actor_must_match_request_actor) ... ok
+test_unknown_actor_denied (test_governed.GovernedAdapterTests.test_unknown_actor_denied) ... ok
+test_valid_simulation_stops_before_commit (test_governed.GovernedAdapterTests.test_valid_simulation_stops_before_commit) ... ok
+test_genesis_compiles (test_toolchain.CompilerTests.test_genesis_compiles) ... ok
+test_missing_halt_rejected (test_toolchain.CompilerTests.test_missing_halt_rejected) ... ok
+test_numeric_bounds (test_toolchain.CompilerTests.test_numeric_bounds) ... ok
+test_unknown_opcode_rejected (test_toolchain.CompilerTests.test_unknown_opcode_rejected) ... ok
+test_verify_injected (test_toolchain.CompilerTests.test_verify_injected) ... ok
+test_verify_not_duplicated (test_toolchain.CompilerTests.test_verify_not_duplicated) ... ok
+test_bad_padding (test_toolchain.OpcodeTests.test_bad_padding) ... ok
+test_digest_deterministic (test_toolchain.OpcodeTests.test_digest_deterministic) ... ok
+test_fixed_word_and_table (test_toolchain.OpcodeTests.test_fixed_word_and_table) ... ok
+test_operand_limit (test_toolchain.OpcodeTests.test_operand_limit) ... ok
+test_roundtrip (test_toolchain.OpcodeTests.test_roundtrip) ... ok
+test_arithmetic (test_toolchain.VMTests.test_arithmetic) ... ok
+test_deterministic (test_toolchain.VMTests.test_deterministic) ... ok
+test_genesis_vm_is_deterministic_and_scratch_only (test_toolchain.VMTests.test_genesis_vm_is_deterministic_and_scratch_only) ... ok
+test_input_scratch_is_not_mutated (test_toolchain.VMTests.test_input_scratch_is_not_mutated) ... ok
+test_jump_fault (test_toolchain.VMTests.test_jump_fault) ... ok
+test_stack_fault (test_toolchain.VMTests.test_stack_fault) ... ok
+test_step_limit (test_toolchain.VMTests.test_step_limit) ... ok
+test_verify_corruption (test_toolchain.VMTests.test_verify_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 3.141s
+
+OK
+ONESTACK_EXIT=0
+TOTAL_EXIT=0

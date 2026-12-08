@@ -1,0 +1,168 @@
+=== RELEASE TEST RUNNER ===
+----------------------------------------------------------------------
+Ran 20 tests in 0.053s
+
+OK
+OPEN: REVIEW only
+Request: cdee549a2b09b5cc
+Execution: DISABLED
+OPEN: REVIEW only
+Request: 879779cd49b713bc
+Execution: DISABLED
+OPEN: REVIEW only
+Request: b26170e0532ac855
+Execution: DISABLED
+DENY: seal mismatch.
+OPEN: REVIEW only
+Request: 4ff74b1c65a25eab
+Execution: DISABLED
+DENY: a pending request already exists; verify or close it first.
+DENY: no pending request.
+OPEN: REVIEW only
+Request: f3e1b6894f398c20
+Execution: DISABLED
+DENY: seal mismatch.
+OPEN: REVIEW only
+Request: 052e136dc0b19497
+Execution: DISABLED
+CLOSE: DENY
+Execution: DISABLED
+OPEN: REVIEW only
+Request: 87e5baa110dba14f
+Execution: DISABLED
+CLOSE: ALLOW_PROPOSAL_ONLY
+Execution: DISABLED
+OPEN: REVIEW only
+Request: 51722da271d0a91b
+Execution: DISABLED
+OPEN: REVIEW only
+Request: fc171afa07097b45
+Execution: DISABLED
+OPEN: REVIEW only
+Request: dfe8c827c39b1e2a
+Execution: DISABLED
+OPEN: REVIEW only
+Request: 5ededb5a26112961
+Execution: DISABLED
+OPEN: REVIEW only
+Request: fc46b1e1dbc0cd3f
+Execution: DISABLED
+CLOSE: ALLOW_PROPOSAL_ONLY
+Execution: DISABLED
+----------------------------------------------------------------------
+Ran 48 tests in 2.194s
+
+OK
+----------------------------------------------------------------------
+Ran 27 tests in 0.012s
+
+OK
+----------------------------------------------------------------------
+Ran 9 tests in 0.052s
+
+OK
+----------------------------------------------------------------------
+Ran 18 tests in 0.065s
+
+OK
+----------------------------------------------------------------------
+Ran 7 tests in 0.013s
+
+OK
+ArcaneXus XCover release test suite: 129/129 PASS
+TEST_RUNNER_EXIT=0
+=== SOURCE COMPILE ===
+COMPILE_EXIT=0
+=== ZIP CHECKSUM ===
+ArcaneXus-XCover-v1.0.0.zip: OK
+ZIP_CHECK_EXIT=0
+=== RELEASE MANIFEST ===
+00_Void/UNIFIED_REALITY_SPEC.md: OK
+02_Development_Environments/MorningStar/COVENANT.md: OK
+02_Development_Environments/MorningStar/GATE.profile: OK
+02_Development_Environments/MorningStar/MORNINGSTAR_SEED.json: OK
+02_Development_Environments/MorningStar/SCOPE.md: OK
+02_Development_Environments/MorningStar/morningstar_seed.py: OK
+02_Development_Environments/MorningStar/test_morningstar.py: OK
+02_Development_Environments/OneStack/README.md: OK
+02_Development_Environments/OneStack/anx/__init__.py: OK
+02_Development_Environments/OneStack/anx/__main__.py: OK
+02_Development_Environments/OneStack/anx/authority.py: OK
+02_Development_Environments/OneStack/anx/cli.py: OK
+02_Development_Environments/OneStack/anx/commit.py: OK
+02_Development_Environments/OneStack/anx/compiler.py: OK
+02_Development_Environments/OneStack/anx/governed.py: OK
+02_Development_Environments/OneStack/anx/opcodes.py: OK
+02_Development_Environments/OneStack/anx/vm.py: OK
+02_Development_Environments/OneStack/programs/genesis.sov: OK
+02_Development_Environments/OneStack/tests/test_authority.py: OK
+02_Development_Environments/OneStack/tests/test_cli.py: OK
+02_Development_Environments/OneStack/tests/test_commit.py: OK
+02_Development_Environments/OneStack/tests/test_governed.py: OK
+02_Development_Environments/OneStack/tests/test_toolchain.py: OK
+02_Development_Environments/RemainingSubsystems/README.md: OK
+02_Development_Environments/RemainingSubsystems/remaining_subsystems.py: OK
+02_Development_Environments/RemainingSubsystems/test_remaining_subsystems.py: OK
+05_Runtime/arcanexus.py: OK
+05_Runtime/command_registry.py: OK
+05_Runtime/familiar_engine.py: OK
+05_Runtime/operator_runtime.py: OK
+05_Runtime/state.json: OK
+05_Runtime/test_command_registry.py: OK
+05_Runtime/test_familiar_engine.py: OK
+05_Runtime/test_operator_runtime.py: OK
+06_Ledger/chain.py: OK
+06_Ledger/events.jsonl: OK
+06_Ledger/tests/test_chain.py: OK
+07_Mind/README.md: OK
+07_Mind/loom_weaver.py: OK
+07_Mind/mind_core.py: OK
+07_Mind/tests/__init__.py: OK
+07_Mind/tests/test_loom_weaver.py: OK
+07_Mind/tests/test_mind_core.py: OK
+INSTALL_TERMUX.md: OK
+README.md: OK
+RELEASE_SCOPE.md: OK
+SECURITY.md: OK
+TEST_RESULTS.md: OK
+install_termux.sh: OK
+test_release.sh: OK
+MANIFEST_CHECK_EXIT=0
+=== ZIP STRUCTURE ===
+    testing: ArcaneXus-XCover-v1.0.0/install_termux.sh   OK
+    testing: ArcaneXus-XCover-v1.0.0/test_release.sh   OK
+No errors detected in compressed data of 13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0.zip.
+ZIP_STRUCTURE_EXIT=0
+=== LEDGER ===
+{'ok': True, 'count': 2, 'head': 'd7f2ae659ddd6fc0db32e99deea409369472341abcb5f2405d55dc416a555e47', 'mode': 'sha256-chain-v2'}
+LEDGER_CHECK_EXIT=0
+=== AX DIAGNOSE ===
+PASS  workspace
+PASS  master_spec
+PASS  runtime_state
+PASS  ledger
+PASS  python
+PASS  ssh_client
+PASS  tmux
+PASS  tutorial
+Software checks do not establish physical or sensor truth.
+DIAGNOSE_EXIT=0
+=== AX VERIFY ===
+VERIFY: STRUCTURE_PRESENT; authority still requires explicit validation
+VERIFY_EXIT=0
+=== AX STATUS ===
+ARCANEXUS :: XCover
+Root:          /data/data/com.termux/files/home/ArcaneXus
+Runtime:       /data/data/com.termux/files/home/ArcaneXus/05_Runtime/arcanexus.py
+Platform:      Android-13-aarch64-64bit (aarch64)
+Python:        3.14.10
+Master spec:   PRESENT
+Authority:     UNVERIFIED
+Policy:        REVIEW
+Write gate:    LOCKED_REVIEW_REQUIRED
+Execution:     DISABLED (no verified capability grant)
+Dell SSH:      NOT CONFIGURED
+=== AUDIT FILE HASHES ===
+4da4c7baba812dfb7b04e119800c6cd5caf6fa80caf5aee5b4c1c96214f53406  99_Reports/XCOVER_STORAGE_AUDIT_20261117.md
+715f9420ae125977e6e4bee902584b00b3d6fc9f85d9e8820e7db358cb779ddc  99_Reports/RELEASE_CONVERGENCE_20261117.md
+45d519e99d68f41bbc4f641436518e7ab5c64bc638fc9830733d77121b7aed9c  01_Systems_Architecture/IMPLEMENTATION_STATUS.md

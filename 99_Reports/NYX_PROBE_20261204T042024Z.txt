@@ -1,0 +1,620 @@
+# nyx probe 2026-12-04T04:20:24Z host=localhost
+
+=== pid=17680 ppid=4158 state=S elapsed=29938192m47s rss=0MB threads=1
+cmd : /data/data/com.termux/files/usr/bin/bash -l -c set -eu
+TARGET="$HOME/ArcaneXus/bin/nyx"
+mkdir -p "$HOME/ArcaneXus/bin"
+if [ -e "$TARGET" ]; then cp -p "$TARGET" "$TARGET.bak.$(date +%Y%m%d_%H%M%S)"; fi
+cat > "$TARGET" <<'NYX_PY'
+#!/data/data/com.termux/files/usr/bin/python
+import base64, binascii, codecs, hashlib, secrets, shlex, string, sys, uuid
+
+VERSION = "1.0.0"
+
+def printable(data):
+    try:
+        value = data.decode("utf-8")
+        if all(c.isprintable() or c in "\r\n\t" for c in value):
+            return value
+    except UnicodeDecodeError:
+        pass
+    return repr(data)
+
+def caesar(value, shift):
+    out = []
+    for c in value:
+        if "a" <= c <= "z": out.append(chr((ord(c)-97+shift) % 26 + 97))
+        elif "A" <= c <= "Z": out.append(chr((ord(c)-65+shift) % 26 + 65))
+        else: out.append(c)
+    return "".join(out)
+
+def xor_bytes(data, key):
+    k = key.encode("utf-8")
+    if not k: raise ValueError("XOR key cannot be empty")
+    return bytes(b ^ k[i % len(k)] for i, b in enumerate(data))
+
+def decode_auto(value):
+    print("[AUTO-DECODE] Testing common encodings and classical ciphers")
+    found, compact = [], "".join(value.split())
+    try:
+        if compact and len(compact) % 8 == 0 and all(c in "01" for c in compact):
+            found.append(("binary", bytes(int(compact[i:i+8], 2) for i in range(0, len(compact), 8))))
+    except ValueError: pass
+    try:
+        if compact and len(compact) % 2 == 0 and all(c in string.hexdigits for c in compact):
+            found.append(("hex", bytes.fromhex(compact)))
+    except ValueError: pass
+    try:
+        raw = base64.b64decode(compact, validate=True)
+        if raw and base64.b64encode(raw).decode().rstrip("=") == compact.rstrip("="):
+            found.append(("base64", raw))
+    except (binascii.Error, ValueError): pass
+    if value:
+        found.append(("ROT13", codecs.decode(value, "rot_13").encode()))
+        for shift in (1, 3, 5, 7, 13, 19, 25):
+            found.append((f"Caesar -{shift}", caesar(value, -shift).encode()))
+    seen = set()
+    for label, raw in found:
+        shown = printable(raw)
+        if (label, shown) not in seen:
+            seen.add((label, shown))
+            print(f"{label}: {shown}")
+    if not found: print("No common encoding detected.")
+
+def dispatch(line):
+    args = shlex.split(line)
+    if not args: return True
+    cmd, *a = args
+    try:
+        if cmd in ("exit", "quit"): return False
+        if cmd in ("help", "?"):
+            print("""NYX // Termux utility console
+hash <text>             SHA-256 digest
+crack <text>            Offline entropy estimate only
+gen [length]            Cryptographically random token (8..256)
+uuid                    UUIDv4
+b64 encode|decode <x>   Base64 encode/decode
+hex <hex-bytes>         Decode hexadecimal
+binary <bits>           Decode 8-bit binary groups
+caesar <shift> <text>   Caesar shift (positive = forward)
+rot13 <text>            ROT13
+xor <key> <text>        Repeating-key XOR (hex + text output)
+decode <text>           Try common encodings/ciphers
+status                  Local-only runtime status
+clear                   Clear terminal
+exit                    Leave NYX
+Quote arguments containing spaces.""")
+        elif cmd == "hash":
+            value = " ".join(a)
+            if not value: raise ValueError("Usage: hash <text>")
+            print(hashlib.sha256(value.encode()).hexdigest())
+        elif cmd == "crack":
+            value = " ".join(a)
+            if not value: raise ValueError("Usage: crack <text>")
+            pool = (26 if any(c.islower() for c in value) else 0) + (26 if any(c.isupper() for c in value) else 0) + (10 if any(c.isdigit() for c in value) else 0) + (33 if any(not c.isalnum() for c in value) else 0)
+            pool = max(pool, 1)
+            bits = len(value) * (pool.bit_length() - 1)
+            seconds = (pool ** len(value)) / 10_000_000_000
+            human = f"{seconds:.2g} seconds"
+            for scale, unit in ((60,"minutes"),(3600,"hours"),(86400,"days"),(31557600,"years")):
+                if seconds / scale >= 1: human = f"{seconds/scale:.2g} {unit}"
+            print(f"Length: {len(value)} | rough entropy: ~{bits} bits")
+            print(f"Naive exhaustive estimate at 10B guesses/sec: {human}")
+            print("Estimate only; real attack rates and password patterns vary.")
+        elif cmd == "gen":
+            n = int(a[0]) if a else 32
+            if not 8 <= n <= 256: raise ValueError("Length must be 8..256")
+            alphabet = string.ascii_letters + string.digits + "-_"
+            print("".join(secrets.choice(alphabet) for _ in range(n)))
+        elif cmd == "uuid": print(uuid.uuid4())
+        elif cmd == "b64":
+            if len(a) < 2: raise ValueError("Usage: b64 encode|decode <text>")
+            mode, value = a[0], " ".join(a[1:])
+            if mode == "encode": print(base64.b64encode(value.encode()).decode())
+            elif mode == "decode": print(printable(base64.b64decode(value, validate=True)))
+            else: raise ValueError("Mode must be encode or decode")
+        elif cmd == "hex": print(printable(bytes.fromhex("".join(a))))
+        elif cmd == "binary":
+            value = "".join(a)
+            if len(value) % 8 or any(c not in "01" for c in value): raise ValueError("Use complete 8-bit groups")
+            print(printable(bytes(int(value[i:i+8], 2) for i in range(0, len(value), 8))))
+        elif cmd == "caesar":
+            if len(a) < 2: raise ValueError("Usage: caesar <shift> <text>")
+            print(caesar(" ".join(a[1:]), int(a[0])))
+        elif cmd == "rot13": print(codecs.decode(" ".join(a), "rot_13"))
+        elif cmd == "xor":
+            if len(a) < 2: raise ValueError("Usage: xor <key> <text>")
+            raw = xor_bytes(" ".join(a[1:]).encode(), a[0])
+            print("hex:", raw.hex()); print("text:", printable(raw))
+        elif cmd == "decode":
+            if not a: raise ValueError("Usage: decode <text>")
+            decode_auto(" ".join(a))
+        elif cmd == "status": print(f"NYX {VERSION} | Python {sys.version.split()[0]} | local-only | network actions disabled")
+        elif cmd == "clear": print("\033[2J\033[H", end="")
+        else: print(f"Unknown command: {cmd}. Type help.")
+    except (ValueError, UnicodeError, binascii.Error) as exc:
+        print(f"ERROR: {exc}")
+    return True
+
+def self_test():
+    assert hashlib.sha256(b"abc").hexdigest() == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    assert caesar("Abc XYZ", 3) == "Def ABC"
+    assert codecs.decode("uryyb", "rot_13") == "hello"
+    assert xor_bytes(xor_bytes(b"nyx-test", "key"), "key") == b"nyx-test"
+    assert base64.b64decode(base64.b64encode(b"test")) == b"test"
+    assert bytes.fromhex("6869") == b"hi"
+    assert bytes(int("01101000", 2) for _ in [0]) == b"h"
+    print("SELF-TEST PASS: 7 checks")
+    return 0
+
+def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "--self-test": return self_test()
+    print(f"NYX // Termux Console v{VERSION}")
+    print("Local utilities only. No network scanning or remote execution. Type help.")
+    while True:
+        try: line = input("nyx> ")
+        except (EOFError, KeyboardInterrupt):
+            print(); break
+        if not dispatch(line): break
+    return 0
+
+if __name__ == "__main__": raise SystemExit(main())
+
+NYX_PY
+chmod 700 "$TARGET"
+python3 "$TARGET" --self-test
+echo '--- command checks ---'
+"$TARGET" status
+printf 'rot13 uryyb\ncaesar 3 abc\ndecode SGVsbG8=\nexit\n' | "$TARGET"
+echo '--- file verification ---'
+ls -l "$TARGET"
+sha256sum "$TARGET"
+ 
+exe : /data/data/com.termux/files/usr/bin/bash
+cwd : /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist
+wchan: do_wait
+fds : 3
+-- parents
+  4158 /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist/index.js 
+  4111 node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/.bin/desktop-commander remote 
+  3879 npm exec @wonderwhy-er/desktop-commander@latest remote                                     
+  3817 /data/data/com.termux/files/usr/bin/zsh -l 
+bash: line 42: /proc/25712/cmdline: No such file or directory
+  25712 
+-- children
+  17774 /data/data/com.termux/files/usr/bin/python /data/data/com.termux/files/home/ArcaneXus/bin/nyx status 
+-- open targets
+0
+socket:[5494275]
+socket:[5494277]
+socket:[5494279]
+-- sockets
+-- cpu slice
+utime=28 stime=21 ticks
+
+=== pid=17774 ppid=17680 state=S elapsed=29938192m46s rss=0MB threads=1
+cmd : /data/data/com.termux/files/usr/bin/python /data/data/com.termux/files/home/ArcaneXus/bin/nyx status 
+exe : /data/data/com.termux/files/usr/bin/python3.14
+cwd : /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist
+wchan: unix_stream_read_generic
+fds : 4
+-- parents
+  17680 /data/data/com.termux/files/usr/bin/bash -l -c set -eu
+TARGET="$HOME/ArcaneXus/bin/nyx"
+mkdir -p "$HOME/ArcaneXus/bin"
+if [ -e "$TARGET" ]; then cp -p "$TARGET" "$TARGET.bak.$(date +%Y%m%d_%H%M%S)"; fi
+cat > "$TARGET" <<'NYX_PY'
+#!/data/data/com.termux/files/usr/bin/python
+import base64, binascii, codecs, hashlib, secrets, shlex, string, sys, uuid
+
+VERSION = "1.0.0"
+
+def printable(data):
+    try:
+        value = data.decode("utf-8")
+        if all(c.isprintable() or c in "\r\n\t" for c in value):
+            return value
+    except UnicodeDecodeError:
+        pass
+    return repr(data)
+
+def caesar(value, shift):
+    out = []
+    for c in value:
+        if "a" <= c <= "z": out.append(chr((ord(c)-97+shift) % 26 + 97))
+        elif "A" <= c <= "Z": out.append(chr((ord(c)-65+shift) % 26 + 65))
+        else: out.append(c)
+    return "".join(out)
+
+def xor_bytes(data, key):
+    k = key.encode("utf-8")
+    if not k: raise ValueError("XOR key cannot be empty")
+    return bytes(b ^ k[i % len(k)] for i, b in enumerate(data))
+
+def decode_auto(value):
+    print("[AUTO-DECODE] Testing common encodings and classical ciphers")
+    found, compact = [], "".join(value.split())
+    try:
+        if compact and len(compact) % 8 == 0 and all(c in "01" for c in compact):
+            found.append(("binary", bytes(int(compact[i:i+8], 2) for i in range(0, len(compact), 8))))
+    except ValueError: pass
+    try:
+        if compact and len(compact) % 2 == 0 and all(c in string.hexdigits for c in compact):
+            found.append(("hex", bytes.fromhex(compact)))
+    except ValueError: pass
+    try:
+        raw = base64.b64decode(compact, validate=True)
+        if raw and base64.b64encode(raw).decode().rstrip("=") == compact.rstrip("="):
+            found.append(("base64", raw))
+    except (binascii.Error, ValueError): pass
+    if value:
+        found.append(("ROT13", codecs.decode(value, "rot_13").encode()))
+        for shift in (1, 3, 5, 7, 13, 19, 25):
+            found.append((f"Caesar -{shift}", caesar(value, -shift).encode()))
+    seen = set()
+    for label, raw in found:
+        shown = printable(raw)
+        if (label, shown) not in seen:
+            seen.add((label, shown))
+            print(f"{label}: {shown}")
+    if not found: print("No common encoding detected.")
+
+def dispatch(line):
+    args = shlex.split(line)
+    if not args: return True
+    cmd, *a = args
+    try:
+        if cmd in ("exit", "quit"): return False
+        if cmd in ("help", "?"):
+            print("""NYX // Termux utility console
+hash <text>             SHA-256 digest
+crack <text>            Offline entropy estimate only
+gen [length]            Cryptographically random token (8..256)
+uuid                    UUIDv4
+b64 encode|decode <x>   Base64 encode/decode
+hex <hex-bytes>         Decode hexadecimal
+binary <bits>           Decode 8-bit binary groups
+caesar <shift> <text>   Caesar shift (positive = forward)
+rot13 <text>            ROT13
+xor <key> <text>        Repeating-key XOR (hex + text output)
+decode <text>           Try common encodings/ciphers
+status                  Local-only runtime status
+clear                   Clear terminal
+exit                    Leave NYX
+Quote arguments containing spaces.""")
+        elif cmd == "hash":
+            value = " ".join(a)
+            if not value: raise ValueError("Usage: hash <text>")
+            print(hashlib.sha256(value.encode()).hexdigest())
+        elif cmd == "crack":
+            value = " ".join(a)
+            if not value: raise ValueError("Usage: crack <text>")
+            pool = (26 if any(c.islower() for c in value) else 0) + (26 if any(c.isupper() for c in value) else 0) + (10 if any(c.isdigit() for c in value) else 0) + (33 if any(not c.isalnum() for c in value) else 0)
+            pool = max(pool, 1)
+            bits = len(value) * (pool.bit_length() - 1)
+            seconds = (pool ** len(value)) / 10_000_000_000
+            human = f"{seconds:.2g} seconds"
+            for scale, unit in ((60,"minutes"),(3600,"hours"),(86400,"days"),(31557600,"years")):
+                if seconds / scale >= 1: human = f"{seconds/scale:.2g} {unit}"
+            print(f"Length: {len(value)} | rough entropy: ~{bits} bits")
+            print(f"Naive exhaustive estimate at 10B guesses/sec: {human}")
+            print("Estimate only; real attack rates and password patterns vary.")
+        elif cmd == "gen":
+            n = int(a[0]) if a else 32
+            if not 8 <= n <= 256: raise ValueError("Length must be 8..256")
+            alphabet = string.ascii_letters + string.digits + "-_"
+            print("".join(secrets.choice(alphabet) for _ in range(n)))
+        elif cmd == "uuid": print(uuid.uuid4())
+        elif cmd == "b64":
+            if len(a) < 2: raise ValueError("Usage: b64 encode|decode <text>")
+            mode, value = a[0], " ".join(a[1:])
+            if mode == "encode": print(base64.b64encode(value.encode()).decode())
+            elif mode == "decode": print(printable(base64.b64decode(value, validate=True)))
+            else: raise ValueError("Mode must be encode or decode")
+        elif cmd == "hex": print(printable(bytes.fromhex("".join(a))))
+        elif cmd == "binary":
+            value = "".join(a)
+            if len(value) % 8 or any(c not in "01" for c in value): raise ValueError("Use complete 8-bit groups")
+            print(printable(bytes(int(value[i:i+8], 2) for i in range(0, len(value), 8))))
+        elif cmd == "caesar":
+            if len(a) < 2: raise ValueError("Usage: caesar <shift> <text>")
+            print(caesar(" ".join(a[1:]), int(a[0])))
+        elif cmd == "rot13": print(codecs.decode(" ".join(a), "rot_13"))
+        elif cmd == "xor":
+            if len(a) < 2: raise ValueError("Usage: xor <key> <text>")
+            raw = xor_bytes(" ".join(a[1:]).encode(), a[0])
+            print("hex:", raw.hex()); print("text:", printable(raw))
+        elif cmd == "decode":
+            if not a: raise ValueError("Usage: decode <text>")
+            decode_auto(" ".join(a))
+        elif cmd == "status": print(f"NYX {VERSION} | Python {sys.version.split()[0]} | local-only | network actions disabled")
+        elif cmd == "clear": print("\033[2J\033[H", end="")
+        else: print(f"Unknown command: {cmd}. Type help.")
+    except (ValueError, UnicodeError, binascii.Error) as exc:
+        print(f"ERROR: {exc}")
+    return True
+
+def self_test():
+    assert hashlib.sha256(b"abc").hexdigest() == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    assert caesar("Abc XYZ", 3) == "Def ABC"
+    assert codecs.decode("uryyb", "rot_13") == "hello"
+    assert xor_bytes(xor_bytes(b"nyx-test", "key"), "key") == b"nyx-test"
+    assert base64.b64decode(base64.b64encode(b"test")) == b"test"
+    assert bytes.fromhex("6869") == b"hi"
+    assert bytes(int("01101000", 2) for _ in [0]) == b"h"
+    print("SELF-TEST PASS: 7 checks")
+    return 0
+
+def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "--self-test": return self_test()
+    print(f"NYX // Termux Console v{VERSION}")
+    print("Local utilities only. No network scanning or remote execution. Type help.")
+    while True:
+        try: line = input("nyx> ")
+        except (EOFError, KeyboardInterrupt):
+            print(); break
+        if not dispatch(line): break
+    return 0
+
+if __name__ == "__main__": raise SystemExit(main())
+
+NYX_PY
+chmod 700 "$TARGET"
+python3 "$TARGET" --self-test
+echo '--- command checks ---'
+"$TARGET" status
+printf 'rot13 uryyb\ncaesar 3 abc\ndecode SGVsbG8=\nexit\n' | "$TARGET"
+echo '--- file verification ---'
+ls -l "$TARGET"
+sha256sum "$TARGET"
+ 
+  4158 /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist/index.js 
+  4111 node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/.bin/desktop-commander remote 
+  3879 npm exec @wonderwhy-er/desktop-commander@latest remote                                     
+  3817 /data/data/com.termux/files/usr/bin/zsh -l 
+bash: line 42: /proc/25712/cmdline: No such file or directory
+  25712 
+-- children
+-- open targets
+/data/data/com.termux/files/usr/lib/libffi.so
+0
+socket:[5494275]
+socket:[5494277]
+socket:[5494279]
+-- sockets
+-- cpu slice
+utime=0 stime=0 ticks
+
+=== pid=29150 ppid=6548 state=S elapsed=29938130m42s rss=3MB threads=1
+cmd : /data/data/com.termux/files/usr/bin/bash -l -c bash -s <<'EOF'
+set +e
+HZ=100
+BTIME=$(awk '/^btime/{print $2}' /proc/stat)
+NOW=$(date +%s)
+OUT="$HOME/ArcaneXus/99_Reports/NYX_PROBE_$(date -u +%Y%m%dT%H%M%SZ).txt"
+mkdir -p "$(dirname "$OUT")"
+exec > >(tee "$OUT") 2>&1
+echo "# nyx probe $(date -u +%FT%TZ) host=$(uname -n)"
+sockmap() {
+  for f in /proc/net/tcp /proc/net/tcp6 /proc/net/udp /proc/net/udp6; do
+    [ -r "$f" ] || continue
+    awk -v F="$f" 'NR>1 && $4=="0A"{print $10, F":"$2}' "$f"
+  done
+}
+SM=$(sockmap)
+HITS=0
+for d in /proc/[0-9]*; do
+  pid=${d#/proc/}
+  [ -r "$d/cmdline" ] || continue
+  cmd=$(tr '\0' ' ' < "$d/cmdline" 2>/dev/null)
+  case "$cmd" in *[Nn][Yy][Xx]*|*python*) ;; *) continue ;; esac
+  rest=$(sed 's/^[^)]*) //' "$d/stat" 2>/dev/null) || continue
+  start=$(awk '{print $20}' <<<"$rest")
+  state=$(awk '{print $1}' <<<"$rest")
+  [ -n "$start" ] || continue
+  el=$(( NOW - BTIME - start / HZ ))
+  [ "$el" -ge 2400 ] || continue
+  HITS=$((HITS+1))
+  ppid=$(awk '{print $2}' <<<"$rest")
+  rss=$(awk '{print $22}' <<<"$rest")
+  thr=$(awk '{print $18}' <<<"$rest")
+  echo
+  echo "=== pid=$pid ppid=$ppid state=$state elapsed=$((el/60))m$((el%60))s rss=$((rss*4/1024))MB threads=$thr"
+  echo "cmd : ${cmd:-<none>}"
+  echo "exe : $(readlink -f "$d/exe" 2>/dev/null || echo '?')"
+  echo "cwd : $(readlink -f "$d/cwd" 2>/dev/null || echo '?')"
+  echo "wchan: $(cat "$d/wchan" 2>/dev/null || echo '?')"
+  echo "fds : $(ls "$d/fd" 2>/dev/null | wc -l)"
+  echo "-- parents"
+  p=$ppid
+  while [ -n "$p" ] && [ "$p" -gt 1 ] 2>/dev/null; do
+    echo "  $p $(tr '\0' ' ' < "/proc/$p/cmdline" 2>/dev/null)"
+    p=$(sed 's/^[^)]*) //' "/proc/$p/stat" 2>/dev/null | awk '{print $2}')
+  done
+  echo "-- children"
+  for c in /proc/[0-9]*; do
+    cpid=${c#/proc/}
+    [ "$(sed 's/^[^)]*) //' "$c/stat" 2>/dev/null | awk '{print $2}')" = "$pid" ] && echo "  $cpid $(tr '\0' ' ' < "$c/cmdline" 2>/dev/null)"
+  done
+  echo "-- open targets"
+  ls -l "$d/fd" 2>/dev/null | awk '{print $NF}' | grep -v '^$' | sort -u | head -20
+  echo "-- sockets"
+  for l in $(ls -l "$d/fd" 2>/dev/null | grep -o 'socket:\[[0-9]*\]'); do
+    ino=${l#socket:[}; ino=${ino%]}
+    grep -m1 " $ino$" <<<"$SM" && true
+  done
+  echo "-- cpu slice"
+  awk '{print "utime="$14" stime="$15" ticks"}' <<<"$rest"
+done
+echo
+echo "candidates: $HITS"
+EOF
+bash -s <<'EOF'
+OUT="$HOME/ArcaneXus/99_Reports/STORAGE_TRIAGE_$(date -u +%Y%m%dT%H%M%SZ).txt"
+mkdir -p "$(dirname "$OUT")"
+exec > >(tee "$OUT") 2>&1
+echo "# storage triage $(date -u +%FT%TZ)"
+df -h "$HOME" "$PREFIX" /data 2>/dev/null | sort -u
+echo; echo "## top dirs ~/ArcaneXus (depth 2)"
+du -h -d2 "$HOME/ArcaneXus" 2>/dev/null | sort -hr | head -30
+echo; echo "## top dirs ~ (depth 1)"
+du -h -d1 "$HOME" 2>/dev/null | sort -hr | head -20
+echo; echo "## largest files >100MB under ~"
+find "$HOME" -xdev -type f -size +100M -printf '%s\t%p\n' 2>/dev/null | sort -rn | head -25 | awk -F'\t' '{printf "%6.1f GB  %s\n", $1/1073741824, $2}'
+echo; echo "## regenerable caches"
+for p in "$PREFIX/var/cache/apt/archives" "$PREFIX/tmp" "$TMPDIR" "$HOME/.npm/_cacache" "$HOME/.npm/_logs" "$HOME/.cache" "$HOME/.gradle/caches" "$HOME/.android/cache" "$HOME/.ollama/models/blobs"; do
+  [ -e "$p" ] && printf '%8s  %s\n' "$(du -sh "$p" 2>/dev/null | cut -f1)" "$p"
+done
+echo; echo "## ollama blobs: complete vs partial"
+ls -l "$HOME/.ollama/models/blobs" 2>/dev/null | awk 'NR>1{n++} END{print n+0" blobs"}'
+ls "$HOME/.ollama/models/blobs" 2>/dev/null | grep -c partial
+echo; echo "## git"
+cd "$HOME/ArcaneXus" 2>/dev/null && {
+  git count-objects -vH
+  echo "dirty: $(git status --porcelain 2>/dev/null | wc -l) paths"
+  git status --porcelain 2>/dev/null | head -40
+}
+echo; echo "## termux pkg"
+echo "installed: $(dpkg -l 2>/dev/null | grep -c '^ii')"
+apt-get -s autoclean 2>/dev/null | grep -c '^Del'
+EOF 
+exe : /data/data/com.termux/files/usr/bin/bash
+cwd : /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist
+wchan: do_wait
+fds : 3
+-- parents
+  6548 /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist/index.js 
+  6365 node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/.bin/desktop-commander remote 
+  6215 npm exec @wonderwhy-er/desktop-commander@latest remote                                     
+  6146 /data/data/com.termux/files/usr/bin/zsh -l 
+bash: line 42: /proc/25712/cmdline: No such file or directory
+  25712 
+-- children
+  29158 bash -s 
+-- open targets
+0
+socket:[5690955]
+socket:[5690957]
+socket:[5690959]
+-- sockets
+-- cpu slice
+utime=0 stime=0 ticks
+
+=== pid=29171 ppid=29158 state=S elapsed=29938130m42s rss=3MB threads=1
+cmd : tee /data/data/com.termux/files/home/ArcaneXus/99_Reports/NYX_PROBE_20261204T042024Z.txt 
+exe : /data/data/com.termux/files/usr/bin/coreutils
+cwd : /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist
+wchan: pipe_wait
+fds : 4
+-- parents
+  29158 bash -s 
+  29150 /data/data/com.termux/files/usr/bin/bash -l -c bash -s <<'EOF'
+set +e
+HZ=100
+BTIME=$(awk '/^btime/{print $2}' /proc/stat)
+NOW=$(date +%s)
+OUT="$HOME/ArcaneXus/99_Reports/NYX_PROBE_$(date -u +%Y%m%dT%H%M%SZ).txt"
+mkdir -p "$(dirname "$OUT")"
+exec > >(tee "$OUT") 2>&1
+echo "# nyx probe $(date -u +%FT%TZ) host=$(uname -n)"
+sockmap() {
+  for f in /proc/net/tcp /proc/net/tcp6 /proc/net/udp /proc/net/udp6; do
+    [ -r "$f" ] || continue
+    awk -v F="$f" 'NR>1 && $4=="0A"{print $10, F":"$2}' "$f"
+  done
+}
+SM=$(sockmap)
+HITS=0
+for d in /proc/[0-9]*; do
+  pid=${d#/proc/}
+  [ -r "$d/cmdline" ] || continue
+  cmd=$(tr '\0' ' ' < "$d/cmdline" 2>/dev/null)
+  case "$cmd" in *[Nn][Yy][Xx]*|*python*) ;; *) continue ;; esac
+  rest=$(sed 's/^[^)]*) //' "$d/stat" 2>/dev/null) || continue
+  start=$(awk '{print $20}' <<<"$rest")
+  state=$(awk '{print $1}' <<<"$rest")
+  [ -n "$start" ] || continue
+  el=$(( NOW - BTIME - start / HZ ))
+  [ "$el" -ge 2400 ] || continue
+  HITS=$((HITS+1))
+  ppid=$(awk '{print $2}' <<<"$rest")
+  rss=$(awk '{print $22}' <<<"$rest")
+  thr=$(awk '{print $18}' <<<"$rest")
+  echo
+  echo "=== pid=$pid ppid=$ppid state=$state elapsed=$((el/60))m$((el%60))s rss=$((rss*4/1024))MB threads=$thr"
+  echo "cmd : ${cmd:-<none>}"
+  echo "exe : $(readlink -f "$d/exe" 2>/dev/null || echo '?')"
+  echo "cwd : $(readlink -f "$d/cwd" 2>/dev/null || echo '?')"
+  echo "wchan: $(cat "$d/wchan" 2>/dev/null || echo '?')"
+  echo "fds : $(ls "$d/fd" 2>/dev/null | wc -l)"
+  echo "-- parents"
+  p=$ppid
+  while [ -n "$p" ] && [ "$p" -gt 1 ] 2>/dev/null; do
+    echo "  $p $(tr '\0' ' ' < "/proc/$p/cmdline" 2>/dev/null)"
+    p=$(sed 's/^[^)]*) //' "/proc/$p/stat" 2>/dev/null | awk '{print $2}')
+  done
+  echo "-- children"
+  for c in /proc/[0-9]*; do
+    cpid=${c#/proc/}
+    [ "$(sed 's/^[^)]*) //' "$c/stat" 2>/dev/null | awk '{print $2}')" = "$pid" ] && echo "  $cpid $(tr '\0' ' ' < "$c/cmdline" 2>/dev/null)"
+  done
+  echo "-- open targets"
+  ls -l "$d/fd" 2>/dev/null | awk '{print $NF}' | grep -v '^$' | sort -u | head -20
+  echo "-- sockets"
+  for l in $(ls -l "$d/fd" 2>/dev/null | grep -o 'socket:\[[0-9]*\]'); do
+    ino=${l#socket:[}; ino=${ino%]}
+    grep -m1 " $ino$" <<<"$SM" && true
+  done
+  echo "-- cpu slice"
+  awk '{print "utime="$14" stime="$15" ticks"}' <<<"$rest"
+done
+echo
+echo "candidates: $HITS"
+EOF
+bash -s <<'EOF'
+OUT="$HOME/ArcaneXus/99_Reports/STORAGE_TRIAGE_$(date -u +%Y%m%dT%H%M%SZ).txt"
+mkdir -p "$(dirname "$OUT")"
+exec > >(tee "$OUT") 2>&1
+echo "# storage triage $(date -u +%FT%TZ)"
+df -h "$HOME" "$PREFIX" /data 2>/dev/null | sort -u
+echo; echo "## top dirs ~/ArcaneXus (depth 2)"
+du -h -d2 "$HOME/ArcaneXus" 2>/dev/null | sort -hr | head -30
+echo; echo "## top dirs ~ (depth 1)"
+du -h -d1 "$HOME" 2>/dev/null | sort -hr | head -20
+echo; echo "## largest files >100MB under ~"
+find "$HOME" -xdev -type f -size +100M -printf '%s\t%p\n' 2>/dev/null | sort -rn | head -25 | awk -F'\t' '{printf "%6.1f GB  %s\n", $1/1073741824, $2}'
+echo; echo "## regenerable caches"
+for p in "$PREFIX/var/cache/apt/archives" "$PREFIX/tmp" "$TMPDIR" "$HOME/.npm/_cacache" "$HOME/.npm/_logs" "$HOME/.cache" "$HOME/.gradle/caches" "$HOME/.android/cache" "$HOME/.ollama/models/blobs"; do
+  [ -e "$p" ] && printf '%8s  %s\n' "$(du -sh "$p" 2>/dev/null | cut -f1)" "$p"
+done
+echo; echo "## ollama blobs: complete vs partial"
+ls -l "$HOME/.ollama/models/blobs" 2>/dev/null | awk 'NR>1{n++} END{print n+0" blobs"}'
+ls "$HOME/.ollama/models/blobs" 2>/dev/null | grep -c partial
+echo; echo "## git"
+cd "$HOME/ArcaneXus" 2>/dev/null && {
+  git count-objects -vH
+  echo "dirty: $(git status --porcelain 2>/dev/null | wc -l) paths"
+  git status --porcelain 2>/dev/null | head -40
+}
+echo; echo "## termux pkg"
+echo "installed: $(dpkg -l 2>/dev/null | grep -c '^ii')"
+apt-get -s autoclean 2>/dev/null | grep -c '^Del'
+EOF 
+  6548 /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/@wonderwhy-er/desktop-commander/dist/index.js 
+  6365 node /data/data/com.termux/files/home/.npm/_npx/4b4c857f6efdfb61/node_modules/.bin/desktop-commander remote 
+  6215 npm exec @wonderwhy-er/desktop-commander@latest remote                                     
+  6146 /data/data/com.termux/files/usr/bin/zsh -l 
+bash: line 42: /proc/25712/cmdline: No such file or directory
+  25712 
+-- children
+-- open targets
+/data/data/com.termux/files/home/ArcaneXus/99_Reports/NYX_PROBE_20261204T042024Z.txt
+0
+pipe:[5697796]
+socket:[5690957]
+socket:[5690959]
+-- sockets
+-- cpu slice
+utime=0 stime=0 ticks
+
+candidates: 4

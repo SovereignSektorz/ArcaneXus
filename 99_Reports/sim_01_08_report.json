@@ -1,0 +1,210 @@
+{
+  "suite": "ARCANEXUS_SIM_01_08",
+  "seed": 1121,
+  "classification": "SOFTWARE_SIMULATION_NOT_PHYSICAL_VALIDATION",
+  "all_passed": true,
+  "sha256": "3fbd3aa331e4ff0a13665543ec79283e13b27fff8381396977ed6faadb60a781",
+  "simulators": [
+    {
+      "sim_id": "SIM-01",
+      "classification": "ASSUMPTION_BASED_NUMERICAL_MODEL",
+      "rpm": 150.0,
+      "torque_nm": 450.0,
+      "shaft_power_kw": 7.0686,
+      "disc_count": 24,
+      "gap_mm": 0.2616,
+      "cad_blades": [
+        {
+          "blade": 1,
+          "points": [
+            {
+              "x_mm": 18.0,
+              "y_mm": 0.0
+            },
+            {
+              "x_mm": 17.633,
+              "y_mm": 9.633
+            },
+            {
+              "x_mm": 12.119,
+              "y_mm": 18.874
+            },
+            {
+              "x_mm": 1.771,
+              "y_mm": 24.975
+            },
+            {
+              "x_mm": -11.631,
+              "y_mm": 25.414
+            }
+          ]
+        },
+        {
+          "blade": 2,
+          "points": [
+            {
+              "x_mm": 5.562,
+              "y_mm": 17.119
+            },
+            {
+              "x_mm": -3.713,
+              "y_mm": 19.747
+            },
+            {
+              "x_mm": -14.205,
+              "y_mm": 17.358
+            },
+            {
+              "x_mm": -23.205,
+              "y_mm": 9.402
+            },
+            {
+              "x_mm": -27.764,
+              "y_mm": -3.208
+            }
+          ]
+        },
+        {
+          "blade": 3,
+          "points": [
+            {
+              "x_mm": -14.562,
+              "y_mm": 10.58
+            },
+            {
+              "x_mm": -19.928,
+              "y_mm": 2.571
+            },
+            {
+              "x_mm": -20.898,
+              "y_mm": -8.146
+            },
+            {
+              "x_mm": -16.113,
+              "y_mm": -19.164
+            },
+            {
+              "x_mm": -5.528,
+              "y_mm": -27.397
+            }
+          ]
+        },
+        {
+          "blade": 4,
+          "points": [
+            {
+              "x_mm": -14.562,
+              "y_mm": -10.58
+            },
+            {
+              "x_mm": -8.603,
+              "y_mm": -18.158
+            },
+            {
+              "x_mm": 1.289,
+              "y_mm": -22.392
+            },
+            {
+              "x_mm": 13.247,
+              "y_mm": -21.246
+            },
+            {
+              "x_mm": 24.347,
+              "y_mm": -13.724
+            }
+          ]
+        },
+        {
+          "blade": 5,
+          "points": [
+            {
+              "x_mm": 5.562,
+              "y_mm": -17.119
+            },
+            {
+              "x_mm": 14.611,
+              "y_mm": -13.793
+            },
+            {
+              "x_mm": 21.695,
+              "y_mm": -5.693
+            },
+            {
+              "x_mm": 24.3,
+              "y_mm": 6.033
+            },
+            {
+              "x_mm": 20.576,
+              "y_mm": 18.915
+            }
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "sim_id": "SIM-02",
+      "ticks": 52,
+      "vitality": 1.055036,
+      "coherence": 0.98751115,
+      "pass": true
+    },
+    {
+      "sim_id": "SIM-03",
+      "nodes": [
+        0.92576,
+        0.9627,
+        0.96085,
+        0.93305,
+        0.9234,
+        0.97044,
+        0.92243,
+        0.92231,
+        0.93469
+      ],
+      "equilibrium": 0.939514,
+      "pass": true
+    },
+    {
+      "sim_id": "SIM-04",
+      "stator_temp_c": 51.26,
+      "limit_c": 65.0,
+      "pass": true,
+      "classification": "SIMPLIFIED_ASSUMPTION_MODEL"
+    },
+    {
+      "sim_id": "SIM-05",
+      "driver_hz": 1121.0,
+      "ingress_hz": 1107.0,
+      "beat_hz": 14.0,
+      "ratio": 0.98751115,
+      "pass": true
+    },
+    {
+      "sim_id": "SIM-06",
+      "trials": 500,
+      "yield_pct": 100.0,
+      "pass": true,
+      "classification": "SEEDED_MONTE_CARLO_ESTIMATE"
+    },
+    {
+      "sim_id": "SIM-07",
+      "nodes": 12,
+      "delta_lambda": 0.001808,
+      "limit": 0.08,
+      "pass": true,
+      "classification": "NORMALIZED_RMS_DEVIATION_NOT_EIGENVALUE_PROOF"
+    },
+    {
+      "sim_id": "SIM-08",
+      "sov_total": 100000000,
+      "tkz_total": 10000000,
+      "prys_total": 1000000,
+      "treasury_sov": 70000000,
+      "circulating_sov": 30000000,
+      "conservation": true,
+      "pass": true,
+      "note": "Arithmetic only; no tokens or PoTel receipts minted."
+    }
+  ]
+}

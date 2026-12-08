@@ -1,0 +1,118 @@
+# storage triage 2026-12-04T04:20:56Z
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/sda32  52G  47G  4.8G  91% /data/user/0
+/dev/block/sda32  52G  47G  4.8G  91% /data/user/0
+/dev/block/sda32  52G  47G  4.8G  91% /data/user/0
+
+## ArcaneXus top directories
+2.5G	/data/data/com.termux/files/home/ArcaneXus
+1.3G	/data/data/com.termux/files/home/ArcaneXus/07_Revenue/recovered_from_drive
+1.3G	/data/data/com.termux/files/home/ArcaneXus/07_Revenue
+1.2G	/data/data/com.termux/files/home/ArcaneXus/08_Models
+464M	/data/data/com.termux/files/home/ArcaneXus/08_Models/general
+380M	/data/data/com.termux/files/home/ArcaneXus/08_Models/code
+332M	/data/data/com.termux/files/home/ArcaneXus/08_Models/experimental
+59M	/data/data/com.termux/files/home/ArcaneXus/app/build
+59M	/data/data/com.termux/files/home/ArcaneXus/app
+9.0M	/data/data/com.termux/files/home/ArcaneXus/build_stage/handoff_1
+9.0M	/data/data/com.termux/files/home/ArcaneXus/build_stage
+1.9M	/data/data/com.termux/files/home/ArcaneXus/13_Release_Governance
+1.9M	/data/data/com.termux/files/home/ArcaneXus/.gradle
+1.8M	/data/data/com.termux/files/home/ArcaneXus/13_Release_Governance/dist
+1.8M	/data/data/com.termux/files/home/ArcaneXus/.git
+1.7M	/data/data/com.termux/files/home/ArcaneXus/staging/drive_source
+1.7M	/data/data/com.termux/files/home/ArcaneXus/staging
+1.4M	/data/data/com.termux/files/home/ArcaneXus/.git/objects
+976K	/data/data/com.termux/files/home/ArcaneXus/.gradle/8.9
+881K	/data/data/com.termux/files/home/ArcaneXus/.gradle/9.9.3
+749K	/data/data/com.termux/files/home/ArcaneXus/02_Development_Environments
+366K	/data/data/com.termux/files/home/ArcaneXus/99_Reports
+347K	/data/data/com.termux/files/home/ArcaneXus/build
+343K	/data/data/com.termux/files/home/ArcaneXus/build/reports
+341K	/data/data/com.termux/files/home/ArcaneXus/04_Research_Library
+323K	/data/data/com.termux/files/home/ArcaneXus/src
+307K	/data/data/com.termux/files/home/ArcaneXus/sync_hub
+264K	/data/data/com.termux/files/home/ArcaneXus/sync_hub/drive_sync
+245K	/data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack
+241K	/data/data/com.termux/files/home/ArcaneXus/04_Research_Library/Universal_Knowledge_Compendium
+
+## home top directories
+7.9G	/data/data/com.termux/files/home
+2.5G	/data/data/com.termux/files/home/ArcaneXus
+1.7G	/data/data/com.termux/files/home/.gradle
+1.2G	/data/data/com.termux/files/home/ArcaneXus_Releases
+715M	/data/data/com.termux/files/home/whisper.cpp
+484M	/data/data/com.termux/files/home/.npm
+468M	/data/data/com.termux/files/home/android-sdk
+463M	/data/data/com.termux/files/home/.ollama
+432M	/data/data/com.termux/files/home/backups
+26M	/data/data/com.termux/files/home/projects
+21M	/data/data/com.termux/files/home/.cache
+20M	/data/data/com.termux/files/home/video_review
+5.6M	/data/data/com.termux/files/home/arcanexus_ops
+3.7M	/data/data/com.termux/files/home/.android
+3.6M	/data/data/com.termux/files/home/.claude-server-commander
+3.4M	/data/data/com.termux/files/home/src
+2.0M	/data/data/com.termux/files/home/ArcaneXus_Sovereign_Sync
+1.6M	/data/data/com.termux/files/home/.desktop-commander-device
+1018K	/data/data/com.termux/files/home/ArcaneXus-android
+516K	/data/data/com.termux/files/home/god
+363K	/data/data/com.termux/files/home/MorningStar_Drive
+284K	/data/data/com.termux/files/home/.config
+236K	/data/data/com.termux/files/home/xcover-ops
+218K	/data/data/com.termux/files/home/.local
+120K	/data/data/com.termux/files/home/downloads
+
+## largest files over 100MB
+1243.8 MB  /data/data/com.termux/files/home/ArcaneXus/07_Revenue/recovered_from_drive/snapshots/ArcaneXus_20261202T152508Z.tar
+ 465.0 MB  /data/data/com.termux/files/home/whisper.cpp/models/ggml-small.bin
+ 461.8 MB  /data/data/com.termux/files/home/ArcaneXus_Releases/02_MorningStar_Offline_AI_Pack/08_Models/general/Qwen3-0.6B.Q4_K_M.gguf
+ 461.8 MB  /data/data/com.termux/files/home/ArcaneXus/08_Models/general/Qwen3-0.6B.Q4_K_M.gguf
+ 461.8 MB  /data/data/com.termux/files/home/.ollama/models/blobs/sha256-7af3fdf842f87b24672f8a7f1dd50404043f0bfb71093ff91c31d2b49df4631d
+ 431.5 MB  /data/data/com.termux/files/home/backups/debian-pre-morningstar.tar.xz
+ 379.4 MB  /data/data/com.termux/files/home/ArcaneXus_Releases/02_MorningStar_Offline_AI_Pack/08_Models/code/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf
+ 379.4 MB  /data/data/com.termux/files/home/ArcaneXus/08_Models/code/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf
+ 331.0 MB  /data/data/com.termux/files/home/ArcaneXus_Releases/02_MorningStar_Offline_AI_Pack/08_Models/experimental/Qwen3-0.6B-Uncensored-Q3_K_M.gguf
+ 331.0 MB  /data/data/com.termux/files/home/ArcaneXus/08_Models/experimental/Qwen3-0.6B-Uncensored-Q3_K_M.gguf
+ 156.6 MB  /data/data/com.termux/files/home/.gradle/caches/9.9.3/transforms/07c9a64790a3d9d99dca1935d9d6f9ca/transformed/instrumented/instrumented-kotlin-compiler-embeddable-1.9.24.jar
+ 156.6 MB  /data/data/com.termux/files/home/.gradle/caches/8.9/transforms/0e6740e60ff5b65a9963eab1bf06753a/transformed/instrumented/instrumented-kotlin-compiler-embeddable-1.9.24.jar
+
+## cache sizes
+208K	/data/data/com.termux/files/usr/tmp
+208K	/data/data/com.termux/files/usr/tmp
+233M	/data/data/com.termux/files/home/.npm/_cacache
+176K	/data/data/com.termux/files/home/.npm/_logs
+21M	/data/data/com.termux/files/home/.cache
+1.6G	/data/data/com.termux/files/home/.gradle/caches
+3.7M	/data/data/com.termux/files/home/.android/cache
+463M	/data/data/com.termux/files/home/.ollama/models/blobs
+
+## Ollama blobs
+8
+0
+
+## git state
+count: 209
+size: 880.00 KiB
+in-pack: 0
+packs: 0
+size-pack: 0 bytes
+prune-packable: 0
+garbage: 0
+size-garbage: 0 bytes
+A  05_Runtime/SymbioticFabric/README.md
+A  05_Runtime/SymbioticFabric/__init__.py
+A  05_Runtime/SymbioticFabric/protocol.py
+A  05_Runtime/SymbioticFabric/tests/test_protocol.py
+?? tools/anx_converge.sh
+?? tools/ax_drive_sync.sh
+?? tools/hp_hvnr_telemetry.py
+?? tools/test_hp_hvnr_telemetry.py
+?? tools/test_ukc_gate.py
+?? tools/ukc_gate.py
+?? tools/ukc_scaffold.py
+dirty_count=11
+
+## package count
+346
+## end

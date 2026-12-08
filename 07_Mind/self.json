@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "cap": {},
+  "brier": 0.0,
+  "failures": [],
+  "mutating_dry_lock_turns": 0
+}

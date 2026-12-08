@@ -1,0 +1,82 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -euo pipefail
+
+ROOT="$HOME/ArcaneXus/08_Models"
+CLI="$PREFIX/bin/llama-cli"
+SERVER="$PREFIX/bin/llama-server"
+API_KEY_FILE="$HOME/.config/arcanexus/llama-api-keys.txt"
+
+usage() {
+  cat <<'EOF'
+ArcaneXus local model runner
+
+  ax-models list
+  ax-models general
+  ax-models code
+  ax-models experimental
+  ax-models ask general "prompt text"
+  ax-models ask code "prompt text"
+  ax-models ask experimental "prompt text"
+  ax-models serve general|code
+
+HTTP inference binds to 127.0.0.1:1131 and requires the local API key.
+Models are loaded on demand. No background service is enabled automatically.
+EOF
+}
+
+model_path() {
+  case "$1" in
+    general) printf '%s\n' "$ROOT/general/Qwen3-0.6B.Q4_K_M.gguf" ;;
+    code) printf '%s\n' "$ROOT/code/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf" ;;
+    experimental) printf '%s\n' "$ROOT/experimental/Qwen3-0.6B-Uncensored-Q3_K_M.gguf" ;;
+    *) echo "Unknown model role: $1" >&2; exit 2 ;;
+  esac
+}
+
+run_model() {
+  local role="$1"
+  shift
+  local model
+  model="$(model_path "$role")"
+  if [ ! -s "$model" ]; then
+    echo "Model file missing: $model" >&2
+    exit 3
+  fi
+  exec "$CLI" -m "$model" -t 2 -c 512 --simple-io --reasoning off "$@"
+}
+
+case "${1:-help}" in
+  help|-h|--help) usage ;;
+  list)
+    echo "ArcaneXus models:"
+    find "$ROOT" -type f -name '*.gguf' -printf '%P  %s bytes\n' 2>/dev/null | sort
+    echo
+    echo "Checksums:"
+    (cd "$ROOT" && sha256sum -c SHA256SUMS 2>&1) || true
+    ;;
+  general|code|experimental)
+    role="$1"; shift
+    run_model "$role" "$@"
+    ;;
+  ask)
+    [ "$#" -ge 3 ] || { usage; exit 2; }
+    role="$2"; shift 2
+    prompt="$*"
+    model="$(model_path "$role")"
+    [ -s "$model" ] || { echo "Model missing: $model" >&2; exit 3; }
+    exec "$CLI" -m "$model" -p "$prompt" -n 128 -t 2 -c 512 --single-turn --simple-io --reasoning off --no-display-prompt
+    ;;
+  serve)
+    [ "$#" -eq 2 ] || { usage; exit 2; }
+    role="$2"
+    case "$role" in general|code) ;; *) echo "Only general/code roles can be served on this device." >&2; exit 2 ;; esac
+    model="$(model_path "$role")"
+    [ -s "$model" ] || { echo "Model missing: $model" >&2; exit 3; }
+    [ -s "$API_KEY_FILE" ] || { echo "API key file missing: $API_KEY_FILE" >&2; exit 4; }
+    exec "$SERVER" -m "$model" --host 127.0.0.1 --port 1131 --ctx-size 512 --threads 2 --reasoning off --api-key-file "$API_KEY_FILE"
+    ;;
+  *)
+    usage
+    exit 2
+    ;;
+esac

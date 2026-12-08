@@ -1,0 +1,14 @@
+{
+  "schema": "anx.ukc.volume.v1",
+  "volume_id": "VOL-24",
+  "slug": "VOL-24_System_Operations_DevOps",
+  "title": "Infrastructure Ops, Bare-Metal Provisioning & System Health",
+  "allowed_tiers": [
+    "E1",
+    "E2"
+  ],
+  "entry_count": 0,
+  "last_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "status": "SCAFFOLDED_NOT_VERIFIED",
+  "created_utc": "2026-11-20T03:26:49.091668+00:00"
+}

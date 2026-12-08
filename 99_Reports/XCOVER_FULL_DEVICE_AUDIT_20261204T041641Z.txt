@@ -1,0 +1,988 @@
+ARCANEXUS / XCOVER PRO FULL DEVICE AUDIT
+UTC: 20261204T041641Z
+SCOPE: read-only inventory; secrets and key values intentionally excluded
+
+
+===== ANDROID DEVICE =====
+ro.product.manufacturer=samsung
+ro.product.brand=samsung
+ro.product.model=SM-G715U1
+ro.product.device=xcoverpro
+ro.product.name=xcoverproue
+ro.build.version.release=13
+ro.build.version.sdk=33
+ro.build.version.security_patch=2024-02-01
+ro.build.type=user
+ro.build.tags=release-keys
+ro.product.cpu.abi=arm64-v8a
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+-- termux --
+PREFIX=/data/data/com.termux/files/usr
+HOME=/data/data/com.termux/files/home
+SHELL=/data/data/com.termux/files/usr/bin/zsh
+
+===== KERNEL / OS =====
+Linux localhost 4.14.113-27176471 #1 SMP PREEMPT Fri Feb 2 14:38:28 KST 2024 aarch64 Android
+cat: /proc/version: Permission denied
+
+===== CPU / MEMORY =====
+/data/data/com.termux/files/usr/bin/bash: line 20: getconf: command not found
+MemTotal:        3657536 kB
+MemAvailable:     466528 kB
+SwapTotal:       4194300 kB
+SwapFree:        2304828 kB
+
+===== STORAGE =====
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/sda32  52G  47G  4.8G  91% /data/user/0
+/dev/fuse         52G  47G  4.8G  91% /storage/emulated
+2.5G	/data/data/com.termux/files/home/ArcaneXus
+363K	/data/data/com.termux/files/home/MorningStar_Drive
+484M	/data/data/com.termux/files/home/.npm
+715M	/data/data/com.termux/files/home/whisper.cpp
+468M	/data/data/com.termux/files/home/android-sdk
+
+===== TERMUX PACKAGES =====
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Listing...
+aapt2/stable,now 16.0.0.4-4 aarch64 [installed]
+abseil-cpp/stable,now 20260817.0 aarch64 [installed,automatic]
+age/stable,now 1:1.4.0 aarch64 [installed]
+alsa-lib/stable,now 1.2.16.1 aarch64 [installed,automatic]
+alsa-plugins/stable,now 1.2.12-1 aarch64 [installed,automatic]
+android-tools/stable,now 37.0.0p1-3 aarch64 [installed]
+apksigner/stable,now 37.0.0 all [installed]
+apt/stable,now 2.8.4 aarch64 [installed]
+arcanexus-core/now 1.0.0 all [installed,local]
+argp/stable,now 1.5.0-1 aarch64 [installed,automatic]
+attr/stable,now 2.6.0 aarch64 [installed,automatic]
+autoconf/stable,now 2.73 all [installed]
+automake/stable,now 1.20 all [installed]
+bash-completion/stable,now 2.18.0 all [installed]
+bash/stable,now 5.3.20 aarch64 [installed]
+bat/stable,now 0.27.0 aarch64 [installed]
+bc/stable,now 1.08.2-1 aarch64 [installed,automatic]
+binutils/stable,now 2.47 aarch64 [installed]
+bison/stable,now 3.8.2-4 aarch64 [installed,automatic]
+brotli/stable,now 1.2.1 aarch64 [installed,automatic]
+build-essential/stable,now 4.1 all [installed]
+bzip2/stable,now 1.0.8-8 aarch64 [installed]
+c-ares/stable,now 1.34.9 aarch64 [installed,automatic]
+ca-certificates-java/stable,now 1:2026.12.03 all [installed,automatic]
+ca-certificates/stable,now 1:2026.12.03 all [installed]
+clang/stable,now 21.1.8-3 aarch64 [installed]
+cloudflared/stable,now 2026.11.2 aarch64 [installed,upgradable to: 2026.12.0]
+cmake/stable,now 4.5.1 aarch64 [installed]
+cmocka/stable,now 2.0.4 aarch64 [installed,automatic]
+command-not-found/stable,now 3.5.0-22 aarch64 [installed]
+coreutils/stable,now 9.12 aarch64 [installed]
+curl/stable,now 8.23.0 aarch64 [installed]
+d8/stable,now 37.0.0 all [installed]
+dash/stable,now 0.5.13.6 aarch64 [installed]
+dbus/stable,now 1.16.4 aarch64 [installed,automatic]
+debianutils/stable,now 5.24 aarch64 [installed]
+dialog/stable,now 1.3-20260721-0 aarch64 [installed]
+diffutils/stable,now 3.12-2 aarch64 [installed]
+dnsutils/stable,now 9.20.31 aarch64 [installed]
+dos2unix/stable,now 7.5.7 aarch64 [installed]
+dpkg/stable,now 1.22.6-5 aarch64 [installed]
+dtc/stable,now 1.8.1 aarch64 [installed,automatic]
+ed/stable,now 1.22.6 aarch64 [installed]
+eza/stable,now 0.23.5 aarch64 [installed]
+fd/stable,now 10.5.2 aarch64 [installed]
+ffmpeg/stable,now 9.1-1 aarch64 [installed]
+fftw/stable,now 3.3.11 aarch64 [installed,automatic]
+file/stable,now 5.48-3 aarch64 [installed]
+findutils/stable,now 4.11.0 aarch64 [installed]
+fish/stable,now 4.9.3 aarch64 [installed]
+flex/stable,now 2.7.15 aarch64 [installed,automatic]
+fmt/stable,now 1:12.2.1 aarch64 [installed,automatic]
+fontconfig/stable,now 2.18.4 aarch64 [installed,automatic]
+freetype/stable,now 2.15.0 aarch64 [installed,automatic]
+fribidi/stable,now 1.0.18 aarch64 [installed,automatic]
+fzf/stable,now 0.75.0 aarch64 [installed]
+game-music-emu/stable,now 0.6.6 aarch64 [installed,automatic]
+gawk/stable,now 5.4.2 aarch64 [installed]
+gdbm/stable,now 1.26-1 aarch64 [installed,automatic]
+gh/stable,now 2.106.0 aarch64 [installed,upgradable to: 2.106.1]
+giflib/stable,now 6.1.3 aarch64 [installed,automatic]
+git/stable,now 2.56.1-1 aarch64 [installed]
+glib/stable,now 2.90.2 aarch64 [installed,automatic]
+glslang/stable,now 16.7.0 aarch64 [installed,automatic]
+gnupg/stable,now 2.5.24 aarch64 [installed]
+gperf/stable,now 3.3-1 aarch64 [installed,automatic]
+gpgv/stable,now 2.5.24 aarch64 [installed]
+gradle/stable,now 1:9.9.3 all [installed]
+graphene/stable,now 1.10.8-3 aarch64 [installed,automatic]
+grep/stable,now 3.12-3 aarch64 [installed]
+gst-plugins-base/stable,now 1.28.9 aarch64 [installed,automatic]
+gstreamer/stable,now 1.28.9 aarch64 [installed,automatic]
+gzip/stable,now 1.15 aarch64 [installed]
+harfbuzz/stable,now 15.2.0 aarch64 [installed,automatic]
+highway/stable,now 1.4.0-1 aarch64 [installed,automatic]
+htop/stable,now 3.5.3 aarch64 [installed]
+inetutils/stable,now 2.8-1 aarch64 [installed]
+iproute2/stable,now 7.3.0 aarch64 [installed]
+jack2/stable,now 1.9.22-2 aarch64 [installed,automatic]
+jq/stable,now 1.8.2 aarch64 [installed]
+json-c/stable,now 0.19 aarch64 [installed,automatic]
+jsoncpp/stable,now 1.9.8 aarch64 [installed,automatic]
+krb5/stable,now 1.22.3 aarch64 [installed,automatic]
+ldns/stable,now 1.9.2 aarch64 [installed,automatic]
+leptonica/stable,now 1.87.0 aarch64 [installed,automatic]
+less/stable,now 710 aarch64 [installed]
+libacl/stable,now 2.4.0 aarch64 [installed,automatic]
+libandroid-execinfo/stable,now 0.1-3 aarch64 [installed,automatic]
+libandroid-glob/stable,now 0.6-3 aarch64 [installed]
+libandroid-posix-semaphore/stable,now 0.1-4 aarch64 [installed,automatic]
+libandroid-selinux/stable,now 14.0.0.11-2 aarch64 [installed]
+libandroid-shmem/stable,now 0.7 aarch64 [installed,automatic]
+libandroid-spawn/stable,now 0.3 aarch64 [installed,automatic]
+libandroid-stub/stable,now 30-3 aarch64 [installed,automatic]
+libandroid-support/stable,now 29-1 aarch64 [installed]
+libandroid-sysv-semaphore/stable,now 0.1-1 aarch64 [installed,automatic]
+libandroid-utimes/stable,now 0.4 aarch64 [installed,automatic]
+libaom/stable,now 3.15.3 aarch64 [installed,automatic]
+libarchive/stable,now 3.8.11 aarch64 [installed,automatic]
+libass/stable,now 0.17.5 aarch64 [installed,automatic]
+libassuan/stable,now 3.0.2-1 aarch64 [installed]
+libbluray/stable,now 1.5.2 aarch64 [installed,automatic]
+libbs2b/stable,now 3.1.0-2 aarch64 [installed,automatic]
+libbsd/stable,now 0.12.2 aarch64 [installed,automatic]
+libbz2/stable,now 1.0.8-8 aarch64 [installed]
+libc++/stable,now 30 aarch64 [installed]
+libcairo/stable,now 1.18.6 aarch64 [installed,automatic]
+libcap-ng/stable,now 2:1.0 aarch64 [installed]
+libcap/stable,now 2.78 aarch64 [installed,automatic]
+libcompiler-rt/stable,now 21.1.8-3 aarch64 [installed,automatic]
+libcrypt/stable,now 0.2-6 aarch64 [installed,automatic]
+libcurl/stable,now 8.23.0 aarch64 [installed]
+libdav1d/stable,now 1.5.5 aarch64 [installed,automatic]
+libdb/stable,now 18.1.40-6 aarch64 [installed,automatic]
+libdrm/stable,now 2.4.134 aarch64 [installed,automatic]
+libdvdnav/stable,now 7.0.0 aarch64 [installed,automatic]
+libdvdread/stable,now 7.1.1 aarch64 [installed,automatic]
+libdw/stable,now 0.197 aarch64 [installed,automatic]
+libedit/stable,now 20260512-3.1-0 aarch64 [installed,automatic]
+libelf/stable,now 0.197 aarch64 [installed,automatic]
+libevent/stable,now 2.1.13 aarch64 [installed]
+libexpat/stable,now 2.11.0 aarch64 [installed,automatic]
+libffi/stable,now 3.8.2 aarch64 [installed,automatic]
+libflac/stable,now 1.5.0-1 aarch64 [installed,automatic]
+libgcrypt/stable,now 1.12.4 aarch64 [installed]
+libgit2/stable,now 1.9.7 aarch64 [installed,automatic]
+libglvnd/stable,now 1.7.0-1 aarch64 [installed,automatic]
+libgmp/stable,now 6.3.0-2 aarch64 [installed]
+libgnutls/stable,now 3.8.14 aarch64 [installed]
+libgpg-error/stable,now 1.61 aarch64 [installed]
+libgraphite/stable,now 1.3.15 aarch64 [installed,automatic]
+libiconv/stable,now 1.19.1 aarch64 [installed]
+libicu/stable,now 79.1 aarch64 [installed,automatic]
+libidn2/stable,now 2.3.8-1 aarch64 [installed]
+libjpeg-turbo/stable,now 3.2.1 aarch64 [installed,automatic]
+libjxl/stable,now 0.13.0 aarch64 [installed,automatic]
+libksba/stable,now 1.9.1 aarch64 [installed,automatic]
+libllvm/stable,now 21.1.8-3 aarch64 [installed,automatic]
+libltdl/stable,now 2.6.2 aarch64 [installed,automatic]
+liblz4/stable,now 1.11.1 aarch64 [installed]
+liblzma/stable,now 5.8.4 aarch64 [installed,upgradable to: 5.8.5]
+liblzo/stable,now 2.10-5 aarch64 [installed,automatic]
+libmagic/stable,now 5.48-3 aarch64 [installed,automatic]
+libmd/stable,now 1.3.0 aarch64 [installed]
+libmp3lame/stable,now 4.0-1 aarch64 [installed,automatic]
+libmpfr/stable,now 4.2.2 aarch64 [installed]
+libmpg123/stable,now 1.33.7 aarch64 [installed,automatic]
+libmysofa/stable,now 1.3.5 aarch64 [installed,automatic]
+libnettle/stable,now 4.0+really3.10.2 aarch64 [installed]
+libnfs/stable,now 8.1.0 aarch64 [installed,automatic]
+libnghttp2/stable,now 1.71.0 aarch64 [installed]
+libnghttp3/stable,now 1.19.0 aarch64 [installed]
+libngtcp2/stable,now 1.26.0 aarch64 [installed,automatic]
+libnpth/stable,now 1.8 aarch64 [installed]
+libogg/stable,now 1.3.6-1 aarch64 [installed,automatic]
+libopencore-amr/stable,now 0.1.6-1 aarch64 [installed,automatic]
+libopenmpt/stable,now 0.8.10 aarch64 [installed,automatic]
+libopus/stable,now 1.6.1 aarch64 [installed,automatic]
+liborc/stable,now 0.4.44 aarch64 [installed,automatic]
+libpcap/stable,now 1.11.1 aarch64 [installed,automatic]
+libpixman/stable,now 0.46.4-1 aarch64 [installed,automatic]
+libplacebo/stable,now 7.387.0 aarch64 [installed,automatic]
+libplist/stable,now 2.8.1 aarch64 [installed]
+libpng/stable,now 1.6.59 aarch64 [installed,automatic]
+libpopt/stable,now 1.19-3 aarch64 [installed,automatic]
+libprotobuf/stable,now 2:36.2-1 aarch64 [installed,automatic]
+librav1e/stable,now 0.8.1 aarch64 [installed,automatic]
+libresolv-wrapper/stable,now 1.1.8 aarch64 [installed,automatic]
+libsamplerate/stable,now 0.2.2-4 aarch64 [installed,automatic]
+libsasl/stable,now 2.1.28-3 aarch64 [installed,automatic]
+libslirp/stable,now 4.9.7 aarch64 [installed,automatic]
+libsmartcols/stable,now 2.42.4 aarch64 [installed]
+libsndfile/stable,now 1.2.2-3 aarch64 [installed,automatic]
+libsodium/stable,now 1.0.22-1 aarch64 [installed,automatic]
+libsoxr/stable,now 0.1.3-8 aarch64 [installed,automatic]
+libspice-protocol/stable,now 0.14.5 all [installed,automatic]
+libspice-server/stable,now 0.16.0-1 aarch64 [installed,automatic]
+libsqlite/stable,now 3.54.1-2 aarch64 [installed,automatic]
+libsrt/stable,now 1.5.7 aarch64 [installed,automatic]
+libssh2/stable,now 1.11.1-2 aarch64 [installed]
+libssh/stable,now 0.12.2 aarch64 [installed,automatic]
+libtalloc/stable,now 2.5.0 aarch64 [installed,automatic]
+libtasn1/stable,now 4.21.0 aarch64 [installed,automatic]
+libtheora/stable,now 1.2.0-1 aarch64 [installed,automatic]
+libtiff/stable,now 4.7.2 aarch64 [installed,automatic]
+libtirpc/stable,now 1.3.8 aarch64 [installed]
+libtool/stable,now 2.6.2 aarch64 [installed]
+libudfread/stable,now 1.2.0 aarch64 [installed,automatic]
+libunbound/stable,now 1.26.2 aarch64 [installed]
+libunistring/stable,now 1.5 aarch64 [installed]
+liburcu/stable,now 0.15.7 aarch64 [installed,automatic]
+libusb/stable,now 1.0.30 aarch64 [installed]
+libusbredir/stable,now 0.15.0 aarch64 [installed,automatic]
+libuuid/stable,now 2.42.4 aarch64 [installed,automatic]
+libuv/stable,now 1.53.0 aarch64 [installed,automatic]
+libv4l/stable,now 1.32.0-1 aarch64 [installed,automatic]
+libvidstab/stable,now 1.1.2 aarch64 [installed,automatic]
+libvmaf/stable,now 3.2.1 aarch64 [installed,automatic]
+libvo-amrwbenc/stable,now 0.1.3-2 aarch64 [installed,automatic]
+libvorbis/stable,now 1.3.7-4 aarch64 [installed,automatic]
+libvpx/stable,now 1:1.17.0 aarch64 [installed,automatic]
+libwayland/stable,now 1.26.0 aarch64 [installed,automatic]
+libwebp/stable,now 1.6.0.0.0.1+really1.6.0 aarch64 [installed,automatic]
+libwebrtc-audio-processing/stable,now 2.1 aarch64 [installed,automatic]
+libx11/stable,now 1.8.14 aarch64 [installed,automatic]
+libx264/stable,now 1:0.164.3191-1 aarch64 [installed,automatic]
+libx265/stable,now 4.3 aarch64 [installed,automatic]
+libxau/stable,now 1.0.12-2 aarch64 [installed,automatic]
+libxcb/stable,now 1.17.0-1 aarch64 [installed,automatic]
+libxdmcp/stable,now 1.1.5-2 aarch64 [installed,automatic]
+libxext/stable,now 1.3.7 aarch64 [installed,automatic]
+libxfixes/stable,now 6.0.2 aarch64 [installed,automatic]
+libxft/stable,now 2.3.9-1 aarch64 [installed,automatic]
+libxi/stable,now 1.8.4 aarch64 [installed,automatic]
+libxml2/stable,now 2.15.4-1 aarch64 [installed,automatic]
+libxrender/stable,now 0.9.13 aarch64 [installed,automatic]
+libxshmfence/stable,now 1.3.3-1 aarch64 [installed,automatic]
+libxss/stable,now 1.2.5 aarch64 [installed,automatic]
+libxtst/stable,now 1.2.6 aarch64 [installed,automatic]
+libxv/stable,now 1.0.13-1 aarch64 [installed,automatic]
+libxxf86vm/stable,now 1.1.7 aarch64 [installed,automatic]
+libzimg/stable,now 3.0.6 aarch64 [installed,automatic]
+libzmq/stable,now 4.3.5-2 aarch64 [installed,automatic]
+libzopfli/stable,now 1.0.3-5 aarch64 [installed,automatic]
+littlecms/stable,now 2.20 aarch64 [installed,automatic]
+llama-cpp/stable,now 1.1.0 aarch64 [installed]
+lld/stable,now 21.1.8-3 aarch64 [installed,automatic]
+llvm/stable,now 21.1.8-3 aarch64 [installed,automatic]
+lsof/stable,now 4.99.7 aarch64 [installed]
+lua54/stable,now 5.4.9 aarch64 [installed,automatic]
+lz4/stable,now 1.11.1 aarch64 [installed,automatic]
+m4/stable,now 1.4.21 aarch64 [installed,automatic]
+make/stable,now 4.4.1-1 aarch64 [installed]
+mandoc/stable,now 1.14.6-8 aarch64 [installed]
+mesa-vulkan-icd-swrast/stable,now 26.3.1 aarch64 [installed,automatic]
+mesa/stable,now 26.3.1 aarch64 [installed,automatic]
+mosh/stable,now 1.4.0-20 aarch64 [installed]
+nano/stable,now 9.3 aarch64 [installed]
+ncurses-ui-libs/stable,now 6.6.20260307+really6.5.20250830 aarch64 [installed,automatic]
+ncurses-utils/stable,now 6.6.20260307+really6.5.20250830 aarch64 [installed,automatic]
+ncurses/stable,now 6.6.20260307+really6.5.20250830 aarch64 [installed]
+ndk-sysroot/stable,now 30 aarch64 [installed,automatic]
+net-tools/stable,now 2.10.0-2 aarch64 [installed]
+netcat-openbsd/stable,now 1.239-1-0 aarch64 [installed]
+nmap/stable,now 7.993 aarch64 [installed]
+nodejs-lts/now 24.22.3 aarch64 [installed,upgradable to: 24.23.0]
+npm/stable,now 12.2.3 all [installed,automatic]
+ocl-icd/stable,now 2.3.5 aarch64 [installed,automatic]
+ollama/stable,now 0.40.19 aarch64 [installed]
+oniguruma/stable,now 6.9.10-1 aarch64 [installed,automatic]
+opengl/stable,now 4.5 all [installed,automatic]
+openjdk-17-x/stable,now 17.0.21.1 aarch64 [installed,automatic]
+openjdk-17/stable,now 17.0.21.1 aarch64 [installed]
+openjdk-21-x/stable,now 21.0.13.1 aarch64 [installed,automatic]
+openjdk-21/stable,now 21.0.13.1 aarch64 [installed,automatic]
+openjpeg/stable,now 2.5.4 aarch64 [installed,automatic]
+openssh-sftp-server/stable,now 10.6p2 aarch64 [installed,automatic]
+openssh/stable,now 10.6p2 aarch64 [installed]
+openssl-tool/stable,now 1:3.6.5 aarch64 [installed,automatic]
+openssl/stable,now 1:3.6.5 aarch64 [installed]
+ovmf/stable,now 20231122-16.fc40-0 all [installed]
+p11-kit/stable,now 0.26.6 aarch64 [installed,automatic]
+pandoc/stable,now 3.14 aarch64 [installed]
+pango/stable,now 1.58.2 aarch64 [installed,automatic]
+patch/stable,now 2.8.1 aarch64 [installed]
+pcre2/stable,now 10.49 aarch64 [installed]
+perl/stable,now 5.44.0-1 aarch64 [installed,automatic]
+pinentry/stable,now 1.3.3 aarch64 [installed,automatic]
+pkg-config/stable,now 0.29.2-3 aarch64 [installed]
+procps/stable,now 4.0.7-2 aarch64 [installed]
+proot-distro/stable,now 5.11.0 all [installed]
+proot/stable,now 5.1.107.104 aarch64 [installed,automatic]
+psmisc/stable,now 23.7-1 aarch64 [installed]
+pulseaudio/stable,now 17.0-5 aarch64 [installed]
+pv/stable,now 1.12.7-1 aarch64 [installed]
+python-cryptography/stable,now 51.0.0 aarch64 [installed]
+python-ensurepip-wheels/stable,now 3.14.10-2 all [installed,automatic]
+python-pip/stable,now 26.3-1 all [installed]
+python-tkinter/stable,now 9.1.0-1 aarch64 [installed,automatic]
+python/stable,now 3.14.10-2 aarch64 [installed]
+qemu-common/stable,now 1:11.1.4 aarch64 [installed,automatic]
+qemu-system-x86-64-headless/stable,now 1:11.1.4 aarch64 [installed]
+qemu-utils/stable,now 1:11.1.4 aarch64 [installed]
+ranger/stable,now 1.9.4-2 all [installed]
+rclone/stable,now 1.76.0 aarch64 [installed]
+readline/stable,now 8.3.6 aarch64 [installed]
+resolv-conf/stable,now 1.3-1 all [installed]
+rhash/stable,now 1.4.6-1 aarch64 [installed,automatic]
+ripgrep/stable,now 16.0.0 aarch64 [installed]
+root-repo/stable,now 2.4-2 all [installed]
+rsync/stable,now 3.5.2 aarch64 [installed]
+rubberband/stable,now 4.0.0-1 aarch64 [installed,automatic]
+runit/stable,now 2.3.1-1 aarch64 [installed,automatic]
+sd/stable,now 1.1.0 aarch64 [installed]
+sed/stable,now 4.10 aarch64 [installed]
+shellcheck/stable,now 0.12.0 aarch64 [installed]
+socat/stable,now 1.8.1.3 aarch64 [installed]
+speexdsp/stable,now 1.2.1-1 aarch64 [installed,automatic]
+sqlite/stable,now 3.54.1-2 aarch64 [installed]
+strace/stable,now 7.3 aarch64 [installed]
+stunnel/stable,now 5.82 aarch64 [installed]
+svt-av1/stable,now 4.3.0 aarch64 [installed,automatic]
+tar/stable,now 1.35-3 aarch64 [installed]
+tcl/stable,now 9.1.0 aarch64 [installed,automatic]
+termux-am-socket/stable,now 1.5.0-1 aarch64 [installed]
+termux-am/stable,now 0.8.1 all [installed]
+termux-api/stable,now 0.60.1 aarch64 [installed]
+termux-auth/stable,now 1.5.0-1 aarch64 [installed,automatic]
+termux-core/stable,now 0.4.0-1 aarch64 [installed]
+termux-exec/stable,now 1:2.5.0-1 aarch64 [installed]
+termux-keyring/stable,now 3.15 all [installed]
+termux-licenses/stable,now 2.2 all [installed]
+termux-services/stable,now 0.13-1 all [installed]
+termux-tools/stable,now 1.46.0+really1.45.0-1 aarch64 [installed]
+termux-x11-nightly/x11,now 1.03.01-6 all [installed]
+tesseract/stable,now 5.5.5 aarch64 [installed]
+tig/stable,now 2.6.1 aarch64 [installed]
+tk/stable,now 9.1.0-1 aarch64 [installed,automatic]
+tmux/stable,now 3.8 aarch64 [installed]
+tree/stable,now 2.3.2 aarch64 [installed]
+ttf-dejavu/stable,now 2.37-8 all [installed,automatic]
+tur-repo/stable,now 1.0.2 all [installed]
+unzip/stable,now 6.0-11 aarch64 [installed]
+utf8proc/stable,now 2.12.0 aarch64 [installed,automatic]
+util-linux/stable,now 2.42.4 aarch64 [installed]
+vim/stable,now 9.2.1450 aarch64 [installed]
+vulkan-icd/stable,now 0.1-1 all [installed,automatic]
+vulkan-loader-generic/stable,now 1.4.369 aarch64 [installed,automatic]
+vulkan-loader/stable,now 0.0.3 all [installed,automatic]
+wget/stable,now 1.25.0-1 aarch64 [installed]
+which/stable,now 2.26 aarch64 [installed]
+whois/stable,now 5.6.6 aarch64 [installed]
+wireguard-tools/stable,now 1.0.20260223 aarch64 [installed]
+x11-repo/stable,now 8.4-1 all [installed]
+xkeyboard-config/x11,now 2.49 all [installed,automatic]
+xorg-util-macros/stable,now 1.20.2 all [installed,automatic]
+xorgproto/stable,now 2026.1 all [installed,automatic]
+xvidcore/stable,now 1.3.7-1 aarch64 [installed,automatic]
+xxd/stable,now 9.2.1450 aarch64 [installed,automatic]
+xxhash/stable,now 0.8.4 aarch64 [installed]
+xz-utils/stable,now 5.8.4 aarch64 [installed,upgradable to: 5.8.5]
+zip/stable,now 3.0-7 aarch64 [installed]
+zlib/stable,now 1.4 aarch64 [installed]
+zsh-completions/stable,now 0.36.0 all [installed,automatic]
+zsh/stable,now 5.9.2-2 aarch64 [installed]
+zstd/stable,now 1.6.0 aarch64 [installed]
+
+===== ANDROID USER APPS =====
+package:md.obsidian
+package:com.google.android.apps.photos
+package:com.appriss.mobilepatrol
+package:com.termux.widget
+package:com.eet.settings.launcher
+package:ai.x.grok
+package:com.snapchat.android
+package:com.google.android.apps.youtube.music
+package:com.facebook.orca
+package:com.termux.tasker
+package:ai.mistral.chat
+package:com.squareup.cash
+package:com.google.android.apps.tasks
+package:com.yamaha.av.musiccastcontroller
+package:com.facebook.aura
+package:com.google.android.apps.docs
+package:com.google.android.contactkeys
+package:com.anthropic.claude
+package:com.google.android.verifier
+package:com.vikktoria
+package:com.dropbox.android
+package:com.github.android
+package:com.samsung.android.app.tips
+package:com.termux.api
+package:com.apple.atve.androidtv.appletv
+package:com.enflick.android.TextNow
+package:id.selfid
+package:org.fdroid.fdroid
+package:com.openai.chatgpt
+package:com.samsung.android.app.notes
+package:com.google.android.videos
+package:io.metamask
+package:com.utorrent.client
+package:com.google.android.apps.bard
+package:com.google.android.apps.agentspace
+package:com.vertex.cortex
+package:com.termux.styling
+package:moe.shizuku.privileged.api
+package:com.termux
+package:com.microsoft.office.officehubrow
+package:com.arcanexus.personal
+package:com.twitter.android
+package:com.ai.venice
+package:com.sakai.txtmaker
+package:com.google.android.apps.authenticator2
+package:com.google.android.apps.labs.language.tailwind
+package:com.termux.gui
+
+===== NETWORK INTERFACES / ROUTES =====
+Cannot bind netlink socket: Permission denied
+Cannot bind netlink socket: Permission denied
+Cannot bind netlink socket: Permission denied
+
+===== LISTENING SOCKETS =====
+Cannot open netlink socket: Permission denied
+Cannot open netlink socket: Permission denied
+Netid State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+
+===== RUNNING SERVICES =====
+cloudflared: down: cloudflared: 29539s; run: log: (pid 3863) 29539s
+ssh-agent: run: ssh-agent: (pid 3861) 29539s; run: log: (pid 3860) 29539s
+sshd: run: sshd: (pid 3867) 29539s; run: log: (pid 3866) 29539s
+tx11: down: tx11: 29539s; run: log: (pid 3862) 29539s
+tx11-xfce4: down: tx11-xfce4: 29539s; run: log: (pid 3864) 29539s
+
+===== RUNNING PROCESSES =====
+error: improper AIX field descriptor
+
+Usage:
+ ps [options]
+
+ Try 'ps --help <simple|list|output|threads|misc|all>'
+  or 'ps --help <s|l|o|t|m|a>'
+ for additional help text.
+
+For more details see ps(1).
+
+===== CUSTOM ENVIRONMENT (NAMES ONLY) =====
+-- /data/data/com.termux/files/home/.arcanexus_env
+-- /data/data/com.termux/files/home/.arcanexus_server.env
+ARCANEXUS_TOKEN=<value-redacted>
+-- /data/data/com.termux/files/home/ArcaneXus/state/architecture.env
+ARCANEXUS_SUBSTRATE=<value-redacted>
+ARCANEXUS_GOVERNANCE=<value-redacted>
+ARCANEXUS_SHELL=<value-redacted>
+ARCANEXUS_INVARIANT=<value-redacted>
+ARCANEXUS_SHM=<value-redacted>
+-- /data/data/com.termux/files/home/ArcaneXus/state/identity.env
+ARCANEXUS_IDENTITY=<value-redacted>
+ARCANEXUS_COORDINATE=<value-redacted>
+ARCANEXUS_STATE=<value-redacted>
+ARCANEXUS_DISPLAY=<value-redacted>
+ARCANEXUS_PORT=<value-redacted>
+ARCANEXUS_ROOT=<value-redacted>
+-- /data/data/com.termux/files/home/ArcaneXus/scripts/xcover_edge.env
+
+===== CUSTOM WORKSPACE INVENTORY =====
+-- top-level ArcaneXus
+d .git
+d .gradle
+d .hackgodz
+d .hackgodz/backup
+d 00_Void
+d 01_Systems_Architecture
+d 02_Development_Environments
+d 02_Development_Environments/Convergence
+d 02_Development_Environments/MobileThrone
+d 02_Development_Environments/MorningStar
+d 02_Development_Environments/OneStack
+d 02_Development_Environments/RemainingSubsystems
+d 02_Development_Environments/Termux
+d 02_Development_Environments/ipv6_defense_lab
+d 03_Operations
+d 03_Operations/__pycache__
+d 03_Operations/tests
+d 03_Operations/tools
+d 04_Research_Library
+d 04_Research_Library/External_Arsenal
+d 04_Research_Library/HP_HVNR_PreBuild
+d 04_Research_Library/Universal_Knowledge_Compendium
+d 05_Runtime
+d 05_Runtime/SymbioticFabric
+d 05_Runtime/__pycache__
+d 06_Ledger
+d 06_Ledger/__pycache__
+d 06_Ledger/tests
+d 07_Mind
+d 07_Mind/__pycache__
+d 07_Mind/conversations
+d 07_Mind/tests
+d 07_Recovery
+d 07_Recovery/termux_polish_20261118
+d 07_Revenue
+d 07_Revenue/recovered_from_drive
+d 08_Models
+d 08_Models/audio
+d 08_Models/code
+d 08_Models/embeddings
+d 08_Models/experimental
+d 08_Models/general
+d 08_Models/reasoning
+d 08_Models/vision
+d 09_Mirror
+d 09_Recovery_Snapshots
+d 13_Release_Governance
+d 13_Release_Governance/__pycache__
+d 13_Release_Governance/dist
+d 99_Reports
+d 99_Reports/__pycache__
+d 99_Reports/inventory_20261116_223107
+d 99_Reports/release_preflight_20261118
+d __pycache__
+d agents
+d anx_deploy
+d app
+d app/build
+d app/src
+d audit
+d backups
+d backups/pre-max-20261202-215853
+d bin
+d bin/__pycache__
+d build
+d build_stage
+d build_stage/handoff_1
+d build_stage/sandisk_kit
+d config
+d core
+d dashboard
+d data
+d docs
+d gradle
+d gradle/wrapper
+d history
+d interfaces
+d invoices
+d ledger
+d logs
+d memory
+d models
+d morningstar
+d morningstar/__pycache__
+d morningstar/dist
+d notes
+d projects
+d release
+d runtime
+d runtime_proper_interfaces
+d scripts
+d scripts/__pycache__
+d services
+d source
+d source/__pycache__
+d source/pydantic
+d sovscript
+d sovsh
+d src
+d src/.git
+d src/.github
+d src/arcanexus-app
+d staging
+d staging/drive_source
+d state
+d sync_hub
+d sync_hub/drive_sync
+d tmp
+d tools
+d tools/__pycache__
+d ui
+f .gitattributes
+f .gitignore
+f .hackgodz/manifest_20261120T025621Z.tsv
+f .hackgodz/manifest_20261203T032556Z.tsv
+f .hackgodz/plan_20261120T025636Z.tsv
+f .hackgodz/policy.conf
+f 00_Void/UNIFIED_REALITY_SPEC.md
+f 01_Systems_Architecture/ARCanEXUS_MAX_ARTIFACT_REGISTRY.json
+f 01_Systems_Architecture/IMPLEMENTATION_STATUS.md
+f 01_Systems_Architecture/IMPLEMENTATION_STATUS.md.pre_filesystem_reconcile_20261119.bak
+f 01_Systems_Architecture/IMPLEMENTATION_STATUS.md.pre_stage2_execution_20261119.bak
+f 01_Systems_Architecture/IMPLEMENTATION_STATUS.md.pre_topology.bak
+f 01_Systems_Architecture/IMPLEMENTATION_STATUS.md.pre_xcover_closeout_20261120.bak
+f 01_Systems_Architecture/XCover_Dell_Termux_Tutorial.md
+f 03_Operations/README.md
+f 03_Operations/model_stage.log
+f 05_Runtime/arcanexus.py
+f 05_Runtime/arcanexus.py.pre_ops_mobile.bak
+f 05_Runtime/command_registry.py
+f 05_Runtime/familiar_engine.py
+f 05_Runtime/operator_runtime.py
+f 05_Runtime/operator_runtime.py.pre_registry.bak
+f 05_Runtime/state.json
+f 05_Runtime/test_command_registry.py
+f 05_Runtime/test_familiar_engine.py
+f 05_Runtime/test_operator_runtime.py
+f 06_Ledger/chain.py
+f 06_Ledger/events.jsonl
+f 06_Ledger/events.jsonl.lock
+f 07_Mind/README.md
+f 07_Mind/dream.jsonl
+f 07_Mind/episodes.jsonl
+f 07_Mind/loom_weaver.py
+f 07_Mind/mind_core.py
+f 07_Mind/morningstar_runtime.py
+f 07_Mind/procedural.json
+f 07_Mind/self.json
+f 07_Mind/semantic.jsonl
+f 07_Revenue/AR_ONE_STATE.json
+f 07_Revenue/AR_ONE_STATE.json.sha256
+f 07_Revenue/AR_ONE_STATE_README.md
+f 07_Revenue/ar_one_state.py
+f 08_Models/README.md
+f 08_Models/SHA256SUMS
+f 09_Mirror/README.md
+f 09_Mirror/push.sh
+f 09_Mirror/verify.sh
+f 09_Recovery_Snapshots/phone_doctor_20261118.log
+f 13_Release_Governance/RELEASE_READINESS.md
+f 13_Release_Governance/build_xcover_release.py
+f 13_Release_Governance/build_xcover_release_v1_0_1.py
+f 99_Reports/ALL_FOUR_PACKAGE_EXECUTION_20261119.md
+f 99_Reports/FINAL_CONVERGENCE_INSPECTION_20261117.txt
+f 99_Reports/FINAL_RELEASE_VERIFICATION_20261117.txt
+f 99_Reports/FINAL_RELEASE_VERIFICATION_20261117_v1.0.1.txt
+f 99_Reports/MASTER_RECONCILIATION_CONTROL_20261202.md
+f 99_Reports/MAX_CONVERGENCE_20261116.md
+f 99_Reports/MILESTONE_20261118_MODEL_PORTABILITY.md
+f 99_Reports/MORNINGSTAR_XCOVER_DEPLOYMENT_20261202.md
+f 99_Reports/RELEASE_CONVERGENCE_20261117.md
+f 99_Reports/XCOVER_CONVERGENCE_20261202T154655Z.md
+f 99_Reports/XCOVER_CONVERGENCE_20261202T154731Z.md
+f 99_Reports/XCOVER_CONVERGENCE_20261202T154839Z.md
+f 99_Reports/XCOVER_CONVERGENCE_20261202T160333Z.md
+f 99_Reports/XCOVER_CONVERGENCE_20261202T194040Z.md
+f 99_Reports/XCOVER_CONVERGENCE_20261203T004526Z.md
+f 99_Reports/XCOVER_FILESYSTEM_RECONCILIATION_20261119.md
+f 99_Reports/XCOVER_FULL_DEVICE_AUDIT_20261204T041641Z.txt
+f 99_Reports/XCOVER_LIVE_INSTALL_RECONCILIATION_20261202.md
+f 99_Reports/XCOVER_SOFTWARE_MILESTONE_CLOSEOUT_20261120.md
+f 99_Reports/XCOVER_STORAGE_AUDIT_20261117.md
+f 99_Reports/arcanexus_max_reconcile.py
+f 99_Reports/baseline_20261116_223107.md
+f 99_Reports/max_artifact_audit.py
+f 99_Reports/sim_01_08_report.json
+f __pycache__/audit_wallets.cpython-314.pyc
+f app/build.gradle
+f app/build.gradle.pre_morningstar_release.bak
+f audit/XCOVER_AUDIT.json
+f audit/XCOVER_PREFLIGHT.json
+f audit/device-baseline-20261202-215853.txt
+f audit/health-20261202-220522.txt
+f audit/packages-installed-20261202-215853.txt
+f audit/packages-skipped-20261202-215853.txt
+f audit/xcover-bootstrap-20261202-215853.log
+f audit/xcover_audit.py
+f audit/xcover_preflight.py
+f audit_wallets.py
+f bin/anx_check_all_wallets.sh
+f bin/anx_rclone_vault_sync.sh
+f bin/debian
+f bin/health
+f bin/nyx
+f bin/xcover-start
+f build.gradle
+f gradle.properties
+f gradlew
+f gradlew.bat
+f local.properties
+f logs/anx_dell_termux_unified_sync_receipt.json
+f logs/convergence_20261202T154655Z.log
+f logs/convergence_20261202T154731Z.log
+f logs/convergence_20261202T154839Z.log
+f logs/convergence_20261202T160333Z.log
+f logs/convergence_20261202T194040Z.log
+f logs/convergence_20261203T004526Z.log
+f logs/drive_reconcile_20261120T024943Z.log
+f logs/drive_sync_20261120T032839Z.log
+f logs/drive_sync_20261120T033037Z.log
+f logs/drive_sync_20261120T033126Z.log
+f logs/drive_sync_20261203T032615Z.log
+f logs/hackgodz_20261120T025612Z.log
+f logs/hackgodz_20261120T025621Z.log
+f logs/hackgodz_20261120T025628Z.log
+f logs/hackgodz_20261120T025636Z.log
+f logs/hackgodz_20261120T025645Z.log
+f logs/hackgodz_20261203T032556Z.log
+f logs/ollama_serve.log
+f logs/rclone_sync_20261202T132624Z.log
+f logs/rclone_sync_20261202T140702Z.log
+f logs/rclone_sync_20261202T152508Z.log
+f morningstar/ASSESSMENT_CANDIDATE.md
+f morningstar/AssessmentCandidate.Modelfile
+f morningstar/BOUND
+f morningstar/CLASSIFY
+f morningstar/CLOSE
+f morningstar/EXECUTE
+f morningstar/GATE.profile
+f morningstar/MANIFEST.sha256
+f morningstar/OBSERVE
+f morningstar/README.md
+f morningstar/VERIFY
+f morningstar/covenant.md
+f morningstar/init.sh
+f morningstar/install.sh
+f morningstar/morningstar.py
+f morningstar/package.sh
+f morningstar/scope.md
+f morningstar/seed.json
+f morningstar/seed.md
+f morningstar/seed.sh
+f morningstar/test_morningstar.py
+f morningstar/verify.sh
+f operator
+f scripts/start_edge_ai.sh
+f scripts/stop_edge_ai.sh
+f scripts/xcover_edge.env
+f scripts/xcover_hybrid_bridge.py
+f settings.gradle
+f settings.gradle.pre_morningstar_release.bak
+f source/anx_dell8700_terminal_applet_installer.py
+f source/anx_dell_termux_unified_sync.py
+f src/arcanexus-core_1.0.0_all.deb
+f src/arcanexus_app.py
+f state/architecture.env
+f state/identity.env
+f sync_hub/anx_github_pipeline_income_receipt.json
+f sync_hub/anx_master_consolidation_v1.3_receipt.json
+f sync_hub/autonomous_job_queue.json
+f sync_hub/autonomous_worker_cycle_receipt.json
+f sync_hub/sync_bundle_DELL_VOIDSPACE.json
+f sync_hub/sync_bundle_XCOVER_PRO_EDGE.json
+f tools/anx_converge.sh
+f tools/arcanexus_drive_reconcile.sh
+f tools/ax_drive_sync.sh
+f tools/git_hackgodz.sh
+f tools/hack_godz.sh
+f tools/hp_hvnr_telemetry.py
+f tools/test_hp_hvnr_telemetry.py
+f tools/test_ukc_gate.py
+f tools/ukc_gate.py
+f tools/ukc_scaffold.py
+l sd_vault
+-- custom executables
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/Convergence/__pycache__/convergence_kernel.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/Convergence/convergence_ledger.jsonl
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/README.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/__init__.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/chain.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/cli.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/node.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/receipts.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/record.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/schema.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/scope.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/canon_mobile/trust.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/requirements.txt
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/tests/test_mobile.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MobileThrone/tests/test_scope.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/COVENANT.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/GATE.profile
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/LOCAL_INFERENCE_ADAPTER.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/MORNINGSTAR_HIVE_ARCHITECTURE.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/MORNINGSTAR_SEED.json
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/SCOPE.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/__pycache__/morningstar_seed.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/__pycache__/test_morningstar.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/defense/README.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/defense/__init__.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/defense/controller.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/defense/test_controller.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/morningstar_seed.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/MorningStar/test_morningstar.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/README.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/__init__.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/__main__.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/authority.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/cli.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/commit.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/compiler.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/governed.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/opcodes.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/anx/vm.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/programs/genesis.sov
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/tests/test_authority.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/tests/test_cli.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/tests/test_commit.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/tests/test_governed.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/tests/test_toolchain.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/RemainingSubsystems/README.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/RemainingSubsystems/__pycache__/remaining_subsystems.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/RemainingSubsystems/__pycache__/test_remaining_subsystems.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/RemainingSubsystems/remaining_subsystems.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/RemainingSubsystems/test_remaining_subsystems.py
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/Termux/OFFLINE_TERMINAL_GUIDE.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/Termux/xcover-shell.sh
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/ipv6_defense_lab/README.md
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/ipv6_defense_lab/findings.sqlite3
+600 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/ipv6_defense_lab/latest_audit.json
+600 /data/data/com.termux/files/home/ArcaneXus/bin/__pycache__/nyxcpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/scripts/__pycache__/xcover_hybrid_bridge.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/scripts/xcover_edge.env
+600 /data/data/com.termux/files/home/ArcaneXus/tools/__pycache__/hp_hvnr_telemetry.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/tools/__pycache__/test_hp_hvnr_telemetry.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/tools/__pycache__/test_ukc_gate.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/tools/__pycache__/ukc_gate.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/tools/__pycache__/ukc_scaffold.cpython-314.pyc
+600 /data/data/com.termux/files/home/ArcaneXus/tools/git_hackgodz.sh
+600 /data/data/com.termux/files/home/ArcaneXus/tools/test_hp_hvnr_telemetry.py
+600 /data/data/com.termux/files/home/ArcaneXus/tools/test_ukc_gate.py
+700 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/Convergence/convergence_kernel.py
+700 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/Termux/ax-unified
+700 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/Termux/stage_dell_models_usb.sh
+700 /data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/ipv6_defense_lab/ipv6_lab.py
+700 /data/data/com.termux/files/home/ArcaneXus/bin/anx_check_all_wallets.sh
+700 /data/data/com.termux/files/home/ArcaneXus/bin/anx_rclone_vault_sync.sh
+700 /data/data/com.termux/files/home/ArcaneXus/bin/debian
+700 /data/data/com.termux/files/home/ArcaneXus/bin/health
+700 /data/data/com.termux/files/home/ArcaneXus/bin/nyx
+700 /data/data/com.termux/files/home/ArcaneXus/bin/xcover-start
+700 /data/data/com.termux/files/home/ArcaneXus/scripts/start_edge_ai.sh
+700 /data/data/com.termux/files/home/ArcaneXus/scripts/stop_edge_ai.sh
+700 /data/data/com.termux/files/home/ArcaneXus/scripts/xcover_hybrid_bridge.py
+700 /data/data/com.termux/files/home/ArcaneXus/tools/anx_converge.sh
+700 /data/data/com.termux/files/home/ArcaneXus/tools/arcanexus_drive_reconcile.sh
+700 /data/data/com.termux/files/home/ArcaneXus/tools/ax_drive_sync.sh
+700 /data/data/com.termux/files/home/ArcaneXus/tools/hack_godz.sh
+700 /data/data/com.termux/files/home/ArcaneXus/tools/hp_hvnr_telemetry.py
+700 /data/data/com.termux/files/home/ArcaneXus/tools/ukc_gate.py
+700 /data/data/com.termux/files/home/ArcaneXus/tools/ukc_scaffold.py
+-- home custom files (names only)
+.anx_ai.py
+.anx_ai_history.jsonl
+.anx_drive_sync.log
+.anx_termux.sh
+.anx_tui.py
+.arcanexus_env
+.arcanexus_ledger.db
+.arcanexus_server.env
+.arcanexus_terminal_rc.sh
+.bash_history
+.bashrc
+.bashrc.20261203_102955.bak
+.bashrc.20261203_104317.bak
+.bashrc.pre_morningstar_20261202.bak
+.bashrc.pre_morningstar_install.20261202105913.bak
+.bashrc.pre_morningstar_install.20261202110047.bak
+.bashrc.pre_offline_terminal_20261120_134232.bak
+.gitconfig
+.python_history
+.termux_authinfo
+.tmux.conf
+.wget-hsts
+.zshrc
+.zshrc.20261203_104424.bak
+.zshrc.20261203_104519.bak
+.zshrc.20261203_105439.bak
+.zshrc.20261203_110330.bak
+.zshrc.20261203_110505.bak
+.zshrc.20261203_110714.bak
+.zshrc.20261203_220607.bak
+.zshrc.20261203_220707.bak
+ArcaneXus_HackGodz_v1.3.zip
+Modelfile.morningstar
+anx_00777.py
+anx_sdcard_audit_20261125T202240Z.txt
+anx_terminal_complete_audit_20261125T200330Z.txt
+anx_termux_sync.sh
+anx_tui_audit_20261127T031315Z.txt
+anx_tui_audit_20261130T043747Z.txt
+anx_whole_system_audit_20261125T201923Z.txt
+anx_xcover_bootstrap.sh
+anx_xcover_unlock.sh
+arcanexus_bg.sh
+ax_xcover_repair.sh
+ax_xcover_repair_20261126_102537.txt
+bounty_ledger_snapshot.json
+build_arcanexus.sh
+check_chain_balances.py
+check_ci_step6.py
+cloudflared.log
+idev-activation-response.log
+index_5d.py
+llama.log
+make_hackgodz_zip.sh
+map_5d.py
+mount_drive_stack.sh
+ms-key-setup.py
+offline_chat.py
+ollama.log
+run_xcover_diag.sh
+server.log
+server.pid
+server.py
+start_public_exec.sh
+start_server.sh
+state_5d.db
+state_5d.jsonl
+xcover-max.sh
+
+===== GIT REPOSITORY STATUS =====
+-- /data/data/com.termux/files/home/ArcaneXus
+## main
+A  05_Runtime/SymbioticFabric/README.md
+A  05_Runtime/SymbioticFabric/__init__.py
+A  05_Runtime/SymbioticFabric/protocol.py
+A  05_Runtime/SymbioticFabric/tests/test_protocol.py
+?? tools/anx_converge.sh
+?? tools/ax_drive_sync.sh
+?? tools/hp_hvnr_telemetry.py
+?? tools/test_hp_hvnr_telemetry.py
+?? tools/test_ukc_gate.py
+?? tools/ukc_gate.py
+?? tools/ukc_scaffold.py
+f22e59d 2026-11-19 baseline: ArcaneXus tools and Void specification
+-- /data/data/com.termux/files/home/ArcaneXus/src
+## main...origin/main
+43b59c2 2026-11-07 Set ArcaneXus APK entry module and enable live-build mounts
+-- /data/data/com.termux/files/home/whisper.cpp
+## master...origin/master
+?? input.wav
+?? input_enh.wav
+1978877 2026-12-01 ci : add missing git dep to build-cpu.yml jobs (#4224)
+
+===== OLLAMA STATUS =====
+15587 ollama serve
+28118 /data/data/com.termux/files/usr/bin/bash -l -c set +e umask 077 ROOT="$HOME/ArcaneXus" STAMP="$(date -u +%Y%m%dT%H%M%SZ)" OUT="$ROOT/99_Reports/XCOVER_FULL_DEVICE_AUDIT_$STAMP.txt" mkdir -p "$ROOT/99_Reports" { echo "ARCANEXUS / XCOVER PRO FULL DEVICE AUDIT" echo "UTC: $STAMP" echo "SCOPE: read-only inventory; secrets and key values intentionally excluded" echo for section in "ANDROID DEVICE" "KERNEL / OS" "CPU / MEMORY" "STORAGE" "TERMUX PACKAGES" "ANDROID USER APPS" "NETWORK INTERFACES / ROUTES" "LISTENING SOCKETS" "RUNNING SERVICES" "RUNNING PROCESSES" "CUSTOM ENVIRONMENT (NAMES ONLY)" "CUSTOM WORKSPACE INVENTORY" "GIT REPOSITORY STATUS" "OLLAMA STATUS" "IPV6 LAB STATUS"; do  echo; echo "===== $section ====="  case "$section" in  "ANDROID DEVICE")   for k in ro.product.manufacturer ro.product.brand ro.product.model ro.product.device ro.product.name ro.build.version.release ro.build.version.sdk ro.build.version.security_patch ro.build.type ro.build.tags ro.product.cpu.abi ro.product.cpu.abilist; do printf '%s=' "$k"; getprop "$k"; done   echo "-- termux --"; printf 'PREFIX=%s\nHOME=%s\nSHELL=%s\n' "$PREFIX" "$HOME" "$SHELL"   ;;  "KERNEL / OS") uname -a; cat /proc/version; cat /etc/os-release 2>/dev/null; ;;  "CPU / MEMORY") getconf _NPROCESSORS_ONLN; grep -E 'MemTotal|MemAvailable|SwapTotal|SwapFree' /proc/meminfo; ;;  "STORAGE") df -h "$HOME" "$HOME/storage/shared" 2>&1; du -sh "$HOME/ArcaneXus" "$HOME/MorningStar_Drive" "$HOME/.npm" "$HOME/whisper.cpp" "$HOME/android-sdk" 2>&1; ;;  "TERMUX PACKAGES") pkg list-installed 2>&1 | tail -n +1; ;;  "ANDROID USER APPS") pm list packages -3 2>&1; ;;  "NETWORK INTERFACES / ROUTES") ip -brief address 2>&1; ip route 2>&1; ip -6 route 2>&1; ;;  "LISTENING SOCKETS") ss -lntup 2>&1; ;;  "RUNNING SERVICES") for s in "$PREFIX"/var/service/*; do [ -e "$s" ] || continue; printf '%s: ' "$(basename "$s")"; sv status "$(basename "$s")" 2>&1; done; ;;  "RUNNING PROCESSES") ps -A -o USER,PID,PPID,STAT,%CPU,%MEM,ARGS 2>&1 | head -n 160; ;;  "CUSTOM ENVIRONMENT (NAMES ONLY)") for f in "$HOME/.arcanexus_env" "$HOME/.arcanexus_server.env" "$ROOT/state/architecture.env" "$ROOT/state/identity.env" "$ROOT/scripts/xcover_edge.env"; do if [ -f "$f" ]; then echo "-- $f"; grep -E '^[A-Za-z_][A-Za-z0-9_]*=' "$f" | sed 's/=.*$/=<value-redacted>/' ; fi; done; ;;  "CUSTOM WORKSPACE INVENTORY") echo "-- top-level ArcaneXus"; find "$ROOT" -maxdepth 2 -mindepth 1 -not -path '*/.git/*' -not -path '*/.gradle/*' -not -path '*/build/*' -printf '%y %P\n' 2>&1 | sort | head -n 500; echo "-- custom executables"; find "$ROOT/bin" "$ROOT/scripts" "$ROOT/tools" "$ROOT/02_Development_Environments" -maxdepth 3 -type f -printf '%m %p\n' 2>/dev/null | sort; echo "-- home custom files (names only)"; find "$HOME" -maxdepth 1 -type f -printf '%f\n' 2>/dev/null | sort; ;;  "GIT REPOSITORY STATUS") for d in "$ROOT" "$ROOT/ArcaneXus-android" "$ROOT/src" "$HOME/ArcaneXus/god" "$HOME/whisper.cpp"; do if [ -d "$d/.git" ]; then echo "-- $d"; git -C "$d" status --short --branch 2>&1; git -C "$d" log -1 --format='%h %cs %s' 2>&1; fi; done; ;;  "OLLAMA STATUS") pgrep -af ollama 2>&1; curl -fsS --max-time 2 http://127.0.0.1:11434/api/tags 2>&1; ;;  "IPV6 LAB STATUS") LAB="$ROOT/02_Development_Environments/ipv6_defense_lab"; ls -l "$LAB" 2>&1; python "$LAB/ipv6_lab.py" self-test 2>&1; python -c 'import json, pathlib; p=pathlib.Path("'"$LAB"'/latest_audit.json"); print(json.dumps(json.loads(p.read_text()),indent=2) if p.exists() else "No prior audit JSON")' 2>&1; ;;  esac done echo; echo "===== AUDIT END =====" } > "$OUT" 2>&1 chmod 600 "$OUT" echo "AUDIT_FILE=$OUT" echo "AUDIT_BYTES=$(wc -c < "$OUT")" echo "AUDIT_LINES=$(wc -l < "$OUT")" echo "--- key summary ---" grep -E '^(ro.product.model|ro.build.version.release|ro.build.version.sdk|ro.build.version.security_patch|MemTotal|MemAvailable|SwapTotal|SwapFree|/dev/|SELF-TEST|AUDIT END|[0-9]+\.[0-9]+)' "$OUT" | head -n 50 echo "--- report tail ---" tail -n 30 "$OUT" 
+{"models":[{"name":"morningstar:latest","model":"morningstar:latest","modified_at":"2026-12-03T18:28:21.184057618Z","size":484221439,"digest":"8691f2d7435cfed94af20870d1bfd534115aea0e057a91601f6ec051b021e5e6","details":{"parent_model":"morningstar-legacy:latest","format":"gguf","family":"qwen3","families":["qwen3"],"parameter_size":"751.63M","quantization_level":"Q4_K_M","context_length":40960,"embedding_length":1024,"runner":"llamacpp"},"capabilities":["tools","thinking","completion"]},{"name":"morningstar-legacy:latest","model":"morningstar-legacy:latest","modified_at":"2026-12-03T18:21:36.168057908Z","size":484220337,"digest":"91008890f0600710230bbc280edf1479dda3ef9210ffc4e539a7e2c71d172e13","details":{"parent_model":"Qwen3-0.6B.Q4_K_M.gguf","format":"gguf","family":"qwen3","families":["qwen3"],"parameter_size":"751.63M","quantization_level":"Q4_K_M","context_length":40960,"embedding_length":1024,"runner":"llamacpp"},"capabilities":["tools","thinking","completion"]}]}
+===== IPV6 LAB STATUS =====
+total 24
+-rw-------. 1 u0_a322 u0_a322 1213 Dec  3 23:10 README.md
+-rw-------. 1 u0_a322 u0_a322 8192 Dec  3 23:11 findings.sqlite3
+-rwx------. 1 u0_a322 u0_a322 6028 Dec  3 23:11 ipv6_lab.py
+-rw-------. 1 u0_a322 u0_a322  403 Dec  3 23:11 latest_audit.json
+SELF-TEST PASS: base header, Destination Options, Fragment header, truncation
+{
+  "timestamp_utc": "2026-12-04T04:11:25.136521+00:00",
+  "device": "localhost",
+  "system": "Android-13-aarch64-64bit-ELF",
+  "kernel": "4.14.113-27176471",
+  "machine": "aarch64",
+  "python": "3.14.10",
+  "ipv6_disable": null,
+  "ipv6_forwarding": null,
+  "accept_ra": null,
+  "conntrack_max": null,
+  "packages": {},
+  "local_listeners": [],
+  "scope": "local-device-only; no packets transmitted"
+}
+
+===== AUDIT END =====

@@ -1,0 +1,14 @@
+{
+  "schema": "anx.ukc.volume.v1",
+  "volume_id": "VOL-04",
+  "slug": "VOL-04_Process_Scheduling_RTOS",
+  "title": "Real-Time Process Scheduling, Micro-Threading & Execution Engines",
+  "allowed_tiers": [
+    "E1",
+    "E2"
+  ],
+  "entry_count": 0,
+  "last_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "status": "SCAFFOLDED_NOT_VERIFIED",
+  "created_utc": "2026-11-20T03:26:49.091668+00:00"
+}

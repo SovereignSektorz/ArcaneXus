@@ -1,0 +1,386 @@
+{
+  "schema": "arcanexus.max.artifact-registry.v1",
+  "compiled_at": "2026-11-16",
+  "source": "MAX architecture supplied by project owner; reconciled against live XCover repository",
+  "rule": "Names from historical records are not evidence of local file presence.",
+  "observed": [
+    {
+      "path": "00_Void/UNIFIED_REALITY_SPEC.md",
+      "domain": "architecture",
+      "status": "IMPLEMENTED",
+      "note": "Local consolidated MAX specification; newly compiled, not recovered original source."
+    },
+    {
+      "path": "01_Systems_Architecture/ARCanEXUS_MAX_ARTIFACT_REGISTRY.json",
+      "domain": "provenance",
+      "status": "IMPLEMENTED",
+      "note": "Current artifact inventory with historical and target-only distinctions."
+    },
+    {
+      "path": "05_Runtime/arcanexus.py",
+      "domain": "operator",
+      "status": "IMPLEMENTED",
+      "note": "Rootless XCover control-plane CLI; max-audit command integrated."
+    },
+    {
+      "path": "05_Runtime/operator_runtime.py",
+      "domain": "runtime",
+      "status": "IMPLEMENTED",
+      "note": "Strict read-only tool boundary; no model calls or mutation tools."
+    },
+    {
+      "path": "05_Runtime/command_registry.py",
+      "domain": "governance",
+      "status": "IMPLEMENTED",
+      "note": "Three registered read-only commands."
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/morningstar_seed.py",
+      "domain": "morningstar",
+      "status": "IMPLEMENTED",
+      "note": "MS-002 null adapter; proposal/review only."
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/MORNINGSTAR_SEED.json",
+      "domain": "morningstar",
+      "status": "IMPLEMENTED",
+      "note": "Six canonical council role names; metadata only."
+    },
+    {
+      "path": "06_Ledger/chain.py",
+      "domain": "evidence",
+      "status": "IMPLEMENTED",
+      "note": "Canonical SHA-256 chain-v2 JSONL writer/verifier."
+    },
+    {
+      "path": "07_Mind/mind_core.py",
+      "domain": "mind",
+      "status": "IMPLEMENTED",
+      "note": "Local state/scaffolding; not evidence of consciousness."
+    },
+    {
+      "path": "01_Systems_Architecture/IMPLEMENTATION_STATUS.md",
+      "domain": "evidence",
+      "status": "IMPLEMENTED",
+      "note": "XCover status and test evidence."
+    },
+    {
+      "path": "01_Systems_Architecture/XCover_Dell_Termux_Tutorial.md",
+      "domain": "operations",
+      "status": "IMPLEMENTED",
+      "note": "Tutorial exists; Dell connection not configured."
+    },
+    {
+      "path": "99_Reports/max_artifact_audit.py",
+      "domain": "verification",
+      "status": "IMPLEMENTED",
+      "note": "Read-only file-presence audit; no runtime or ledger mutation."
+    },
+    {
+      "path": "07_Mind/loom_weaver.py",
+      "domain": "context",
+      "status": "IMPLEMENTED",
+      "note": "Read-only unified state snapshot with per-source SHA-256 provenance."
+    },
+    {
+      "path": "07_Mind/tests/test_loom_weaver.py",
+      "domain": "verification",
+      "status": "TESTED",
+      "note": "Five tests cover snapshot identity, read-only boundary and source provenance."
+    },
+    {
+      "path": "05_Runtime/familiar_engine.py",
+      "domain": "bounded-capability-governance",
+      "status": "SCAFFOLDED_OR_SIMULATED",
+      "note": "Deterministic proposal validator only; no handler invocation, authority grant, persistence, or execution."
+    },
+    {
+      "path": "05_Runtime/test_familiar_engine.py",
+      "domain": "verification",
+      "status": "IMPLEMENTED",
+      "note": "Eight standard-library unit tests for Familiar proposal boundary."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/__init__.py",
+      "domain": "language-toolchain",
+      "status": "IMPLEMENTED",
+      "note": "Isolated OneStack development package identity; no authority grant."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/opcodes.py",
+      "domain": "language-toolchain",
+      "status": "TESTED",
+      "note": "Recovered 11-opcode table; fixed 88-byte word encoder/decoder and bounds."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/compiler.py",
+      "domain": "language-toolchain",
+      "status": "TESTED",
+      "note": "Deterministic bounded source compiler; VERIFY insertion and HALT requirement."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/vm.py",
+      "domain": "language-toolchain",
+      "status": "TESTED",
+      "note": "Scratch-only deterministic VM; bounded steps, stack and loop depth; no persistence."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/programs/genesis.sov",
+      "domain": "language-fixture",
+      "status": "TESTED",
+      "note": "Genesis compiles and passes scratch-only VM; not connected to policy, ledger, or runtime."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_toolchain.py",
+      "domain": "verification",
+      "status": "TESTED",
+      "note": "19 standard-library tests for opcode encoding, compiler, VM and genesis fixture."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/governed.py",
+      "domain": "governance",
+      "status": "TESTED",
+      "note": "T0-T5 candidate validation; T6 fail-closed on unverified authority; no T6/T7 persistence."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/cli.py",
+      "domain": "operator",
+      "status": "TESTED",
+      "note": "Compile, status, opcode legend and simulation-only CLI; no mutation command."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/__main__.py",
+      "domain": "operator",
+      "status": "IMPLEMENTED",
+      "note": "python -m anx entry point."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_governed.py",
+      "domain": "verification",
+      "status": "TESTED",
+      "note": "Eight tests cover T0-T5 validation, actor/source identity, policy rejection, expected outputs and ledger-head stability."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_cli.py",
+      "domain": "verification",
+      "status": "TESTED",
+      "note": "Three CLI tests verify fail-closed status, compile-only and simulation stopping at T6."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/README.md",
+      "domain": "documentation",
+      "status": "IMPLEMENTED",
+      "note": "Safe local commands and current authority/write-gate boundary."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/commit.py",
+      "domain": "governance",
+      "status": "IMPLEMENTED",
+      "note": "Fail-closed conditional chain-v2 T6 adapter and receipt-bound atomic T7 JSON projection; authority/gate dependencies remain unconfigured."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_commit.py",
+      "domain": "verification",
+      "status": "TESTED",
+      "note": "Temporary-file integration tests for authority/gate failures, chain append, idempotency, and T7 receipt correlation."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/authority.py",
+      "domain": "security",
+      "status": "IMPLEMENTED",
+      "note": "Ed25519 signed-evidence verifier with pinned public-key fingerprint, transaction binding, and 300-second maximum lease; trust anchor not provisioned."
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_authority.py",
+      "domain": "verification",
+      "status": "TESTED",
+      "note": "Ed25519 verifier tests for valid signatures, missing/expired evidence, invalid signatures, wrong transaction, and unpinned key."
+    }
+  ],
+  "historical_or_unverified": [
+    {
+      "path": "arcanexus_ios_core.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "arcanexus_ios_core_secure.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "sovscript_onestack_compiler.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "anx_universal_crypto_wallet.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "anx_bounty_reconcile.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "execute_payout_claim.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "generate_and_claim.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "inspect_queue.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "automate_all.sh",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "sovsh_bootstrap.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "anx_hud.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "ax-cleanup",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "ArcaneXus_OneStack.sov",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "DragonScript.sov.md",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "GCIK_AUTHORITY_3.1.0.theta.sov",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "sovereign_root.rs",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "sovereign_dyad_fold_kernel.rs",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "arcanexus_ios_mobile_ui.html",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "anx-build-all.sh",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "build_iso.sh",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "xcover_edge_daemon.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "xcover_edge_sync.sh",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "wg-matrix0-voidspace.conf",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "wg-matrix0-xcover.conf",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "hphvnr_telemetry_sim.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "arcanexus_sovereign_node.c",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "anx_boot_stub.asm",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "morningstar_council_bridge.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    },
+    {
+      "path": "svp2_verification_battery.py",
+      "status": "NOT_VERIFIED_PRESENT",
+      "note": "Named in historical/project architecture; exact source not confirmed in current XCover repository."
+    }
+  ],
+  "target_only": [
+    {
+      "name": "Dell Debian 13 substrate",
+      "status": "BLOCKED",
+      "reason": "Dell offline/unpaired in latest session."
+    },
+    {
+      "name": "WireGuard wg-matrix0",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "name": "Local Ollama/llama.cpp inference",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "name": "/dev/shm/anx_shm and context CAS",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "name": "/run/arcanexus/api.sock",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "name": "Reality Kernel and Familiar executor",
+      "status": "UNBUILT_OR_NOT_VERIFIED"
+    },
+    {
+      "name": "Android APK / Desktop / Web / WASM apps",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "name": "Sensor integrations and physical HP-HVNR validation",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "name": "TKZ/SOV wallet and payout execution",
+      "status": "GATED"
+    }
+  ]
+}

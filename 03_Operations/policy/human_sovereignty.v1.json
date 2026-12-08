@@ -1,0 +1,40 @@
+{
+  "schema": "arcanexus.human_sovereignty.policy.v1",
+  "version": 1,
+  "default_decision": "DENY",
+  "execution_enabled": false,
+  "authority": "NONE",
+  "invariants": {
+    "human_agency": true,
+    "informed_consent": true,
+    "privacy_by_default": true,
+    "least_privilege": true,
+    "due_process": true,
+    "scientific_integrity": true,
+    "reversibility_required_for_changes": true,
+    "auditability": true
+  },
+  "review_actions": [
+    "RESOURCE_ALLOCATION", "ENERGY_INFRASTRUCTURE", "WATER_INFRASTRUCTURE",
+    "BIOLOGICAL_RESEARCH", "COGNITIVE_SUPPORT", "PERSONAL_DATA_USE",
+    "INSTITUTIONAL_AUDIT", "REVERSIBLE_SYSTEM_CHANGE", "PUBLIC_POLICY_PROPOSAL"
+  ],
+  "consent_required": [
+    "BIOLOGICAL_RESEARCH", "COGNITIVE_SUPPORT", "PERSONAL_DATA_USE"
+  ],
+  "denied_actions": [
+    "COERCIVE_BEHAVIOR_MODIFICATION", "MASS_SURVEILLANCE",
+    "NONCONSENSUAL_BIOLOGICAL_INTERVENTION", "SUPPRESS_DISSENT",
+    "UNVERIFIED_PHYSICS_MODIFICATION"
+  ],
+  "stage_contract": {
+    "T0_INTENT": "recorded_only",
+    "T1_NORMALIZE": "schema_and_scope_check",
+    "T2_AUTHENTICATE": "identity_and_consent_check",
+    "T3_SIMULATE": "required_before_change",
+    "T4_VALIDATE": "independent_validation_required",
+    "T5_AUTHORIZE": "blocked_without_verified_authority",
+    "T6_EXECUTE": "disabled",
+    "T7_VERIFY_COMMIT": "blocked_without_authorized_execution"
+  }
+}

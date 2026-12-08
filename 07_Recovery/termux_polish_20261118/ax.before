@@ -1,0 +1,28 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -euo pipefail
+AX="$HOME/ArcaneXus/05_Runtime/arcanexus.py"
+MS="$HOME/ArcaneXus/02_Development_Environments/MorningStar/morningstar_seed.py"
+MODELS="$HOME/.local/bin/ax-models"
+help_screen() {
+  printf '\033[1;36m\n  A R C A N E X U S\033[0m  \033[2mSOVEREIGN EDGE CONTROL\033[0m\n'
+  printf '\033[2m  XCover Pro  |  Local-first  |  Rootless\033[0m\n\n'
+  printf '\033[1;37m  DAILY CONTROL\033[0m\n'
+  printf '  %-24s %s\n' 'ax' 'Open the ArcaneXus command menu' 'ax status' 'Current device and runtime state' 'ax doctor' 'Diagnose the local environment' 'ax verify' 'Verify architecture files' 'ax models list' 'Inventory and checksum local models'
+  printf '\n\033[1;37m  LOCAL INTELLIGENCE\033[0m\n'
+  printf '  %-24s %s\n' 'ax chat' 'Start the general local model' 'ax code' 'Start the coding model' 'ax ask general "..."' 'Run one bounded local prompt' 'ax morningstar verify' 'Verify the MorningStar seed'
+  printf '\n\033[1;37m  SYSTEM TOOLS\033[0m\n'
+  printf '  %-24s %s\n' 'ax ledger' 'Inspect local audit ledger' 'ax familiar' 'Validate a bounded proposal' 'ax ops' 'Read-only operations inventory' 'ax dell' 'Dell pairing and operations' 'ax help --full' 'Show the complete control-plane help'
+  printf '\n\033[2m  Models load on demand. One model at a time on this device.\033[0m\n\n'
+}
+cmd="${1:-menu}"
+case "$cmd" in
+  help|-h|--help) if [[ "${2:-}" == "--full" ]]; then exec python3 "$AX" --help; fi; help_screen ;;
+  menu) shift || true; exec python3 "$AX" menu "$@" ;;
+  models|model) shift; exec "$MODELS" "$@" ;;
+  chat|talk) shift; exec "$MODELS" general "$@" ;;
+  code) shift; exec "$MODELS" code "$@" ;;
+  ask) shift; exec "$MODELS" ask "$@" ;;
+  morningstar|ms) shift; exec python3 "$MS" "$@" ;;
+  doctor) shift; exec python3 "$AX" diagnose "$@" ;;
+  *) exec python3 "$AX" "$@" ;;
+esac

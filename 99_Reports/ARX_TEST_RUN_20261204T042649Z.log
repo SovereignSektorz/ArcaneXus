@@ -1,0 +1,150 @@
+ArcaneXus test run 2026-12-04T04:26:49Z
+=== SymbioticFabric ===
+test_protocol (unittest.loader._FailedTest.test_protocol) ... ERROR
+
+======================================================================
+ERROR: test_protocol (unittest.loader._FailedTest.test_protocol)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_protocol
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.14/unittest/loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/data/data/com.termux/files/usr/lib/python3.14/unittest/loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/home/ArcaneXus/05_Runtime/SymbioticFabric/tests/test_protocol.py", line 2, in <module>
+    from protocol import make_event, verify_event_integrity, verify_peer_event, compare_vector_clocks, reconcile_snapshots, select_route
+ModuleNotFoundError: No module named 'protocol'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)
+SYMBIOTIC_EXIT=1
+=== HP-HVNR telemetry ===
+test_hp_hvnr_telemetry (unittest.loader._FailedTest.test_hp_hvnr_telemetry) ... ERROR
+
+======================================================================
+ERROR: test_hp_hvnr_telemetry (unittest.loader._FailedTest.test_hp_hvnr_telemetry)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_hp_hvnr_telemetry
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.14/unittest/loader.py", line 141, in loadTestsFromName
+    module = __import__(module_name)
+  File "/data/data/com.termux/files/home/ArcaneXus/tools/test_hp_hvnr_telemetry.py", line 3, in <module>
+    import hp_hvnr_telemetry as h
+ModuleNotFoundError: No module named 'hp_hvnr_telemetry'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)
+HP_HVNR_EXIT=1
+=== UKC gate ===
+test_ukc_gate (unittest.loader._FailedTest.test_ukc_gate) ... ERROR
+
+======================================================================
+ERROR: test_ukc_gate (unittest.loader._FailedTest.test_ukc_gate)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_ukc_gate
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.14/unittest/loader.py", line 141, in loadTestsFromName
+    module = __import__(module_name)
+  File "/data/data/com.termux/files/home/ArcaneXus/tools/test_ukc_gate.py", line 3, in <module>
+    import ukc_gate as g
+ModuleNotFoundError: No module named 'ukc_gate'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)
+UKC_EXIT=1
+=== OneStack suite ===
+test_bad_signature_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_bad_signature_fails_closed) ... ok
+test_expired_evidence_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_expired_evidence_fails_closed) ... ok
+test_missing_evidence_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_missing_evidence_fails_closed) ... ok
+test_unpinned_public_key_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_unpinned_public_key_fails_closed) ... ok
+test_valid_signed_evidence_is_accepted_and_transaction_bound (test_authority.SignedAuthorityEvidenceTests.test_valid_signed_evidence_is_accepted_and_transaction_bound) ... ok
+test_wrong_transaction_fails_closed (test_authority.SignedAuthorityEvidenceTests.test_wrong_transaction_fails_closed) ... ok
+test_compile_only (test_cli.CliTests.test_compile_only) ... ok
+test_simulate_does_not_commit (test_cli.CliTests.test_simulate_does_not_commit) ... ok
+test_status_is_fail_closed (test_cli.CliTests.test_status_is_fail_closed) ... ok
+test_closed_write_gate_blocks_t6 (test_commit.T6T7IntegrationTests.test_closed_write_gate_blocks_t6) ... ok
+test_corrupt_ledger_blocks_t6 (test_commit.T6T7IntegrationTests.test_corrupt_ledger_blocks_t6) ... ok
+test_default_authority_absent_blocks_t6_and_ledger_unchanged (test_commit.T6T7IntegrationTests.test_default_authority_absent_blocks_t6_and_ledger_unchanged) ... ok
+test_head_change_during_validation_aborts_before_commit (test_commit.T6T7IntegrationTests.test_head_change_during_validation_aborts_before_commit) ... ok
+test_invalid_authority_blocks_t6 (test_commit.T6T7IntegrationTests.test_invalid_authority_blocks_t6) ... ok
+test_repeated_candidate_cannot_duplicate_commit (test_commit.T6T7IntegrationTests.test_repeated_candidate_cannot_duplicate_commit) ... ok
+test_successful_t6_appends_exactly_one_chain_v2_record (test_commit.T6T7IntegrationTests.test_successful_t6_appends_exactly_one_chain_v2_record) ... ok
+test_successful_t6_t7_projection_correlates_to_receipt (test_commit.T6T7IntegrationTests.test_successful_t6_t7_projection_correlates_to_receipt) ... ok
+test_t6_append_failure_never_publishes_t7 (test_commit.T6T7IntegrationTests.test_t6_append_failure_never_publishes_t7) ... ok
+test_unavailable_t7_target_preflights_before_t6 (test_commit.T6T7IntegrationTests.test_unavailable_t7_target_preflights_before_t6) ... ok
+test_wrong_subject_or_scope_blocks_t6 (test_commit.T6T7IntegrationTests.test_wrong_subject_or_scope_blocks_t6) ... ok
+test_wrong_transaction_binding_blocks_t6 (test_commit.T6T7IntegrationTests.test_wrong_transaction_binding_blocks_t6) ... ok
+test_bad_expect_shape (test_governed.GovernedAdapterTests.test_bad_expect_shape) ... ok
+test_head_change_detected (test_governed.GovernedAdapterTests.test_head_change_detected) ... ok
+test_mutation_verb_denied (test_governed.GovernedAdapterTests.test_mutation_verb_denied) ... ok
+test_output_mismatch_denied (test_governed.GovernedAdapterTests.test_output_mismatch_denied) ... ok
+test_principle_required_when_theta_declared (test_governed.GovernedAdapterTests.test_principle_required_when_theta_declared) ... ok
+test_source_actor_must_match_request_actor (test_governed.GovernedAdapterTests.test_source_actor_must_match_request_actor) ... ok
+test_unknown_actor_denied (test_governed.GovernedAdapterTests.test_unknown_actor_denied) ... ok
+test_valid_simulation_stops_before_commit (test_governed.GovernedAdapterTests.test_valid_simulation_stops_before_commit) ... ok
+test_genesis_compiles (test_toolchain.CompilerTests.test_genesis_compiles) ... ERROR
+test_missing_halt_rejected (test_toolchain.CompilerTests.test_missing_halt_rejected) ... ok
+test_numeric_bounds (test_toolchain.CompilerTests.test_numeric_bounds) ... ok
+test_unknown_opcode_rejected (test_toolchain.CompilerTests.test_unknown_opcode_rejected) ... ok
+test_verify_injected (test_toolchain.CompilerTests.test_verify_injected) ... ok
+test_verify_not_duplicated (test_toolchain.CompilerTests.test_verify_not_duplicated) ... ok
+test_bad_padding (test_toolchain.OpcodeTests.test_bad_padding) ... ok
+test_digest_deterministic (test_toolchain.OpcodeTests.test_digest_deterministic) ... ok
+test_fixed_word_and_table (test_toolchain.OpcodeTests.test_fixed_word_and_table) ... ok
+test_operand_limit (test_toolchain.OpcodeTests.test_operand_limit) ... ok
+test_roundtrip (test_toolchain.OpcodeTests.test_roundtrip) ... ok
+test_arithmetic (test_toolchain.VMTests.test_arithmetic) ... ok
+test_deterministic (test_toolchain.VMTests.test_deterministic) ... ok
+test_genesis_vm_is_deterministic_and_scratch_only (test_toolchain.VMTests.test_genesis_vm_is_deterministic_and_scratch_only) ... ERROR
+test_input_scratch_is_not_mutated (test_toolchain.VMTests.test_input_scratch_is_not_mutated) ... ok
+test_jump_fault (test_toolchain.VMTests.test_jump_fault) ... ok
+test_stack_fault (test_toolchain.VMTests.test_stack_fault) ... ok
+test_step_limit (test_toolchain.VMTests.test_step_limit) ... ok
+test_verify_corruption (test_toolchain.VMTests.test_verify_corruption) ... ok
+
+======================================================================
+ERROR: test_genesis_compiles (test_toolchain.CompilerTests.test_genesis_compiles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/tests/test_toolchain.py", line 36, in test_genesis_compiles
+    p=compile_source(Path("programs/genesis.sov").read_text())
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'programs/genesis.sov'
+
+======================================================================
+ERROR: test_genesis_vm_is_deterministic_and_scratch_only (test_toolchain.VMTests.test_genesis_vm_is_deterministic_and_scratch_only)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/ArcaneXus/02_Development_Environments/OneStack/tests/test_toolchain.py", line 58, in test_genesis_vm_is_deterministic_and_scratch_only
+    p=compile_source(Path("programs/genesis.sov").read_text())
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'programs/genesis.sov'
+
+----------------------------------------------------------------------
+Ran 48 tests in 3.239s
+
+FAILED (errors=2)
+ONESTACK_EXIT=1
+TOTAL_EXIT=1

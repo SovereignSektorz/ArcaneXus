@@ -1,0 +1,15 @@
+{
+  "schema": "anx.ukc.volume.v1",
+  "volume_id": "VOL-18",
+  "slug": "VOL-18_Thermodynamics_Fluid_Dynamics",
+  "title": "Non-Equilibrium Thermodynamics, Fluid Dynamics & Turbulence",
+  "allowed_tiers": [
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "entry_count": 0,
+  "last_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "status": "SCAFFOLDED_NOT_VERIFIED",
+  "created_utc": "2026-11-20T03:26:49.091668+00:00"
+}

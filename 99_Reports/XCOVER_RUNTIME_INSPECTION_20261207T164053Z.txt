@@ -1,0 +1,279 @@
+ArcaneXus XCover Runtime Inspection
+Identity: Michael • SOV-MS-001 • OMNISCOPED
+Root: /data/data/com.termux/files/home/ArcaneXus
+UTC: 2026-12-07T16:40:53Z
+
+=== STORAGE TARGETS ===
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/sda32  52G  46G  6.2G  89% /data/user/0
+/dev/fuse         52G  46G  6.2G  89% /storage/emulated
+/dev/fuse        116G  82G   35G  71% /storage/6E2C-45C2
+
+=== ARCANEXUS SIZE ===
+102M	/data/data/com.termux/files/home/ArcaneXus
+
+=== TOP ARCANEXUS DIRECTORIES ===
+0	/data/data/com.termux/files/home/ArcaneXus/08_Models
+0	/data/data/com.termux/files/home/ArcaneXus/sd_vault
+3.5K	/data/data/com.termux/files/home/ArcaneXus/agents
+3.5K	/data/data/com.termux/files/home/ArcaneXus/anx_deploy
+3.5K	/data/data/com.termux/files/home/ArcaneXus/config
+3.5K	/data/data/com.termux/files/home/ArcaneXus/core
+3.5K	/data/data/com.termux/files/home/ArcaneXus/dashboard
+3.5K	/data/data/com.termux/files/home/ArcaneXus/data
+3.5K	/data/data/com.termux/files/home/ArcaneXus/docs
+3.5K	/data/data/com.termux/files/home/ArcaneXus/history
+3.5K	/data/data/com.termux/files/home/ArcaneXus/interfaces
+3.5K	/data/data/com.termux/files/home/ArcaneXus/invoices
+3.5K	/data/data/com.termux/files/home/ArcaneXus/ledger
+3.5K	/data/data/com.termux/files/home/ArcaneXus/memory
+3.5K	/data/data/com.termux/files/home/ArcaneXus/models
+3.5K	/data/data/com.termux/files/home/ArcaneXus/notes
+3.5K	/data/data/com.termux/files/home/ArcaneXus/projects
+3.5K	/data/data/com.termux/files/home/ArcaneXus/release
+3.5K	/data/data/com.termux/files/home/ArcaneXus/runtime
+3.5K	/data/data/com.termux/files/home/ArcaneXus/runtime_proper_interfaces
+3.5K	/data/data/com.termux/files/home/ArcaneXus/services
+3.5K	/data/data/com.termux/files/home/ArcaneXus/sovscript
+3.5K	/data/data/com.termux/files/home/ArcaneXus/sovsh
+3.5K	/data/data/com.termux/files/home/ArcaneXus/tmp
+4.0K	/data/data/com.termux/files/home/ArcaneXus/ARCANEXUS_MILESTONE_CHECKLIST_20261026.md
+4.0K	/data/data/com.termux/files/home/ArcaneXus/Modelfile.morningstar
+4.0K	/data/data/com.termux/files/home/ArcaneXus/anx_xcover_master.sh
+4.0K	/data/data/com.termux/files/home/ArcaneXus/arcanexus_app.py
+4.0K	/data/data/com.termux/files/home/ArcaneXus/build.gradle
+4.0K	/data/data/com.termux/files/home/ArcaneXus/build_morningstar_apk.sh
+4.0K	/data/data/com.termux/files/home/ArcaneXus/gradle.properties
+4.0K	/data/data/com.termux/files/home/ArcaneXus/local.properties
+4.0K	/data/data/com.termux/files/home/ArcaneXus/settings.gradle
+4.0K	/data/data/com.termux/files/home/ArcaneXus/settings.gradle.pre_morningstar_release.bak
+4.0K	/data/data/com.termux/files/home/ArcaneXus/start_arcane_voice.sh
+4.0K	/data/data/com.termux/files/home/ArcaneXus/voice_ollama.sh
+4.0K	/data/data/com.termux/files/home/ArcaneXus/voice_smoke_test.json
+4.0K	/data/data/com.termux/files/home/ArcaneXus/xcover_up.sh
+8.0K	/data/data/com.termux/files/home/ArcaneXus/anx_chat_server.py
+8.0K	/data/data/com.termux/files/home/ArcaneXus/arcanexus-core_1.0.0_all.deb
+8.0K	/data/data/com.termux/files/home/ArcaneXus/gradlew.bat
+12K	/data/data/com.termux/files/home/ArcaneXus/audit_wallets.py
+12K	/data/data/com.termux/files/home/ArcaneXus/gradlew
+12K	/data/data/com.termux/files/home/ArcaneXus/morningstar_voice.py
+16K	/data/data/com.termux/files/home/ArcaneXus/09_Mirror
+16K	/data/data/com.termux/files/home/ArcaneXus/09_Recovery_Snapshots
+16K	/data/data/com.termux/files/home/ArcaneXus/ui
+20K	/data/data/com.termux/files/home/ArcaneXus/00_Void
+27K	/data/data/com.termux/files/home/ArcaneXus/07_Recovery
+36K	/data/data/com.termux/files/home/ArcaneXus/cache
+40K	/data/data/com.termux/files/home/ArcaneXus/__pycache__
+40K	/data/data/com.termux/files/home/ArcaneXus/state
+48K	/data/data/com.termux/files/home/ArcaneXus/apk_morningstar
+51K	/data/data/com.termux/files/home/ArcaneXus/scripts
+52K	/data/data/com.termux/files/home/ArcaneXus/07_Revenue
+56K	/data/data/com.termux/files/home/ArcaneXus/arcanexus-app
+59K	/data/data/com.termux/files/home/ArcaneXus/bin
+63K	/data/data/com.termux/files/home/ArcaneXus/gradle
+74K	/data/data/com.termux/files/home/ArcaneXus/06_Ledger
+111K	/data/data/com.termux/files/home/ArcaneXus/tools
+114K	/data/data/com.termux/files/home/ArcaneXus/arx_audit
+126K	/data/data/com.termux/files/home/ArcaneXus/source
+130K	/data/data/com.termux/files/home/ArcaneXus/07_Mind
+136K	/data/data/com.termux/files/home/ArcaneXus/audit
+136K	/data/data/com.termux/files/home/ArcaneXus/logs
+154K	/data/data/com.termux/files/home/ArcaneXus/morningstar
+156K	/data/data/com.termux/files/home/ArcaneXus/01_Systems_Architecture
+169K	/data/data/com.termux/files/home/ArcaneXus/03_Operations
+323K	/data/data/com.termux/files/home/ArcaneXus/src
+341K	/data/data/com.termux/files/home/ArcaneXus/04_Research_Library
+470K	/data/data/com.termux/files/home/ArcaneXus/build
+550K	/data/data/com.termux/files/home/ArcaneXus/99_Reports
+753K	/data/data/com.termux/files/home/ArcaneXus/02_Development_Environments
+764K	/data/data/com.termux/files/home/ArcaneXus/ARCANEXUS_MILESTONE_CHECKLIST_20261027.md.docx
+771K	/data/data/com.termux/files/home/ArcaneXus/sync_hub
+977K	/data/data/com.termux/files/home/ArcaneXus/backups
+1.1M	/data/data/com.termux/files/home/ArcaneXus/snapshots
+1.7M	/data/data/com.termux/files/home/ArcaneXus/staging
+1.9M	/data/data/com.termux/files/home/ArcaneXus/13_Release_Governance
+2.4M	/data/data/com.termux/files/home/ArcaneXus/_archive
+2.7M	/data/data/com.termux/files/home/ArcaneXus/05_Runtime
+9.0M	/data/data/com.termux/files/home/ArcaneXus/build_stage
+60M	/data/data/com.termux/files/home/ArcaneXus/app
+
+=== RUNNING COMPONENTS ===
+ 3727  3492  1.0  0.1 tee /data/data/com.termux/files/home/ArcaneXus/99_Reports/XCOVER_RUNTIME_INSPECTION_20261207T164053Z.txt
+
+=== LISTENING PORTS ===
+Netid State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+
+=== PYTHON SYNTAX CHECK ===
+PASS /data/data/com.termux/files/home/ArcaneXus/05_Runtime/arcanexus.py
+PASS /data/data/com.termux/files/home/ArcaneXus/05_Runtime/operator_runtime.py
+PASS /data/data/com.termux/files/home/ArcaneXus/05_Runtime/command_registry.py
+PASS /data/data/com.termux/files/home/ArcaneXus/05_Runtime/familiar_engine.py
+PASS /data/data/com.termux/files/home/ArcaneXus/07_Mind/mind_core.py
+PASS /data/data/com.termux/files/home/ArcaneXus/07_Mind/morningstar_runtime.py
+PASS /data/data/com.termux/files/home/ArcaneXus/morningstar/morningstar.py
+
+=== BOOT SCRIPT SYNTAX ===
+PASS /data/data/com.termux/files/home/.termux/boot/00-arcanexus-start.sh
+PASS /data/data/com.termux/files/home/.termux/boot/arcanexus_boot.sh
+
+=== GIT STATE ===
+## feat/publish-arx-audit-20261206-180756...origin/feat/publish-arx-audit-20261206-180756
+ M .gitignore
+?? .hackgodz/
+?? .work/
+?? 01_Systems_Architecture/
+?? 02_Development_Environments/
+?? 03_Operations/
+?? 04_Research_Library/External_Arsenal/
+?? 04_Research_Library/HP_HVNR_PreBuild/contracts/cinema4d_scene_contract.json
+?? 04_Research_Library/Universal_Knowledge_Compendium/README.md
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-01_Kernel_Substrate_BareMetal/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-02_Hardware_HAL_Drivers/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-03_Memory_CAS_Storage/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-04_Process_Scheduling_RTOS/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-05_Edge_Termux_Android_Bridge/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-06_MorningStar_AI_Cognitive_Runtime/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-07_SovScript_DSL_AST_Compilers/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-08_OneStack_16Layer_Engine/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-09_MultiAgent_Orchestration/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-10_Epistemic_Verification_Gates/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-11_Cryptographic_Primitives_Seals/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-12_PoTel_Ledger_Consensus/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-13_Mesh_Networking_WireGuard/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-14_VoidSpace_Security_Isolation/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-15_Auditability_Merkle_Provers/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-16_Pure_Applied_Mathematics/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-17_Field_Theory_Electrodynamics/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-18_Thermodynamics_Fluid_Dynamics/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-19_HP_HVNR_Recycler_Engineering/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-20_CyberPhysical_Control_Loop/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-21_Sovereign_Economics_Tokens/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-22_Jurisprudence_Sovereign_Law/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-23_Commercialization_Licensing/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-24_System_Operations_DevOps/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-25_Disaster_Recovery_ColdVaults/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-26_BioResonance_Cybernetics/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-27_Cosmology_Frontier_Physics/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-28_Epistemic_Evolution_Histories/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-29_Sovereign_Node_Registry/
+?? 04_Research_Library/Universal_Knowledge_Compendium/VOL-30_Master_Index_Epistemic_Atlas/
+?? 05_Runtime/WatchdogsFabric/
+?? 05_Runtime/arcanexus.py
+?? 05_Runtime/arcanexus.py.pre_ops_mobile.bak
+?? 05_Runtime/command_registry.py
+?? 05_Runtime/familiar_engine.py
+?? 05_Runtime/operator_runtime.py
+?? 05_Runtime/operator_runtime.py.pre_registry.bak
+?? 05_Runtime/state.json
+?? 05_Runtime/test_command_registry.py
+?? 05_Runtime/test_familiar_engine.py
+?? 05_Runtime/test_operator_runtime.py
+?? 06_Ledger/
+?? 07_Mind/
+?? 07_Recovery/
+?? 07_Revenue/
+?? 08_Models
+?? 09_Mirror/
+?? 09_Recovery_Snapshots/
+?? 13_Release_Governance/
+?? 99_Reports/ALL_FOUR_PACKAGE_EXECUTION_20261119.md
+?? 99_Reports/ARX_FULL_PORTFOLIO_AUDIT_20261204.md
+?? 99_Reports/ARX_TEST_RUN_20261204T042649Z.log
+?? 99_Reports/ARX_TEST_RUN_CORRECTED_20261204T042707Z.log
+?? 99_Reports/ASSET_DISCOVERY_CLAIM_READINESS_20261206.md
+?? 99_Reports/FINAL_CONVERGENCE_INSPECTION_20261117.txt
+?? 99_Reports/FINAL_RELEASE_VERIFICATION_20261117.txt
+?? 99_Reports/FINAL_RELEASE_VERIFICATION_20261117_v1.0.1.txt
+?? 99_Reports/LEVEL1_PRIME_NODE_STATUS_20261206.md
+?? 99_Reports/MASTER_RECONCILIATION_CONTROL_20261202.md
+?? 99_Reports/MASTER_WORK_AUDIT_20261206.md
+?? 99_Reports/MAX_CONVERGENCE_20261116.md
+?? 99_Reports/MILESTONE_20261118_MODEL_PORTABILITY.md
+?? 99_Reports/NYX_PROBE_20261204T042024Z.txt
+?? 99_Reports/NYX_PROCESS_DETAIL_20261204T042113Z.txt
+?? 99_Reports/RELEASE_CONVERGENCE_20261117.md
+?? 99_Reports/STORAGE_TRIAGE_20261204T042032Z.txt
+?? 99_Reports/STORAGE_TRIAGE_FINAL_20261204T042056Z.txt
+?? 99_Reports/UNIVERSAL_AI_INTERFACE_BUILD_20261204.md
+?? 99_Reports/WALLET_EXTENDED_READONLY_20261206.log
+?? 99_Reports/WALLET_PUBLIC_RPC_CHECK_20261206.log
+?? 99_Reports/XCOVER_CONVERGENCE_20261202T154655Z.md
+?? 99_Reports/XCOVER_CONVERGENCE_20261202T154731Z.md
+?? 99_Reports/XCOVER_CONVERGENCE_20261202T154839Z.md
+?? 99_Reports/XCOVER_CONVERGENCE_20261202T160333Z.md
+?? 99_Reports/XCOVER_CONVERGENCE_20261202T194040Z.md
+?? 99_Reports/XCOVER_CONVERGENCE_20261203T004526Z.md
+?? 99_Reports/XCOVER_CONVERGENCE_20261204T042729Z.md
+?? 99_Reports/XCOVER_FILESYSTEM_RECONCILIATION_20261119.md
+?? 99_Reports/XCOVER_FULL_DEVICE_AUDIT_20261204T041641Z.txt
+?? 99_Reports/XCOVER_FULL_SYSTEM_AUDIT_20261204.md
+?? 99_Reports/XCOVER_LIVE_INSTALL_RECONCILIATION_20261202.md
+?? 99_Reports/XCOVER_MEMORY_CLEANUP_20261206.md
+?? 99_Reports/XCOVER_RUNTIME_INSPECTION_20261207T164053Z.txt
+?? 99_Reports/XCOVER_SOFTWARE_MILESTONE_CLOSEOUT_20261120.md
+?? 99_Reports/XCOVER_STORAGE_AUDIT_20261117.md
+?? 99_Reports/arcanexus_max_reconcile.py
+?? 99_Reports/baseline_20261116_223107.md
+?? 99_Reports/codebase_ingest/
+?? 99_Reports/inventory_20261116_223107/
+?? 99_Reports/max_artifact_audit.py
+?? 99_Reports/release_preflight_20261118/
+?? 99_Reports/sim_01_08_report.json
+?? ARCANEXUS_MILESTONE_CHECKLIST_20261026.md
+?? ARCANEXUS_MILESTONE_CHECKLIST_20261027.md.docx
+?? Modelfile.morningstar
+?? _archive/
+?? anx_chat_server.py
+?? anx_xcover_master.sh
+?? apk_morningstar/
+?? app/
+?? audit/
+?? audit_wallets.py
+?? backups/
+?? bin/
+?? build.gradle
+?? build/
+?? build_morningstar_apk.sh
+?? build_stage/
+?? cache/
+?? gradle.properties
+?? gradle/
+?? gradlew
+?? gradlew.bat
+?? logs/
+?? morningstar/ASSESSMENT_CANDIDATE.md
+?? morningstar/AssessmentCandidate.Modelfile
+?? morningstar/BOUND
+?? morningstar/CLASSIFY
+?? morningstar/CLOSE
+?? morningstar/EXECUTE
+?? morningstar/OBSERVE
+?? morningstar/VERIFY
+?? morningstar/seed.sh
+?? morningstar/verify.sh
+?? morningstar_voice.py
+?? scripts/
+?? sd_vault
+?? settings.gradle
+?? settings.gradle.pre_morningstar_release.bak
+?? snapshots/
+?? source/
+?? src/
+?? staging/
+?? start_arcane_voice.sh
+?? state/
+?? sync_hub/
+?? ui/
+?? voice_ollama.sh
+?? voice_smoke_test.json
+?? xcover_up.sh
+
+=== RECENT LOG ERRORS ===
+/data/data/com.termux/files/home/ArcaneXus/logs/hackgodz_20261120T025645Z.log:2:02:56:45Z  FATAL: staged Markdown spec missing: /data/data/com.termux/files/home/ArcaneXus/staging/drive_source/00_Void_UNIFIED_REALITY_SPEC.md (Drive copy is DOCX; no conversion assumed)
+/data/data/com.termux/files/home/ArcaneXus/logs/convergence_20261202T154655Z.log:54:Traceback (most recent call last):
+/data/data/com.termux/files/home/ArcaneXus/logs/chat_1121.log:2:Traceback (most recent call last):
+/data/data/com.termux/files/home/ArcaneXus/logs/chat_1121.log:27:aiohttp.client_exceptions.ClientConnectionResetError: Cannot write to closing transport
+
+=== OLLAMA ===
+Binary: /data/data/com.termux/files/usr/bin/ollama
+Error: could not connect to ollama server, run 'ollama serve' to start it

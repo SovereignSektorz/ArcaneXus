@@ -1,0 +1,16 @@
+# Genesis compile and VM fixture only. It is not authorized for pipeline execution.
+:theta 00777
+:theta OMNISCOPE
+:theta 1121-ROOT
+:actor 1121 ROOT
+push 7
+store seed
+push 1121
+store root
+read seed
+push 160
+mul
+store derived
+commit derived
+verify
+halt

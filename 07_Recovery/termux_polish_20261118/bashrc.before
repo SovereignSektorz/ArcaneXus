@@ -1,0 +1,8 @@
+
+export PATH="$HOME/.local/bin:$PATH"
+alias converge="$HOME/.local/bin/ax-converge"
+
+# ARCANEXUS_TERMUX_PROMPT — local interactive shell presentation
+if [[ $- == *i* ]]; then
+  PS1='\[\e[1;36m\]AX\[\e[0m\] \[\e[1;34m\]\w\[\e[0m\] \[\e[1;32m\]›\[\e[0m\] '
+fi
