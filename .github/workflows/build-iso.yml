@@ -11,10 +11,17 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v4
 
+      - name: Validate portable identity and encrypted state tools
+        run: |
+          python3 -m unittest discover -s identity/tests -v
+          python3 -m json.tool identity/profile.json >/dev/null
+          python3 -m json.tool identity/schema/profile.schema.json >/dev/null
+          python3 -m py_compile identity/bin/anx-identity identity/state_sync.py
+
       - name: Install Build Dependencies
         run: |
           apt-get update
-          apt-get install -y git live-build xorriso mtools squashfs-tools
+          apt-get install -y git live-build xorriso mtools squashfs-tools python3
 
       - name: Configure Live Build
         run: |
@@ -37,7 +44,16 @@ jobs:
           curl
           python3-full
           build-essential
+          age
+          rclone
           INNER_EOF
+
+      - name: Pre-bake ArcaneXus identity and MorningStar profile
+        run: |
+          install -D -m 0644 identity/profile.json arcanexus_builder/config/includes.chroot/etc/arcanexus/identity/profile.json
+          install -D -m 0755 identity/bin/anx-identity arcanexus_builder/config/includes.chroot/usr/local/bin/anx-identity
+          install -D -m 0644 identity/state_sync.py arcanexus_builder/config/includes.chroot/usr/local/share/arcanexus/identity/state_sync.py
+          install -D -m 0644 identity/README.md arcanexus_builder/config/includes.chroot/usr/share/doc/arcanexus/identity/README.md
 
       - name: Compile ISO
         run: |
