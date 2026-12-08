@@ -1,0 +1,43 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -euo pipefail
+ROOT="$HOME/ArcaneXus"
+D="$ROOT/lib/intentd.py"
+
+case "${1:-}" in
+  intend)
+    shift
+    python "$D" intend "$@"
+    ;;
+  plan|arm|run|seal|abort|show)
+    cmd="$1"; shift
+    python "$D" "$cmd" "$@"
+    ;;
+  ls)
+    shift
+    if [ "${1:-}" = "--state" ]; then
+      python "$D" ls "$2"
+    else
+      python "$D" ls
+    fi
+    ;;
+  verify)
+    bash "$ROOT/runtime/verify-journal.sh"
+    ;;
+  doctrine)
+    cat "$ROOT/INTENT.md"
+    ;;
+  *)
+    echo "ArcaneXus Intent Interface"
+    echo "ax intend TEXT"
+    echo "ax plan ID"
+    echo "ax arm ID"
+    echo "ax run ID"
+    echo "ax seal ID"
+    echo "ax abort ID"
+    echo "ax show ID"
+    echo "ax ls [--state STATE]"
+    echo "ax verify"
+    echo "ax doctrine"
+    exit 2
+    ;;
+esac

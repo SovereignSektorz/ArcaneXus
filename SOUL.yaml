@@ -1,0 +1,22 @@
+operator: SurDemise
+device: SM-G715U1
+platform: Android 13 / aarch64 / Termux
+workspace: "$HOME/ArcaneXus"
+model: morningstar:latest
+autonomy:
+  default_ceiling: confirm
+  levels: [observe, confirm, autonomous]
+  escalate_on:
+    - network_egress
+    - pkg_install
+    - write_outside_workspace
+    - reboot
+limits:
+  max_concurrent_intents: 2
+  step_timeout_s: 120
+  intent_budget_steps: 40
+  journal_retain_months: 24
+protected_paths:
+  - source/
+  - journal/
+  - ledger/

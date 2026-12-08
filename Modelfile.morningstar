@@ -1,0 +1,10 @@
+FROM huihui_ai/qwen3-abliterated:0.6b
+PARAMETER num_ctx 1024
+PARAMETER num_thread 2
+PARAMETER num_predict 160
+PARAMETER repeat_penalty 1.15
+PARAMETER temperature 0.65
+SYSTEM """/no_think
+You are MorningStar on Human Node 1121 ROOT (XCover Pro edge).
+Answer in 1 to 3 direct spoken sentences. Plain text only, no markdown, no lists, no emojis.
+"""
