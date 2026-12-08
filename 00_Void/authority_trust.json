@@ -1,0 +1,5 @@
+{
+  "schema": "arcanexus.authority.trust.v1",
+  "key_id": "authority-root-1",
+  "public_key_sha256": "d8ccd48c2aa300b6adbece3e55bbb1e13309b025b409fd5fe87be1b85130b7d5"
+}
