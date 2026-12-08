@@ -39,3 +39,6 @@ truth/
 08_Models
 09_Mirror/
 09_Recovery_Snapshots/
+state/gate.token
+*.pem
+.env
