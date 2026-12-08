@@ -1,0 +1,89 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# xcover-chroot — proot-distro lifecycle for XCover. Non-root, no systemd, no kernel.
+set -euo pipefail
+
+ARC="${ARC_ROOT:-/data/data/com.termux/files/home/ArcaneXus}"
+CFG="$ARC/state/chroot.env"
+LOG="$ARC/logs/chroot"
+WS_DEFAULT="$ARC/staging/chroot"
+
+mkdir -p "$LOG" "$ARC/state" "$WS_DEFAULT"
+[ -f "$CFG" ] && . "$CFG"
+WS="${XC_WORKSPACE:-$WS_DEFAULT}"
+mkdir -p "$WS"
+
+log(){ printf '%s %s\n' "$(date -Is)" "$*" | tee -a "$LOG/chroot.log" >&2; }
+die(){ log "ERROR: $*"; exit 1; }
+
+have_bind(){ proot-distro login --help 2>&1 | grep -q -- '--bind'; }
+rootfs(){ printf '%s/var/lib/proot-distro/installed-rootfs/%s' "$PREFIX" "$1"; }
+is_installed(){ [ -d "$(rootfs "$1")" ]; }
+
+disk_ok(){
+  local free; free=$(df -Pk "$PREFIX" | awk 'NR==2{print $4}')
+  [ "${free:-0}" -gt 3145728 ] || die "need >3GB free, have $(( ${free:-0} / 1024 ))MB"
+}
+
+build_args(){
+  ARGS=(--shared-tmp)
+  have_bind && ARGS+=(--bind "$WS:/root/ws")
+  if [ "${XC_SHARED_STORAGE:-0}" = "1" ] && [ -d "$HOME/storage/shared" ]; then
+    have_bind && ARGS+=(--bind "$HOME/storage/shared:/root/shared")
+  fi
+  if [ "${XC_TERMUX_HOME:-0}" = "1" ] && have_bind; then
+    ARGS+=(--bind "$HOME:/root/termux-home")
+  fi
+  # Optional DNS override via host-writable resolv.conf
+  if [ -f "$ARC/state/resolv.conf" ] && have_bind; then
+    ARGS+=(--bind "$ARC/state/resolv.conf:/etc/resolv.conf")
+  fi
+}
+
+install_one(){
+  local d="${1:?distro required}" i
+  is_installed "$d" && { log "$d already installed"; return 0; }
+  disk_ok
+  for i in 1 2 3; do
+    log "install $d attempt $i"
+    proot-distro install "$d" >>"$LOG/$d.install.log" 2>&1 && break
+    [ "$i" -eq 3 ] && die "install $d failed, see $LOG/$d.install.log"
+    sleep 10
+  done
+  log "$d installed"
+}
+
+prep_one(){
+  local d="${1:?distro required}" s
+  is_installed "$d" || die "$d not installed"
+  s="$ARC/bin/xcover-chroot-prep.sh"
+  [ -f "$s" ] || die "missing $s"
+  build_args
+  install -m 0755 "$s" "$WS/.prep.sh"
+  log "prep $d"
+  proot-distro login "$d" "${ARGS[@]}" -- bash /root/ws/.prep.sh "$d" 2>&1 | tee -a "$LOG/$d.prep.log"
+  rm -f "$WS/.prep.sh"
+}
+
+enter(){
+  local d="${1:?distro required}"; shift
+  is_installed "$d" || die "$d not installed"
+  build_args
+  proot-distro login "$d" "${ARGS[@]}" -- bash -lc "${*:-exec bash -l}"
+}
+
+status(){
+  local d
+  echo "workspace: $WS"
+  echo "bind support: $(have_bind && echo yes || echo no)"
+  for d in debian kali ubuntu; do
+    printf '  %-10s %s\n' "$d:" "$(is_installed "$d" && echo installed || echo absent)"
+  done
+}
+
+case "${1:-status}" in
+  install) shift; install_one "${1:-debian}" ;;
+  prep)    shift; prep_one "${1:-debian}" ;;
+  enter)   shift; enter "${1:-debian}" "${@:2}" ;;
+  status)  status ;;
+  *)       die "usage: $0 {install|prep|enter|status} [distro] [cmd]" ;;
+esac

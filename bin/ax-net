@@ -1,0 +1,18 @@
+#!/data/data/com.termux/files/usr/bin/bash
+ARC="${ARC_ROOT:-/data/data/com.termux/files/home/ArcaneXus}"
+case "${1:-status}" in
+  start)
+    if pgrep -f ax-net-watchdog.sh >/dev/null; then echo "watchdog already UP";
+    elif sv up axnet 2>/dev/null; then echo "started via sv";
+    else nohup "$ARC/bin/ax-net-watchdog.sh" >/dev/null 2>&1 & echo "started directly pid $!"; fi ;;
+  stop)   sv down axnet 2>/dev/null; pkill -f ax-net-watchdog.sh; echo stopped ;;
+  status)
+    if [ -f "$ARC/state/.net_last_ok" ]; then
+      echo "last_ok=$(( $(date +%s) - $(cat "$ARC/state/.net_last_ok") ))s ago"
+    else echo "last_ok=never (watchdog has not confirmed connectivity yet)"; fi
+    pgrep -f ax-net-watchdog.sh >/dev/null && echo watchdog=UP || echo watchdog=DOWN
+    pgrep -f "cloudflared tunnel" >/dev/null && echo tunnel=UP || echo tunnel=DOWN
+    [ -f "$ARC/state/cf_token" ] && echo cf_token=present || echo cf_token=absent
+    tailscale status 2>/dev/null | head -3 || echo "tailscale: not reachable/logged out" ;;
+  *) echo "usage: ax-net {start|stop|status}" ;;
+esac

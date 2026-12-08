@@ -1,0 +1,2 @@
+#!/data/data/com.termux/files/usr/bin/bash
+exec gh -R SovereignSektorz/ArcaneXus run list --branch feat/publish-arx-audit-20261206-180756 --limit 5 "$@"
