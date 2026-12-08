@@ -39,7 +39,15 @@ check(){
   log "FAIL $name consecutive=$n"
   if [ "$n" -ge 2 ]; then
     log "RESTART $service after two failed health checks"
-    sv restart "$service" >> "$LOG" 2>&1 || log "RESTART_FAILED $service"
+    if [ -d "$SVDIR/$service" ]; then
+      sv restart "$service" >> "$LOG" 2>&1 || log "RESTART_FAILED $service"
+    elif [ "$service" = "ollama" ]; then
+      pkill -f "ollama serve" 2>/dev/null || true
+      nohup ollama serve >> "$ROOT/logs/ollama.log" 2>&1 &
+      log "RESTARTED_STANDALONE ollama"
+    else
+      log "RESTART_FAILED $service (no runit dir)"
+    fi
     notify "ArcaneXus XCover watchdog restarted $service after repeated $name health-check failures at $(date -Iseconds)"
     printf '0\n' > "$counter"
   fi
