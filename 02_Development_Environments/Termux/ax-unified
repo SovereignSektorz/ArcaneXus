@@ -1,0 +1,47 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -Eeuo pipefail
+ROOT="$HOME/ArcaneXus"
+MODELS="$ROOT/08_Models"
+USB="/sdcard/ArcaneXus_USB_Transfer"
+case "${1:-}" in
+  status)
+    echo '=== ARCANEXUS UNIFIED STATUS ==='
+    echo "Device: $(getprop ro.product.model) / Android $(getprop ro.build.version.release)"
+    df -h "$HOME" /sdcard 2>/dev/null || true
+    echo; echo '=== MODEL FILES ==='
+    find "$MODELS" -type f -name '*.gguf' -exec ls -lh {} \; 2>/dev/null | sort || true
+    echo; echo '=== USB EXPORT ==='
+    ls -lah "$USB" 2>/dev/null || true
+    echo; echo '=== TOOLS ==='
+    for x in llama-cli llama-server python git curl sha256sum; do command -v "$x" || true; done
+    ;;
+  export)
+    mkdir -p "$USB/models"
+    rsync -a --prune-empty-dirs --include='*/' --include='*.gguf' --exclude='*' "$MODELS/" "$USB/models/" 2>/dev/null || { find "$MODELS" -type f -name '*.gguf' -exec cp -n --parents {} "$USB/models/" \; ; }
+    (cd "$USB/models" && find . -type f -name '*.gguf' -print0 | sort -z | xargs -0 -r sha256sum) > "$USB/MODEL_SHA256SUMS"
+    cat > "$USB/README_USB.txt" <<'EOF'
+ARCANEXUS USB MODEL TRANSFER
+1. Connect phone to Dell with USB cable.
+2. On Android USB notification choose File Transfer (MTP).
+3. On Dell open the phone's Internal Storage / ArcaneXus_USB_Transfer.
+4. Copy the folder to the Dell if needed.
+5. In a terminal on Dell run: bash install_on_dell.sh
+This imports and verifies model files only. It does not install system packages or enable services.
+EOF
+    echo "USB export refreshed: $USB"
+    ;;
+  tutorial)
+    cat <<'EOF'
+ARCANEXUS GUIDED SETUP
+A. XCover staging: ax unified status
+B. Download/stage models: ax models-stage (when configured)
+C. Export: ax unified export
+D. USB: Android notification > USB preferences > File Transfer
+E. Dell: copy ArcaneXus_USB_Transfer to Dell, then run bash install_on_dell.sh
+F. Dell runtime: install Ollama and pull models; run the Dell convergence check before enabling services.
+G. Graphics: install a local UI only on Dell (16GB RAM host); XCover remains the staging/edge node.
+Safety: model files are untrusted inputs. No model gets root access, auto-start, policy override, or authority to execute commands.
+EOF
+    ;;
+  *) echo 'Usage: ax unified {status|export|tutorial}'; exit 2;;
+esac

@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-04T04:11:25.136521+00:00",
+  "device": "localhost",
+  "system": "Android-13-aarch64-64bit-ELF",
+  "kernel": "4.14.113-27176471",
+  "machine": "aarch64",
+  "python": "3.14.10",
+  "ipv6_disable": null,
+  "ipv6_forwarding": null,
+  "accept_ra": null,
+  "conntrack_max": null,
+  "packages": {},
+  "local_listeners": [],
+  "scope": "local-device-only; no packets transmitted"
+}
