@@ -33,7 +33,7 @@ class CompilerTests(unittest.TestCase):
   with self.assertRaises(CompileError):compile_source("jump 65536\nhalt\n")
  def test_genesis_compiles(self):
   from pathlib import Path
-  p=compile_source(Path("programs/genesis.sov").read_text())
+  p=compile_source((Path(__file__).resolve().parents[1] / "programs/genesis.sov").read_text())
   self.assertEqual(p.actor,"1121 ROOT");self.assertEqual(len(p),11)
 
 class VMTests(unittest.TestCase):
@@ -55,7 +55,7 @@ class VMTests(unittest.TestCase):
   self.assertEqual(source,{"x":4})
  def test_genesis_vm_is_deterministic_and_scratch_only(self):
   from pathlib import Path
-  p=compile_source(Path("programs/genesis.sov").read_text())
+  p=compile_source((Path(__file__).resolve().parents[1] / "programs/genesis.sov").read_text())
   result=run(p)
   self.assertTrue(result.ok)
   self.assertEqual(result.scratch["derived"],1120)
