@@ -1,0 +1,37 @@
+{
+  "log_id": "N2_TRANSITION_ATTESTATION_LOG",
+  "dag_id": "DAG-20260829-005",
+  "system_designation": "1121_ROOT",
+  "identity_anchor": "SOV-MS-001",
+  "council_deliberation": {
+    "triad_vote": {
+      "G_E": {"role": "Economic Governor", "vote": 1, "status": "PASS", "attestation": "Budget 0.0058 / 0.0100 verified under ceiling"},
+      "G_O": {"role": "Operational Governor", "vote": 1, "status": "PASS", "attestation": "DAG depth <= 16 and 64-bit RBAC masks verified"},
+      "G_C": {"role": "Continuity Governor", "vote": 1, "status": "PASS", "attestation": "Laplacian delta lambda = 0.0124 <= 0.0800 verified"}
+    },
+    "apex_vote": 1,
+    "verdict": "UNANIMOUS_AFFIRMATIVE"
+  },
+  "persona_attestations": [
+    {"user_id": "USR-000-ROOT-1121", "role": "Root Authority", "capmask": "0xFFFFFFFFFFFFFFFF", "status": "SEALED"},
+    {"user_id": "USR-001-AI-CEO", "role": "CEO Orchestrator", "capmask": "0xFFFFFFFFFFFFFFFF", "status": "SEALED"},
+    {"user_id": "USR-002-AI-CFO", "role": "CFO Treasurer", "capmask": "0x000000000000FFFF", "status": "SEALED"},
+    {"user_id": "USR-003-AI-WORKER", "role": "Worker Alpha", "capmask": "0x00000000000000FF", "status": "SEALED"},
+    {"user_id": "USR-004-AI-AUDITOR", "role": "Auditor Verifier", "capmask": "0x0000000000000000", "status": "SEALED"},
+    {"user_id": "USR-005-AI-HYPERVISOR", "role": "Hypervisor Daemon", "capmask": "0x0000000000000F0F", "status": "SEALED"},
+    {"user_id": "USR-006-AI-TELEMETRY", "role": "Telemetry Ingress", "capmask": "0x00000000000000F0", "status": "SEALED"},
+    {"user_id": "USR-007-AI-SIMCORE", "role": "Simulation Core Lead", "capmask": "0x000000000F000000", "status": "SEALED"},
+    {"user_id": "USR-008-AI-OUTREACH", "role": "Institutional Liaison", "capmask": "0x00000000F0000000", "status": "SEALED"}
+  ],
+  "commit_pipeline_execution": {
+    "T0_ingress": "PASS",
+    "T1_pre_hash": "150f480a4eecd3c7c60b331b3933bc4755b272e3bd7bb5501bb5803c5f51017f",
+    "T2_theta_gate": "PASS",
+    "T3_drift_guard": "PASS (delta_lambda=0.0124)",
+    "T4_scratchpad": "PASS (/dev/shm allocated)",
+    "T5_post_hash": "2910ac1fcf41257ebff94140e3696f286181a481aa037e7d3b4b49714d61952d",
+    "T6_cold_append": "PASS (t_id 11216 in /var/sovereign/ledger.jsonl)",
+    "T7_hot_commit": "PASS (synchronized in /dev/shm/infinity_hot_state.raw)"
+  },
+  "timestamp": "2026-08-29T23:46:35-04:00"
+}

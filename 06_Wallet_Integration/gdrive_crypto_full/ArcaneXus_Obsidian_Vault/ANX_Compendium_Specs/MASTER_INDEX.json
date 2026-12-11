@@ -1,0 +1,290 @@
+{
+  "schema": "anx.ukc.index.v1",
+  "spec_id": "SPEC-ANX-KNOWLEDGE-COMPENDIUM-MASTER-2026",
+  "source_genesis_sha256": "75bb34e2973a91621160c7f0d9d0dae9a42e339f165523a5ba97d268e524345c",
+  "volume_count": 30,
+  "volumes": [
+    {
+      "volume_id": "VOL-01",
+      "path": "VOL-01_Kernel_Substrate_BareMetal",
+      "title": "ArcaneXus OS Kernel & Ring-0 Substrate Architecture",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-02",
+      "path": "VOL-02_Hardware_HAL_Drivers",
+      "title": "Hardware Abstraction Layer, Drivers & PCIe/NVMe Interconnects",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-03",
+      "path": "VOL-03_Memory_CAS_Storage",
+      "title": "Memory Management, CAS Filesystems & Zero-Copy SHM",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-04",
+      "path": "VOL-04_Process_Scheduling_RTOS",
+      "title": "Real-Time Process Scheduling, Micro-Threading & Execution Engines",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-05",
+      "path": "VOL-05_Edge_Termux_Android_Bridge",
+      "title": "Termux, Android Substrate & Bare-Metal Edge Interop",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-06",
+      "path": "VOL-06_MorningStar_AI_Cognitive_Runtime",
+      "title": "MorningStar AI (MS-CA/MS-NR) Architecture & Agentic Swarms",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-07",
+      "path": "VOL-07_SovScript_DSL_AST_Compilers",
+      "title": "SovScript DSL Specification, AST Guards & Phase T0-T7 Pipeline",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-08",
+      "path": "VOL-08_OneStack_16Layer_Engine",
+      "title": "ArcaneXus.OneStack 16-Layer Complete System Blueprint",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-09",
+      "path": "VOL-09_MultiAgent_Orchestration",
+      "title": "Multi-Agent Consensus, Task Graph Routing & DAG Dispatchers",
+      "allowed_tiers": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-10",
+      "path": "VOL-10_Epistemic_Verification_Gates",
+      "title": "Epistemic Gate Mechanics, Proof-of-Telemetry & Evidence Ingestion",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-11",
+      "path": "VOL-11_Cryptographic_Primitives_Seals",
+      "title": "Sovereign Cryptography, Post-Quantum Seals & Key Management",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-12",
+      "path": "VOL-12_PoTel_Ledger_Consensus",
+      "title": "Proof-of-Telemetry (PoTel) Distributed Ledger & State Machines",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-13",
+      "path": "VOL-13_Mesh_Networking_WireGuard",
+      "title": "Sovereign Mesh Networking, WireGuard Overlays & P2P Protocols",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-14",
+      "path": "VOL-14_VoidSpace_Security_Isolation",
+      "title": "Hardened Isolation, VoidSpace Enclaves & Threat Defense",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-15",
+      "path": "VOL-15_Auditability_Merkle_Provers",
+      "title": "Zero-Knowledge Auditability, Merkle Proofs & Self-Healing State",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-16",
+      "path": "VOL-16_Pure_Applied_Mathematics",
+      "title": "Universal Mathematical Foundations, Topology & Modern Algebra",
+      "allowed_tiers": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "volume_id": "VOL-17",
+      "path": "VOL-17_Field_Theory_Electrodynamics",
+      "title": "Classical Electrodynamics, Gauge Fields & Quantum Mechanics",
+      "allowed_tiers": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "volume_id": "VOL-18",
+      "path": "VOL-18_Thermodynamics_Fluid_Dynamics",
+      "title": "Non-Equilibrium Thermodynamics, Fluid Dynamics & Turbulence",
+      "allowed_tiers": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "volume_id": "VOL-19",
+      "path": "VOL-19_HP_HVNR_Recycler_Engineering",
+      "title": "Hydro-Pneumatic Hyper Vortex Nexus Recycler (HP-HVNR) System",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "volume_id": "VOL-20",
+      "path": "VOL-20_CyberPhysical_Control_Loop",
+      "title": "Real-Time Cyber-Physical Telemetry, Sensor Fusion & Actuation",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-21",
+      "path": "VOL-21_Sovereign_Economics_Tokens",
+      "title": "ArcaneXus Sovereign Economic Canon, Tokenomics & Value Flow",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-22",
+      "path": "VOL-22_Jurisprudence_Sovereign_Law",
+      "title": "Sovereign Jurisprudence, Natural Law & Contract Enforcement",
+      "allowed_tiers": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-23",
+      "path": "VOL-23_Commercialization_Licensing",
+      "title": "Commercial Licensing, Sovereign Franchise Architecture & IP",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-24",
+      "path": "VOL-24_System_Operations_DevOps",
+      "title": "Infrastructure Ops, Bare-Metal Provisioning & System Health",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-25",
+      "path": "VOL-25_Disaster_Recovery_ColdVaults",
+      "title": "High Availability, Offline Cold Vaults & Infinity Vault Specs",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "volume_id": "VOL-26",
+      "path": "VOL-26_BioResonance_Cybernetics",
+      "title": "Bio-Resonance, Cybernetic Interfaces & Human-Node Telemetry",
+      "allowed_tiers": [
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "volume_id": "VOL-27",
+      "path": "VOL-27_Cosmology_Frontier_Physics",
+      "title": "Unified Cosmological Models, Zero-Point Fields & Quantum Gravity",
+      "allowed_tiers": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "volume_id": "VOL-28",
+      "path": "VOL-28_Epistemic_Evolution_Histories",
+      "title": "Paradigm Evolution, Epistemic History & Discovery Lineage",
+      "allowed_tiers": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "volume_id": "VOL-29",
+      "path": "VOL-29_Sovereign_Node_Registry",
+      "title": "Sovereign Node 1121 Lineage, Hardware Receipts & Identity",
+      "allowed_tiers": [
+        "E1"
+      ]
+    },
+    {
+      "volume_id": "VOL-30",
+      "path": "VOL-30_Master_Index_Epistemic_Atlas",
+      "title": "Cross-Volume Master Concordance, SVD Vector Atlas & FTS5 Index",
+      "allowed_tiers": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "status": "SCAFFOLDED_NOT_VERIFIED",
+  "created_utc": "2026-11-20T03:26:49.091668+00:00"
+}

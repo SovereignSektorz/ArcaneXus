@@ -1,0 +1,27 @@
+{
+  "contract_id": "N1_DECISION_CONTRACT",
+  "dag_id": "DAG-20260829-005",
+  "decision_type": "GENERAL_AVAILABILITY_PROMOTION",
+  "source_pilot": "DAG-20260829-004",
+  "workflow_target": "Headless Horseman Quarantine Architecture",
+  "mode": "declaration_only:true",
+  "parameters": {
+    "target_lifecycle": "GA_DECLARATIVE_ARCHITECTURE",
+    "primary_kpi": "deterministic_reproducibility_pass_rate",
+    "evaluated_kpi": 1.00,
+    "threshold_required": 0.95,
+    "budget_ceiling": 0.0100,
+    "budget_actual": 0.0058,
+    "budget_variance": -0.0042
+  },
+  "invariants": {
+    "declaration_only": true,
+    "zero_standing_privilege": true,
+    "apex_triad_unanimous": true,
+    "laplacian_drift_ceiling": 0.080000,
+    "measured_drift": 0.0124
+  },
+  "authority": "1121_ROOT",
+  "capmask": "0x71451121",
+  "timestamp": "2026-08-29T23:46:35-04:00"
+}

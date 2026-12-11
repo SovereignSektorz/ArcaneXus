@@ -1,0 +1,40 @@
+{
+  "dag_id": "DAG-20260829-005",
+  "title": "Headless Horseman Operational Transition & Archival Manifest",
+  "predecessor_dag": "DAG-20260829-004",
+  "system_designation": "1121_ROOT",
+  "identity_anchor": "SOV-MS-001",
+  "authority": "Michael Joseph Sandford (BossLevel50)",
+  "operating_mode": "declaration_only:true",
+  "decision": "OPTION_2_PILOT_TO_GA_HANDOFF",
+  "status": "SEALED_IMMUTABLE",
+  "pilot_metrics": {
+    "kpi_target": "deterministic_reproducibility_pass_rate",
+    "threshold": 0.95,
+    "achieved_kpi": 1.00,
+    "token_budget_cap": 0.0100,
+    "token_budget_spent": 0.0058,
+    "halt_triggered": false
+  },
+  "consensus": {
+    "apex_vote_formula": "G_E * G_O * G_C == 1",
+    "result": "UNANIMOUS_PASS",
+    "governor_economic": 1,
+    "governor_operational": 1,
+    "governor_continuity": 1
+  },
+  "ledger_commit": {
+    "t_id": 11216,
+    "tick": 112160,
+    "capmask": "0x71451121",
+    "prev_hash": "150f480a4eecd3c7c60b331b3933bc4755b272e3bd7bb5501bb5803c5f51017f",
+    "new_hash": "2910ac1fcf41257ebff94140e3696f286181a481aa037e7d3b4b49714d61952d"
+  },
+  "archive_roots": [
+    "governance/archive/DAG-20260829-001/",
+    "governance/pilot/DAG-20260829-004/",
+    "governance/archive/DAG-20260829-005/"
+  ],
+  "master_seal": "1121110710060318",
+  "seal_timestamp": "2026-08-29T23:46:35-04:00"
+}

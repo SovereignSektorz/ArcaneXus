@@ -1,0 +1,49 @@
+=== 1. CRYPTO LEDGER & RECEIPT FILTER SUMMARY ===
+Crypto-relevant files matched : 328
+Non-crypto files filtered out : 905
+Unique EVM addresses          : 12
+Unique RustChain RTC IDs      : 156
+Unique Bitcoin addresses      : 1
+Unique Solana addresses       : 2
+
+=== 2. LIVE EVM BALANCES + ORIGINATING RECEIPT/LEDGER FILES ===
+  [FUNDED] EVM 0x010A63e7Ee6E4925d2a71Bc93EA5374c9678869b -> Base: 0.000000 ETH, Base: 0.187251 USDC, Polygon: 0.368505 POL, Polygon: 0.030000 USDC.e, BSC: 0.000044 BNB | SRC: /data/data/com.termux/files/home/ArcaneXus/.work/Rustchain/BOUNTY_2275_FORMAL_VERIFICATION.md
+  [ZERO]   0x150818606b7cfef3d6acc408009e9878ff34db61 (in 3 file(s), e.g. wallet_state.json)
+  [ZERO]   0x173E4467356c13682fDeb1f512A0d3cD5BFFBA11 (in 3 file(s), e.g. wallet_state.json)
+  [ZERO]   0x4E248Ba82B6f8A6D6a3EFfF48dFE402a8e6d01e3 (in 3 file(s), e.g. wallet_state.json)
+  [ZERO]   0x4E5c339b4aDf711dF9522db10100A3b74682fF22 (in 1 file(s), e.g. gh_cache.json)
+  [ZERO]   0x53Db454a5eac9e42618d4405C92F463A8A562776 (in 7 file(s), e.g. anx_universal_crypto_wallet_receipt.json)
+  [ZERO]   0x55082a8499f65336222668167c5045561591ed9b (in 3 file(s), e.g. wallet_state.json)
+  [ZERO]   0x85A19c533C87CcbF9459b609C05c733BF189890e (in 3 file(s), e.g. wallet_state.json)
+  [FUNDED] EVM 0xAbc2C3DAfFa4c1963299DA225c25f2aa7d4ddf62 -> Base: 4.100000 USDC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [FUNDED] EVM 0xC345C07229307d4f1c7935aD2cAe48e390215808 -> Ethereum: 0.000403 ETH, Ethereum: 22.979781 USDC, Base: 0.000163 ETH, Polygon: 0.000000 POL, BSC: 0.000603 BNB | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [ZERO]   0xdd0db373783b2AF09788A2720c87367344e8C282 (in 25 file(s), e.g. claims_draft.json)
+  [ZERO]   0xF56366Ed5731A5d424e686eb594FC8982BcEbbe1 (in 3 file(s), e.g. wallet_state.json)
+
+=== 3. LIVE NON-ZERO RUSTCHAIN RTC BALANCES + ORIGINATING FILES ===
+  [FUNDED] RTC RTC1e717c3f925cc9336138248f91e320321399a5a6 -> 45.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [FUNDED] RTC RTC2fe3c33c77666ff76a1cd0999fd4466ee81250ff -> 3444.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/.work/Rustchain/BOUNTY_2275_FORMAL_VERIFICATION.md
+  [FUNDED] RTC RTC77348349f80b46b3a3de75123fdfe4562aba926d -> 6.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [FUNDED] RTC RTC8b1fb717791b0a7b72649342b5c7c7bd822786af -> 63.857847 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [FUNDED] RTC RTC973498f72747cd1637e395521319c0ad61c0f68c -> 229.633653 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [FUNDED] RTC RTCc87ce6e97568f1c93074fdb1212c1a8ee902dfa6 -> 48.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [FUNDED] RTC RTCedb6d5ad094e32eb8f4931702f41d0b1291a4bbe -> 179.779007 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+  [FUNDED] RTC RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69 -> 46.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+
+=== 4. LIVE BITCOIN & SOLANA BALANCES + ORIGINATING FILES ===
+  BTC bc1qjtd9p60rv5ac92npvzefrfxtw6g5nl69nglzpy -> 0.00000000 BTC | SRC: /data/data/com.termux/files/home/.arcanexus/imports/anx_universal_crypto_wallet_receipt.json
+  SOL BGNQH4e8YjVVmarFmwng7Ja8tf7GuBYTua6znxZhSxgo -> 0.000000 SOL | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/wallet_state.json
+  SOL EcCmW6ES1wHsrC2rNq2UMnFNKtrEi2qmCXiNZc3L2kzg -> 0.000000 SOL | SRC: /data/data/com.termux/files/home/.arcanexus/imports/anx_universal_crypto_wallet_receipt.json
+
+=== 5. CONSOLIDATED FUNDED ACCOUNTS (CRYPTO-ONLY) ===
+EVM 0x010A63e7Ee6E4925d2a71Bc93EA5374c9678869b -> Base: 0.000000 ETH, Base: 0.187251 USDC, Polygon: 0.368505 POL, Polygon: 0.030000 USDC.e, BSC: 0.000044 BNB | SRC: /data/data/com.termux/files/home/ArcaneXus/.work/Rustchain/BOUNTY_2275_FORMAL_VERIFICATION.md
+EVM 0xAbc2C3DAfFa4c1963299DA225c25f2aa7d4ddf62 -> Base: 4.100000 USDC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+EVM 0xC345C07229307d4f1c7935aD2cAe48e390215808 -> Ethereum: 0.000403 ETH, Ethereum: 22.979781 USDC, Base: 0.000163 ETH, Polygon: 0.000000 POL, BSC: 0.000603 BNB | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+RTC RTC1e717c3f925cc9336138248f91e320321399a5a6 -> 45.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+RTC RTC2fe3c33c77666ff76a1cd0999fd4466ee81250ff -> 3444.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/.work/Rustchain/BOUNTY_2275_FORMAL_VERIFICATION.md
+RTC RTC77348349f80b46b3a3de75123fdfe4562aba926d -> 6.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+RTC RTC8b1fb717791b0a7b72649342b5c7c7bd822786af -> 63.857847 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+RTC RTC973498f72747cd1637e395521319c0ad61c0f68c -> 229.633653 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+RTC RTCc87ce6e97568f1c93074fdb1212c1a8ee902dfa6 -> 48.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+RTC RTCedb6d5ad094e32eb8f4931702f41d0b1291a4bbe -> 179.779007 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json
+RTC RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69 -> 46.0 RTC | SRC: /data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/crypto_ledger_audit_state.json

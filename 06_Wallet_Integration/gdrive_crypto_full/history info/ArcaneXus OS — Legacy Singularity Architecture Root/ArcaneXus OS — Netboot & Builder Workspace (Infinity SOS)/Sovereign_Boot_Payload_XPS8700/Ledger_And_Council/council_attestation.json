@@ -1,0 +1,54 @@
+{
+  "system_designation": "1121_ROOT",
+  "identity_anchor": "SOV-MS-001",
+  "document_spec": "SPEC-SOV-BOOT-XPS8700-2026",
+  "lead_systems_architect": "Michael Sandford (Oneida / Durhamville, New York, USA)",
+  "target_hardware": "Dell XPS 8700 Primary Compute Node",
+  "merkle_genesis_root": "75bb34e2973a91621160c7f0d9d0dae9a42e339f165523a5ba97d268e524345c",
+  "consensus_rule": "ApexVote = GE * GO * GC == 1",
+  "consensus_status": "LOCKED_UNANIMOUS",
+  "cores": [
+    {
+      "core_designation": "01_EXECUTIVE",
+      "role": "GE (Root Authority & System Orchestration)",
+      "capmask": "0x71451121",
+      "attestation_digest_sha256": "da8fea453d926e88419a007b80a48dc83627f4ac8c1cbd9cf89f9481bb94dd1c",
+      "status": "SEALED / AFFIRMATIVE"
+    },
+    {
+      "core_designation": "02_EXPLORER",
+      "role": "GX (State-Space Discovery & Telemetry Ingress)",
+      "capmask": "0x71451122",
+      "attestation_digest_sha256": "08151416f030179b4b4c83e180639965102012b615fa10fe203e8c5f12e7ea1a",
+      "status": "SEALED / AFFIRMATIVE"
+    },
+    {
+      "core_designation": "03_VALIDATOR",
+      "role": "GV (Theta-Gate Invariant Verifier & Proof Engine)",
+      "capmask": "0x71451123",
+      "attestation_digest_sha256": "d835fcbe7e447d7405ff9a41d225ba1c03395afa7e4b30bd0eda55777c001b9c",
+      "status": "SEALED / AFFIRMATIVE"
+    },
+    {
+      "core_designation": "04_ECONOMIST",
+      "role": "GM (Compute Accounting & PoTel Tokenomics)",
+      "capmask": "0x71451124",
+      "attestation_digest_sha256": "f713c0f81999a206ef7e2eb2f16892449519e186c17c72a3193bd3228a24c8ad",
+      "status": "SEALED / AFFIRMATIVE"
+    },
+    {
+      "core_designation": "05_ORCHESTRATOR",
+      "role": "GO (Task DAG Execution & Resource Routing)",
+      "capmask": "0x71451125",
+      "attestation_digest_sha256": "7a36879fbf420bae63d1385fce4a94f031b467161e1bb059583645f5991c21b9",
+      "status": "SEALED / AFFIRMATIVE"
+    },
+    {
+      "core_designation": "06_CHRONICLE",
+      "role": "GC (Immutable Hash-Chain & Merkle Logger)",
+      "capmask": "0x71451126",
+      "attestation_digest_sha256": "3389e9c8368a0c0196ad2b5d5cbcf02c590ecc3d18c431fca452733b3dc9c287",
+      "status": "SEALED / AFFIRMATIVE"
+    }
+  ]
+}

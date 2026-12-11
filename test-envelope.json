@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "type": "ARX_ENVELOPE",
+  "payload": {
+    "message": "XCover shadow ingest acceptance test"
+  }
+}

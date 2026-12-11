@@ -1,0 +1,30 @@
+{
+  "spec_id": "SPEC-ANX-DELL-AUTONOMOUS-KNOWLEDGE-AND-BOUNTY-ENGINE-2026",
+  "job_id": "bounty-rustchain-utxo-sqlite-audit-2819",
+  "title": "RustChain #2819: Python SQLite UTXO Dual-Write & Ed25519 Chain-ID Replay Test Harness",
+  "job_type": "CODE_BOUNTY",
+  "target_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
+  "payout_usd": 200.0,
+  "ai_council_partition": "01_executive",
+  "familiar_drive": "drive_03_forge",
+  "enforced_lease_ttl_sec": 300,
+  "rag_chunks_used": [
+    "urn:anx:unity:cas:f4bb81ba41a46dc1",
+    "urn:anx:unity:cas:cb55c174e032df5b",
+    "urn:anx:unity:cas:49360b1234e49815",
+    "urn:anx:unity:cas:ed998a489b2ff0d6",
+    "urn:anx:unity:cas:1ab8b00e5a56100a"
+  ],
+  "sandbox_test_passed": true,
+  "sandbox_test_output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK",
+  "t1_pre_digest": "a0a2a21272536263b9bda1dd1e4b3710ed249b97988b650b8bd5835426c91113",
+  "t1_ast_guard": "T1_AST_GUARD_PASS",
+  "t3_delta_lambda": 0.000447,
+  "t5_post_digest": "14f4d46e54fef1bedb5c4625320f7dd4bd3135e970437df183c8db41e55e6933",
+  "t7_commit_digest": "14f4d46e54fef1bedb5c4625320f7dd4bd3135e970437df183c8db41e55e6933",
+  "t5_equals_t7": true,
+  "status": "COMPLETED_VERIFIED",
+  "primary_deliverable_path": "/home/michael_sandford/ArcaneXus/completed_jobs/bounty-rustchain-utxo-sqlite-audit-2819/solution.py",
+  "completed_utc": "2026-10-29T13:37:38.681033+00:00",
+  "potel_hmac_sha256": "99d04bf86890782605468ce162055fdeb8234919af0ca3370fc0d48195e079e9"
+}

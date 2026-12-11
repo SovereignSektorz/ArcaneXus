@@ -1,0 +1,80 @@
+{
+  "storage": {
+    "total": 56310607872,
+    "used": 52577013760,
+    "free": 3599376384
+  },
+  "largest_home_items": [
+    {
+      "path": "/data/data/com.termux/files/home/ArcaneXus",
+      "mb": 1186.6
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.npm",
+      "mb": 322.0
+    },
+    {
+      "path": "/data/data/com.termux/files/home/projects",
+      "mb": 25.3
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache",
+      "mb": 9.0
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.claude-server-commander",
+      "mb": 4.3
+    },
+    {
+      "path": "/data/data/com.termux/files/home/src",
+      "mb": 3.8
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.desktop-commander-device",
+      "mb": 1.1
+    },
+    {
+      "path": "/data/data/com.termux/files/home/MorningStar_Drive",
+      "mb": 0.3
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.bash_history",
+      "mb": 0.1
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.local",
+      "mb": 0.1
+    },
+    {
+      "path": "/data/data/com.termux/files/home/ArcaneXus-android",
+      "mb": 0.1
+    },
+    {
+      "path": "/data/data/com.termux/files/home/downloads",
+      "mb": 0.1
+    }
+  ],
+  "network": {
+    "google.com": "2607:f8b0:4006:81f::200e",
+    "rustchain.org": "50.28.86.131",
+    "github.com": "140.82.112.3",
+    "voidspace.local": "[Errno 7] No address associated with hostname"
+  },
+  "services": {
+    "https://github.com": {
+      "status": 200,
+      "ok": true
+    },
+    "https://rustchain.org": {
+      "status": 200,
+      "ok": true
+    },
+    "https://google.com": {
+      "status": 200,
+      "ok": true
+    },
+    "10.11.21.1:22": "TimeoutError",
+    "10.11.21.1:1121": "TimeoutError",
+    "10.11.21.1:11434": "TimeoutError"
+  }
+}

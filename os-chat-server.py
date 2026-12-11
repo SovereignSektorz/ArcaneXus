@@ -1,1 +1,1 @@
-/data/data/com.termux/files/home/ArcaneXus/anx_chat_server.py
+/home/SurDemise/ArcaneXus/anx_chat_server.py

@@ -1,0 +1,140 @@
+{
+  "build_id": "ANX-GENESIS-ACCOUNT-DOSSIER-002-20261109",
+  "authority_id": "SOV-MS-001",
+  "authority_state": "DECLARED_UNVERIFIED",
+  "target": "GENESIS / Debian 13 Trixie / ARM64 / rootless PRoot",
+  "test_result": {
+    "passed": 46,
+    "failed": 0,
+    "command": "PYTHONPATH=RUNTIME python3 -m unittest discover -s TESTS -v"
+  },
+  "canon_validation": {
+    "valid": true,
+    "books": 31,
+    "state": "REGISTERED_TITLE_INDEX_ONLY"
+  },
+  "runtime_validation": {
+    "status": "READ_ONLY_VERTICAL_SLICE_OPERATIONAL",
+    "pipeline_stages": 8,
+    "authentication": "DECLARED_UNVERIFIED"
+  },
+  "ledger_validation": {
+    "valid": true,
+    "entries": 10,
+    "head": "7e4a69b1779d35eecb3f6613e7305fcf341e1356c2ad72427bdd80a0f26d6bf0",
+    "state": "VALID"
+  },
+  "limitations": [
+    "BOOK 0\u2013XXX registry contains canonical titles and IDs only; complete book source texts were not present in this build session.",
+    "SOV-MS-001 is declared but not cryptographically authenticated.",
+    "Only bounded read-only inspection is authorized; general mutation and execution capabilities are denied.",
+    "Ledger is SHA-256 hash-chained but not digitally signed or immutable against a privileged filesystem attacker.",
+    "No Dell integration, APK, ISO, physical telemetry proof, or production release is claimed.",
+    "BOOK VII seal authenticates data only relative to the locally provisioned secret; it does not establish SOV-MS-001 human identity, hardware-backed custody, or remote authority.",
+    "SovScript compiler currently parses line-oriented intents only; it does not execute, authorize, or sandbox operations.",
+    "Reality observation validates local filesystem bytes only; it does not establish artifact provenance or physical-world truth.",
+    "Genesis bootstrap materializes directories only. The 78 expected source/spec/release files remain absent and were not fabricated; council agents, node pairing, Dell sync, Merkle commitments, APK/ISO builds remain unimplemented or unverified.",
+    "Developer account registration remains pending interactive password creation; no password was entered or stored during provisioning.",
+    "A historical XCover identity document contains a credential-like WireGuard token and was excluded from the dossier link pending credential rotation and sanitization."
+  ],
+  "identity_seal": {
+    "state": "IMPLEMENTED_AND_TESTED_LOCAL_KEYED_SEAL",
+    "book": "VII Sovereign Identity",
+    "algorithm": "BLAKE2b-256 keyed",
+    "version": "ANX-SEAL-V1",
+    "domain": "ARCANEXUS::SEAL::V1::",
+    "key_path": "STATE/identity/authority.blake2b.key",
+    "key_permissions": "0600",
+    "key_length_bytes": 32,
+    "key_storage": "local PRoot filesystem",
+    "key_material_in_receipt": false,
+    "authority_authentication": "NOT_ESTABLISHED"
+  },
+  "sovscript": {
+    "state": "IMPLEMENTED_PARSE_ONLY",
+    "book": "VI SovScript",
+    "module": "RUNTIME/arcanexus_prime/sovscript.py",
+    "cli": "compile-intent SOURCE_FILE",
+    "output": "inert verb/arg operation records",
+    "execution": "NOT_PERFORMED",
+    "policy_authorization": "NOT_PERFORMED"
+  },
+  "reality_observation": {
+    "state": "IMPLEMENTED_AND_TESTED_LOCAL_ARTIFACT_OBSERVATION",
+    "book": "II Reality Kernel",
+    "module": "RUNTIME/arcanexus_prime/reality.py",
+    "algorithm": "SHA-256 streaming",
+    "features": [
+      "missing-file detection",
+      "regular-file validation",
+      "symlink refusal where O_NOFOLLOW is supported",
+      "stable-read metadata check",
+      "expected-hash comparison"
+    ],
+    "physical_truth_claim": false,
+    "provenance_claim": false
+  },
+  "reality_kernel": {
+    "state": "IMPLEMENTED_TESTED",
+    "module": "RUNTIME/arcanexus_prime/kernel.py",
+    "capabilities": [
+      "familiar.echo"
+    ],
+    "execution": "BOUNDED_IN_PROCESS_ONLY",
+    "subprocess_execution": false,
+    "lease_ttl_seconds": 30,
+    "principal_authentication": "UNVERIFIED",
+    "receipt_seal": "KEYED_BLAKE2B_256",
+    "ledger": "SHA256_HASH_CHAIN",
+    "tests": 8
+  },
+  "bootstrap": {
+    "state": "DIRECTORIES_MATERIALIZED_FILES_NOT_CREATED",
+    "module": "RUNTIME/arcanexus_prime/bootstrap.py",
+    "tests": "TESTS/test_bootstrap.py",
+    "root": "/root/ArcaneXus",
+    "directories_expected": 160,
+    "directories_present": 160,
+    "directories_created": 160,
+    "directories_already_present": 0,
+    "expected_files": 78,
+    "expected_files_present": 0,
+    "expected_files_missing": 78,
+    "placeholder_files_created": 0,
+    "release_artifacts_fabricated": false,
+    "audit": "RECEIPTS/GENESIS_TREE_AUDIT.json",
+    "ledger_commit": {
+      "sequence": 8,
+      "record_hash": "b124456701bc688437ff4074a836dffb2ee5a4a6a3478dabfbb9b308f3650d0d"
+    },
+    "path_errors": 0,
+    "type_conflicts": 0,
+    "directory_deduplication": "TESTED",
+    "audit_correction_ledger_commit": {
+      "sequence": 9,
+      "record_hash": "de4d77347c31bce8e329fa5408717ec8a02ea00459745fcddd28dbc19a0ee1a9"
+    }
+  },
+  "account_system": {
+    "state": "IMPLEMENTED_TESTED_REGISTRATION_PENDING",
+    "module": "RUNTIME/arcanexus_prime/accounts.py",
+    "database": "STATE/accounts/accounts.sqlite3",
+    "account_limit": 1,
+    "authority_limit_per_account": 1,
+    "username": "TheAbsoluteSectorz",
+    "public_identity": "SurDemise",
+    "legal_identity": "Michael Sandford",
+    "authority_id": "SOV-MS-001",
+    "password_storage": "scrypt salted hash",
+    "service_actor_is_not_a_second_user_account": true,
+    "authority_authentication": "DECLARED_UNVERIFIED"
+  },
+  "dossier_link": {
+    "state": "LOCAL_AND_RCLONE_MANIFEST_CREATED_AND_HASH_VERIFIED",
+    "local": "../07_DOCUMENTATION/dossier/ARCANEXUS_DEVELOPER_DOSSIER_LINK.json",
+    "rclone": "MorningStar_Drive:ArcaneXus/agents/ARCANEXUS_DEVELOPER_DOSSIER_LINK.json",
+    "sha256": "f31b8d1051bdc1b940f015e24ffa9edbffcc69a5f147ce4b1f63251b57ce2643",
+    "linked_source": "MorningStar_Drive:ArcaneXus/agents/node_1121_account_character_sheet.json",
+    "excluded_sensitive_source": "ArcaneXus/logs/xcover_pro_identity_rev2.docx"
+  }
+}

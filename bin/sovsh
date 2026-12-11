@@ -1,0 +1,32 @@
+#!/data/data/com.termux/files/usr/bin/sh
+RUNTIME="$HOME/ArcaneXus/runtime/arcanexus_language_runtime.py"
+
+case "${1:-status}" in
+  status)
+    exec python3 "$RUNTIME" status
+    ;;
+  run)
+    shift
+    exec python3 "$RUNTIME" run "$@"
+    ;;
+  check)
+    shift
+    exec python3 "$RUNTIME" check "$@"
+    ;;
+  verify)
+    exec python3 "$RUNTIME" verify-ledger
+    ;;
+  converge)
+    shift
+    exec python3 "$RUNTIME" converge "${1:-verify_chain}"
+    ;;
+  *)
+    echo "SovSh commands:"
+    echo "  sovsh status"
+    echo "  sovsh run PROGRAM [--commit]"
+    echo "  sovsh check PROGRAM"
+    echo "  sovsh verify"
+    echo "  sovsh converge [audit|commit|ledger|sync|full|verify_chain]"
+    exit 2
+    ;;
+esac

@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-12-09T16:17:05.218237+00:00",
+  "remote": "gdrive:ArcaneXus_Sovereign_Sync/bounty_hub",
+  "verified_files": {
+    "posted_claims.jsonl": "39f26bb2d89fc0b6be5d4ab18d9161216cf5197cb8bca90738742af9e84ded20",
+    "ledger.csv": "4d0fbed149ed4cac44a630c21aa8f8ac9742506824b118a7732bdeba606d6d81",
+    "payout_status_summary.txt": "4d3f6aa94bdfd21830912ad35ea96f608e848712b98f3099dae86c9fe10979d1",
+    "claims_draft.json": "c0ddd164b4fda384efad05ae8264d8a3e5492b1d7855fb5bab5cd34bb7083e52",
+    "wallets.py": "4e0066f44bbf85fc57d6228d65b2d265fc6beb988ea093246d14f3282cb4810e",
+    "post_claims_termux.py": "14dbbb3a4635f7c96ccfa94e407f678756c3887a6f819bbbc119d2634699dbe1"
+  },
+  "verified_comments": [
+    {
+      "repo": "limitlessprojects/Go-Hybrid",
+      "issue": 186,
+      "comment_id": 7556625073,
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/186#issuecomment-7556625073"
+    },
+    {
+      "repo": "Vikingr2023/awesome-agent-bounties",
+      "issue": 265,
+      "comment_id": 7556626940,
+      "url": "https://github.com/Vikingr2023/awesome-agent-bounties/issues/265#issuecomment-7556626940"
+    },
+    {
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issue": 494,
+      "comment_id": 7556627764,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/494#issuecomment-7556627764"
+    }
+  ]
+}

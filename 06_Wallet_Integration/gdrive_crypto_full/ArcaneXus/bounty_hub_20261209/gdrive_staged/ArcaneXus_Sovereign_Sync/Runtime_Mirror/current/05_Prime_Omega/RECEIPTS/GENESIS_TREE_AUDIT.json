@@ -1,0 +1,984 @@
+{
+  "audit": {
+    "created_utc": "2026-11-09T20:47:04.389192+00:00",
+    "directories": [
+      {
+        "path": "00_Void",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "00_Void/origin",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "00_Void/ontology",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "01_CORE",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "01_CORE/kernel",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "01_CORE/boot",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "01_CORE/uki",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "01_CORE/ipc",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "01_CORE/shared_memory",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "02_GOVERNANCE",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "02_GOVERNANCE/prime_omega",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "02_GOVERNANCE/authority",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "02_GOVERNANCE/policy",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "02_GOVERNANCE/capability",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "02_GOVERNANCE/T0_T7",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "02_GOVERNANCE/quarantine_phoenix",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/xcover_pro",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/xcover_pro/termux",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/xcover_pro/boot",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/xcover_pro/telemetry",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/xcover_pro/identity",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/xcover_pro/receipts",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/edge_bridge",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "03_EDGE_RUNTIME/offline_queue",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/executive",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/explorer",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/validator",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/economist",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/orchestrator",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/chronicle",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/forge_architect",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/council/shadow_sentinel",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/familiars",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/inference",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/memory",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "04_AI_MORNINGSTAR/routing",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER/state",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER/merkle",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER/potel",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER/CAS",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER/snapshots",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER/rollback",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "05_STATE_LEDGER/recovery",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "06_NETWORK_MESH",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "06_NETWORK_MESH/wg-matrix0",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "06_NETWORK_MESH/wireguard",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "06_NETWORK_MESH/yggdrasil",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "06_NETWORK_MESH/matrix",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "06_NETWORK_MESH/sync",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "06_NETWORK_MESH/topology",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION/dossier",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION/manuals",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION/runbooks",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION/learning",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION/history",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION/story",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "07_DOCUMENTATION/indexes",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "08_EVIDENCE",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "08_EVIDENCE/inventories",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "08_EVIDENCE/checksums",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "08_EVIDENCE/attestations",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "08_EVIDENCE/SVP",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "08_EVIDENCE/T7",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "08_EVIDENCE/receipts",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME/grub",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME/plymouth",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME/sddm",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME/gtk",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME/icons",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME/wallpapers",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "09_BOOT_THEME/sigil",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "10_SECURITY",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "10_SECURITY/defend",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "10_SECURITY/authorized_test",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "10_SECURITY/research",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "10_SECURITY/remediation",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "10_SECURITY/forensics",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "10_SECURITY/audit",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "11_SOCIAL_HUB",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "11_SOCIAL_HUB/profiles",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "11_SOCIAL_HUB/social_graph",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "11_SOCIAL_HUB/feed",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "11_SOCIAL_HUB/messaging",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "11_SOCIAL_HUB/groups",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "11_SOCIAL_HUB/api",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "12_MOBILE",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "12_MOBILE/XCover_Pro",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "12_MOBILE/APK",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "12_MOBILE/mobile_ui",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "12_MOBILE/mobile_kernel",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "12_MOBILE/pairing",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "12_MOBILE/releases",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "13_TOKENOMICS",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "13_TOKENOMICS/trikoinz",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "13_TOKENOMICS/sovcoin",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "13_TOKENOMICS/blockchain",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "13_TOKENOMICS/contracts",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "13_TOKENOMICS/rpc",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "13_TOKENOMICS/potel_economy",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/simulation",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/CAD",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/SPARK-003",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/tesla_turbine",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/clutch",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/telemetry",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/fabrication",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "14_HPHVNR/evidence",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP/maintenance",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP/migration",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP/integrity",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP/backup",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP/disaster_recovery",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP/audits",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "15_STEWARDSHIP/release_management",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE/proposals",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE/experiments",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE/future_nodes",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE/model_upgrades",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE/hardware_revisions",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE/research",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "16_FUTURE/acceptance_gates",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "agents",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "architecture",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "history",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "history/source_revisions",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "history/architecture_revisions",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "history/legacy_namespaces",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "history/superseded_builds",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "history/archived_receipts",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "ledger",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "ledger/provenance",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "logs",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "logs/audit",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "logs/runtime",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "logs/sync",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "models",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "models/manifests",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "models/modelfiles",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "models/gguf",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "models/morningstar",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "models/registry",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "release",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "source",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sovscript",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sovsh",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sovsh/plugins",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sovsh/commands",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sovsh/workflows",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sync_hub",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sync_hub/DELL_VOIDSPACE",
+        "state": "PRESENT_DIRECTORY"
+      },
+      {
+        "path": "sync_hub/XCOVER_PRO_EDGE",
+        "state": "PRESENT_DIRECTORY"
+      }
+    ],
+    "errors": [],
+    "expected_files": [
+      {
+        "path": "00_Void/UNIFIED_REALITY_SPEC.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "01_CORE/kernel/anx_kernel_boot.asm",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "01_CORE/kernel/anx_kernel_init.c",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "01_CORE/kernel/linker.ld",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "01_CORE/kernel/Makefile",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/morningstar_character_sheets.json",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/morningstar_character_sheets_rev2.json",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/morningstar_character_sheets_rev3_phi.json",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/familiar_agent_schemas_v3.json",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/node_1121_account_character_sheet.json",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/anx_gemini_familiar_node.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/anx_gemini_familiar_node_rev2.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "agents/anx_gemini_familiar_node_rev3_phi.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/MASTER_SOVEREIGN_DOSSIER.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/MASTER_SOVEREIGN_DOSSIER_STRUCTURE.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/FILESYSTEM_PLACEMENT_POLICY.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/ARCHITECTURE.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/MERGE_MANIFEST.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/MERGE_LEDGER.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/CONSTITUTION.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/KERNEL_SPEC.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/EVOLUTION_SPEC.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-PRIME-OMEGA-LAWS-2026.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-LIVING-DIGITAL-REALITY-2026.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-COMPLETE-EXPANSION-001.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-SOVSCRIPT-ONESTACK-RT-2026.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-ONTOLOGY-UNITY-001.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-EPIC-CYCLE-001.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-FALLEN-ARCH-2026.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-DELL-TERMUX-UNIFIED-SYNC-2026.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "architecture/SPEC-ANX-DELL8700-FINAL-MILESTONE-M30-2026.md",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "ledger/unified_state_ledger.jsonl",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "ledger/central_ledger.jsonl",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "ledger/state_transitions.jsonl",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "ledger/council_stream.jsonl",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "release/ArcaneXus_OS_Master.iso",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "release/anx_kernel_uki.efi",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "release/filesystem.squashfs",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "release/ArcaneXus_AI_Hub_v3.0_Signed.apk",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "release/arcanexus_consolidated_master_release_v1.3.zip",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/arcanexus_proper_interfaces_backend.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/arcanexus_ios_core.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/arcanexus_ios_core_secure.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/arcanexus_complete_expansion_runtime.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/arcanexus_reality_kernel_familiars.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/arcanexus_12_epics_runtime.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/sovscript_onestack_runtime.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_commit_pipeline_hardened.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_laplacian_guard.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_merkle_ledger.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_living_digital_reality_dell8700.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_living_digital_reality_os_iso_integrator.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_prime_omega_laws_runtime.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_dell_termux_unified_sync.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_dell_autonomous_audit_and_sync.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_readonly_inventory_audit.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_software_inventory_engine.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_security_engine.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_system_hacking_engine_rev2.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_integrated_offensive_intelligence.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_universal_crypto_wallet.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_tokenomics_engine.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_unified_ontology_onestack_potel_runtime.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_triple_frontier_runtime.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_seven_card_system_reading_runtime.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_dell8700_final_milestone_wrapup.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/build_arcanexus_dell8700_8ai_partitions_final_iso.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_dell8700_terminal_applet_installer.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "source/anx_master_consolidation_v1.3.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sovscript/ArcaneXus_OneStack.sov",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sovscript/ArcaneXus_12_Epics_Sovereign_Cycle.sov",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sovscript/ArcaneXus_CommitPipeline.sov",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sovscript/ArcaneXus_LivingDigitalReality001.sov.bin",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sovscript/ArcaneXus_Tier7Loop001.sov.bin",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sovsh/sovsh_bootstrap.py",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sync_hub/offline_sync_queue.json",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sync_hub/seen_sync_ids.json",
+        "state": "MISSING_FILE"
+      },
+      {
+        "path": "sync_hub/autonomous_job_queue.json",
+        "state": "MISSING_FILE"
+      }
+    ],
+    "mode": "READ_ONLY_AUDIT",
+    "policy": {
+      "create_missing_directories_only": true,
+      "create_placeholder_files": false,
+      "existing_prime_omega_preserved": true,
+      "ledger_authority": "EXISTING_PRIME_OMEGA_LEDGER",
+      "overwrite_existing_files": false,
+      "release_artifacts_fabricated": false
+    },
+    "root": "/root/ArcaneXus",
+    "schema": "ANX-GENESIS-TREE-AUDIT-1",
+    "summary": {
+      "directories_expected": 160,
+      "directories_missing": 0,
+      "directories_present": 160,
+      "errors": 0,
+      "files_expected": 78,
+      "files_missing": 78,
+      "files_present": 0,
+      "type_conflicts": 0
+    }
+  },
+  "mode": "READ_ONLY_AUDIT"
+}

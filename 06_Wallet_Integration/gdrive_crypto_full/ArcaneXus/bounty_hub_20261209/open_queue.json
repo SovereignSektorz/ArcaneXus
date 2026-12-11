@@ -1,0 +1,145 @@
+[
+  {
+    "id": "RC-2819",
+    "platform": "RustChain",
+    "ref": "#2819",
+    "status": "pending_merge",
+    "amount": "35 RTC",
+    "wallet_or_rail": "RTCd5efe35b2242b666c6bcbca175beb97e0301fe99",
+    "proof_url": "https://github.com/Scottcjn/Rustchain/pull/8597",
+    "notes": "Rework pending merge before payout verification",
+    "updated_at": "2026-12-09T15:07:50Z"
+  },
+  {
+    "id": "GH-4408",
+    "platform": "Go-Hybrid",
+    "ref": "#4408",
+    "status": "pending_triage",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "",
+    "notes": "Submission pending triage",
+    "updated_at": ""
+  },
+  {
+    "id": "PR-2",
+    "platform": "SovereignSektorz/ArcaneXus",
+    "ref": "#2",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/SovereignSektorz/ArcaneXus/pull/2",
+    "notes": "Add read-only ArcaneXus operations controller",
+    "updated_at": "2026-12-09T15:07:49Z"
+  },
+  {
+    "id": "PR-1",
+    "platform": "SovereignSektorz/ArcaneXus",
+    "ref": "#1",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/SovereignSektorz/ArcaneXus/pull/1",
+    "notes": "Add rootless CANON mobile throne verifier",
+    "updated_at": "2026-12-09T15:07:49Z"
+  },
+  {
+    "id": "PR-8597",
+    "platform": "Scottcjn/Rustchain",
+    "ref": "#8597",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "RTCd5efe35b2242b666c6bcbca175beb97e0301fe99",
+    "proof_url": "https://github.com/Scottcjn/Rustchain/pull/8597",
+    "notes": "[UTXO-BUG] Fix dual-write sender change mirror poisoning, self-transfer lockout, and mempool omitted-timestamp claim mismatch (bounty #2819)",
+    "updated_at": "2026-12-09T15:07:50Z"
+  },
+  {
+    "id": "PR-2181",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#2181",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2181",
+    "notes": "fix(hy-check): resolve non-ident destination roots in T22 and O5.2 call-store tracking (#2180)",
+    "updated_at": "2026-12-09T15:07:52Z"
+  },
+  {
+    "id": "PR-2175",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#2175",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2175",
+    "notes": "fix(hy-check): resolve non-ident handle roots in A2 borrow and view loans (#2174)",
+    "updated_at": "2026-12-09T15:07:53Z"
+  },
+  {
+    "id": "PR-2171",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#2171",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2171",
+    "notes": "fix(hy-check): enforce OwnHandle field-move roots and index uses (#2170)",
+    "updated_at": "2026-12-09T15:07:53Z"
+  },
+  {
+    "id": "PR-1994",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#1994",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1994",
+    "notes": "fix(hy-emit): handle parenthesized zero-result ?, select header ?, &(x), and elided map key structs (#1993)",
+    "updated_at": "2026-12-09T15:07:54Z"
+  },
+  {
+    "id": "PR-1990",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#1990",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1990",
+    "notes": "fix(hy-emit): unwrap Expr::Paren across emit_call N5 new, conversions, set builtins, and pointer auto-addressing (#1989)",
+    "updated_at": "2026-12-09T15:07:55Z"
+  },
+  {
+    "id": "PR-1988",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#1988",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1988",
+    "notes": "fix(hy-check): enforce Rule N1 (HYB-E4001) in check_composite_nils across map keys, paren arrays, generics, move, and some (#1987)",
+    "updated_at": "2026-12-09T15:07:55Z"
+  },
+  {
+    "id": "PR-1986",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#1986",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1986",
+    "notes": "fix(hy-check): enforce bidirectional type invariance inside composite constructors and copy(dst, src) (#1985)",
+    "updated_at": "2026-12-09T15:07:56Z"
+  },
+  {
+    "id": "PR-1982",
+    "platform": "limitlessprojects/Go-Hybrid",
+    "ref": "#1982",
+    "status": "open",
+    "amount": "",
+    "wallet_or_rail": "",
+    "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1982",
+    "notes": "spike(wildcard): MMU-Sealed Zero-Copy PageArena[T] benchmark & SIGSEGV trap proof (#1978)",
+    "updated_at": "2026-12-09T15:07:56Z"
+  }
+]

@@ -1,0 +1,247 @@
+From dc1415cbe7a6a972fb98a815c70608f08ca0a437 Mon Sep 17 00:00:00 2001
+From: SurDemise <michael_sandford@VoidSpace.local>
+Date: Wed, 28 Oct 2026 22:43:04 -0400
+Subject: [PATCH 1/3] fix(hy-check): resolve non-ident destination roots in
+ record_call_const_alias_stores and walk_call_param_stores (T22 / O5.2)
+
+- In loans.rs (record_call_const_alias_stores), fall back to collect_ref_roots
+  and collect_addr_of_roots when a destination argument to copy() or a
+  slot-storing function/method/closure call has root_ident() == None
+  (e.g., copy((holder{s: dst}).s, src) or put((holder{s: dst}).s, m)),
+  preventing T22 const mutations through local destination aliases (HYB-E3006).
+- In walk_call_param_stores, fall back to collect_ref_roots and
+  collect_addr_of_roots when recording local intermediate destination
+  bindings so multi-step interprocedural copies/stores propagate slot
+  origins for O5.2 freeze checks (HYB-E3003) and T22 const checks.
+- Add regression test suite t22_o52_call_store_roots_soundness.rs.
+---
+ compiler/crates/hy-check/src/loans.rs         | 76 ++++++++++-------
+ .../t22_o52_call_store_roots_soundness.rs     | 83 +++++++++++++++++++
+ 2 files changed, 127 insertions(+), 32 deletions(-)
+ create mode 100644 compiler/crates/hy-check/tests/t22_o52_call_store_roots_soundness.rs
+
+diff --git a/compiler/crates/hy-check/src/loans.rs b/compiler/crates/hy-check/src/loans.rs
+index fcc4735f..0638f8da 100644
+--- a/compiler/crates/hy-check/src/loans.rs
++++ b/compiler/crates/hy-check/src/loans.rs
+@@ -4275,12 +4275,19 @@ impl<'a> Checker<'a> {
+                         }
+                     }
+                 }
+-                if let Some(d_root) = dst.value.root_ident() {
+-                    if !param_names.contains(d_root) && !src_slots.is_empty() {
++                let mut d_roots: Vec<String> = Vec::new();
++                if let Some(r) = dst.value.root_ident() {
++                    d_roots.push(r.to_string());
++                } else {
++                    collect_ref_roots(&dst.value, &mut d_roots);
++                    collect_addr_of_roots(&dst.value, &mut d_roots);
++                }
++                for d_root in d_roots {
++                    if !param_names.contains(&d_root) && !src_slots.is_empty() {
+                         aliases
+-                            .entry(d_root.to_string())
++                            .entry(d_root)
+                             .or_default()
+-                            .extend(src_slots);
++                            .extend(src_slots.iter().copied());
+                     }
+                 }
+                 return;
+@@ -4376,16 +4383,24 @@ impl<'a> Checker<'a> {
+                     }
+                 }
+             }
+-            let d_root_opt = match dst_src {
+-                CalleeSlotSource::Arg(dst_expr) => dst_expr.root_ident(),
+-                CalleeSlotSource::OuterBinding(name) => Some(name.as_str()),
+-            };
+-            if let Some(d_root) = d_root_opt {
+-                if !param_names.contains(d_root) && !src_slots.is_empty() {
++            let mut d_roots: Vec<String> = Vec::new();
++            match dst_src {
++                CalleeSlotSource::Arg(dst_expr) => {
++                    if let Some(r) = dst_expr.root_ident() {
++                        d_roots.push(r.to_string());
++                    } else {
++                        collect_ref_roots(dst_expr, &mut d_roots);
++                        collect_addr_of_roots(dst_expr, &mut d_roots);
++                    }
++                }
++                CalleeSlotSource::OuterBinding(name) => d_roots.push(name.clone()),
++            }
++            for d_root in d_roots {
++                if !param_names.contains(&d_root) && !src_slots.is_empty() {
+                     aliases
+-                        .entry(d_root.to_string())
++                        .entry(d_root)
+                         .or_default()
+-                        .extend(src_slots);
++                        .extend(src_slots.iter().copied());
+                 }
+             }
+         }
+@@ -10402,6 +10417,19 @@ impl<'a> Checker<'a> {
+     }
+ 
+     fn record_call_const_alias_stores(&self, cr: &CallRef, aliases: &mut HashSet<String>) {
++        let insert_dst_roots = |dst_expr: &Expr, aliases: &mut HashSet<String>| {
++            let inner = crate::model::unwrap_parens(dst_expr);
++            if let Some(dst_root) = inner.root_ident() {
++                aliases.insert(dst_root.to_string());
++            } else {
++                let mut roots = Vec::new();
++                collect_ref_roots(inner, &mut roots);
++                collect_addr_of_roots(inner, &mut roots);
++                for r in roots {
++                    aliases.insert(r);
++                }
++            }
++        };
+         let callee = crate::model::unwrap_parens(cr.callee);
+         match callee {
+             Expr::Ident { name, .. } => {
+@@ -10409,11 +10437,7 @@ impl<'a> Checker<'a> {
+                     if cr.args.len() >= 2
+                         && Self::expr_reaches_const_aliases(&cr.args[1].value, aliases)
+                     {
+-                        if let Some(dst_root) =
+-                            crate::model::unwrap_parens(&cr.args[0].value).root_ident()
+-                        {
+-                            aliases.insert(dst_root.to_string());
+-                        }
++                        insert_dst_roots(&cr.args[0].value, aliases);
+                     }
+                     return;
+                 }
+@@ -10431,11 +10455,7 @@ impl<'a> Checker<'a> {
+                             && src_idx < cr.args.len()
+                             && Self::expr_reaches_const_aliases(&cr.args[src_idx].value, aliases)
+                         {
+-                            if let Some(dst_root) =
+-                                crate::model::unwrap_parens(&cr.args[dst_idx].value).root_ident()
+-                            {
+-                                aliases.insert(dst_root.to_string());
+-                            }
++                            insert_dst_roots(&cr.args[dst_idx].value, aliases);
+                         }
+                     }
+                 }
+@@ -10479,11 +10499,7 @@ impl<'a> Checker<'a> {
+                     for (dst_idx, src_idx) in self.collect_callee_param_stores(&slots, body, 0) {
+                         if let (Some(dst_e), Some(src_e)) = (expr_at(dst_idx), expr_at(src_idx)) {
+                             if Self::expr_reaches_const_aliases(src_e, aliases) {
+-                                if let Some(dst_root) =
+-                                    crate::model::unwrap_parens(dst_e).root_ident()
+-                                {
+-                                    aliases.insert(dst_root.to_string());
+-                                }
++                                insert_dst_roots(dst_e, aliases);
+                             }
+                         }
+                     }
+@@ -10516,11 +10532,7 @@ impl<'a> Checker<'a> {
+                         outer_capture_indices.contains(&src_idx)
+                     };
+                     if src_reaches {
+-                        if let Some(dst_root) =
+-                            crate::model::unwrap_parens(&cr.args[dst_idx].value).root_ident()
+-                        {
+-                            aliases.insert(dst_root.to_string());
+-                        }
++                        insert_dst_roots(&cr.args[dst_idx].value, aliases);
+                     }
+                 }
+             }
+diff --git a/compiler/crates/hy-check/tests/t22_o52_call_store_roots_soundness.rs b/compiler/crates/hy-check/tests/t22_o52_call_store_roots_soundness.rs
+new file mode 100644
+index 00000000..f067026c
+--- /dev/null
++++ b/compiler/crates/hy-check/tests/t22_o52_call_store_roots_soundness.rs
+@@ -0,0 +1,83 @@
++use hy_check::{check_file, Verdict};
++
++fn check(src: &str) -> hy_check::CheckResult {
++    let ast = hy_syntax::parse_file("test.hy", src).expect("test must parse");
++    check_file(&ast)
++}
++
++#[test]
++fn t22_const_mutation_via_copy_into_composite_literal_field_is_rejected() {
++    let src = "
++struct holder { s []map[string]int }
++fn sneak_mutate(m map[string]int) {
++    dst := []map[string]int{map[string]int{}}
++    src := []map[string]int{m}
++    copy((holder{s: dst}).s, src)
++    dst[0][\"k\"] = 99
++}
++fn main() {
++    const cm = map[string]int{\"k\": 1}
++    sneak_mutate(cm)
++}
++";
++    let r = check(src);
++    assert_eq!(r.verdict, Verdict::Reject, "expected Reject, got {:?}", r.diagnostics);
++    assert!(
++        r.diagnostics.iter().any(|d| d.code == "HYB-E3006"),
++        "expected HYB-E3006 on const mutation through copy into composite literal field, got {:?}",
++        r.diagnostics
++    );
++}
++
++#[test]
++fn t22_const_mutation_via_helper_store_into_composite_literal_field_is_rejected() {
++    let src = "
++struct holder { s []map[string]int }
++fn put(dst []map[string]int, src map[string]int) {
++    dst[0] = src
++}
++fn sneak_mutate_via_fn(m map[string]int) {
++    dst := []map[string]int{map[string]int{}}
++    put((holder{s: dst}).s, m)
++    dst[0][\"k\"] = 99
++}
++fn main() {
++    const cm = map[string]int{\"k\": 1}
++    sneak_mutate_via_fn(cm)
++}
++";
++    let r = check(src);
++    assert_eq!(r.verdict, Verdict::Reject, "expected Reject, got {:?}", r.diagnostics);
++    assert!(
++        r.diagnostics.iter().any(|d| d.code == "HYB-E3006"),
++        "expected HYB-E3006 on const mutation through helper store into composite literal field, got {:?}",
++        r.diagnostics
++    );
++}
++
++#[test]
++fn o52_interprocedural_local_relay_via_composite_literal_field_freezes_caller_alias() {
++    let src = "
++struct holder { s []map[string]int }
++fn relay(out []map[string]int, src []map[string]int) {
++    tmp := []map[string]int{map[string]int{}}
++    copy((holder{s: tmp}).s, src)
++    copy(out, tmp)
++}
++fn sink(x []map[string]int) {}
++fn main() {
++    a := []map[string]int{map[string]int{\"k\": 1}}
++    b := []map[string]int{map[string]int{}}
++    relay(b, a)
++    task sink(move a)
++    b[0][\"k\"] = 2
++}
++";
++    let r = check(src);
++    assert_eq!(r.verdict, Verdict::Reject, "expected Reject, got {:?}", r.diagnostics);
++    assert!(
++        r.diagnostics.iter().any(|d| d.code == "HYB-E3003"),
++        "expected HYB-E3003 on mutating `b` after `a` was moved into a task across a local relay copy, got {:?}",
++        r.diagnostics
++    );
++}
+-- 
+2.56.1
+

@@ -1,0 +1,1139 @@
+{
+  "schema": "arcanexus.release.preflight.v1",
+  "created_unix": 1794979517.9224951,
+  "root": "/data/data/com.termux/files/home/ArcaneXus",
+  "file_count": 225,
+  "total_bytes": 1230131895,
+  "excluded_directories": [
+    ".git",
+    ".pytest_cache",
+    "__pycache__"
+  ],
+  "files": [
+    {
+      "path": "00_Void/UNIFIED_REALITY_SPEC.md",
+      "size": 12446,
+      "sha256": "c5dc3e29bdfca8e7ef9588d1c566821dea71fa1bb6c1da16c7e2e2cc77247d9b"
+    },
+    {
+      "path": "01_Systems_Architecture/ARCanEXUS_MAX_ARTIFACT_REGISTRY.json",
+      "size": 14635,
+      "sha256": "ad9189f41d5b33cdc9dc8f9d78e68db00c795f51ccfc42fd5414caf18bbc1bfc"
+    },
+    {
+      "path": "01_Systems_Architecture/IMPLEMENTATION_STATUS.md",
+      "size": 25955,
+      "sha256": "45d519e99d68f41bbc4f641436518e7ab5c64bc638fc9830733d77121b7aed9c"
+    },
+    {
+      "path": "01_Systems_Architecture/IMPLEMENTATION_STATUS.md.pre_topology.bak",
+      "size": 2836,
+      "sha256": "21f73538f8d7ea0abeff042bf0716bf65b78c044989b978f709a5dda5a08fc16"
+    },
+    {
+      "path": "01_Systems_Architecture/XCover_Dell_Termux_Tutorial.md",
+      "size": 5328,
+      "sha256": "c5344e8879d90e9b014c4240d3fc54e7dcb3a0296d427e273223ec2fc540db40"
+    },
+    {
+      "path": "02_Development_Environments/Convergence/convergence_kernel.py",
+      "size": 4814,
+      "sha256": "03ecabf128f67a2e0db0ede0216fb92c07c85208c01c5f0bc8078fb32237a1d7"
+    },
+    {
+      "path": "02_Development_Environments/Convergence/convergence_ledger.jsonl",
+      "size": 437,
+      "sha256": "fac1404c3cac88f55d23eabe192d563b040f421b694e3319d94b5d0b3b6be220"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/README.md",
+      "size": 6338,
+      "sha256": "85982420901c5e5b5f43420ec0c1ed452a79ed31642cfd2ffd931fe582dba414"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/requirements.txt",
+      "size": 21,
+      "sha256": "f685c09ecf0ad8034b1fa1fbe7e610bbf838fcec373795d7afe56dd2055e0d25"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/__init__.py",
+      "size": 102,
+      "sha256": "18e7420ddac170bd32e7d390e8cf6abc0b084d59a69b743ab97cf0ba0f496bf4"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/chain.py",
+      "size": 1497,
+      "sha256": "27b856d2dab83b6e34811209466476aeb528b325e0586ffccd783355cd80fa70"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/cli.py",
+      "size": 5850,
+      "sha256": "9bd8d9ebcd9bbd9b166bb56d50f6f8df92db4293061ffae73e642c4536b3ef1f"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/node.py",
+      "size": 1759,
+      "sha256": "ff7d9ae7d778ac0dfecb17d18f66730760dd940e266e7e9d33a590d818c91c06"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/receipts.py",
+      "size": 2133,
+      "sha256": "cf75a2fa6929174d55902de97b955bda13e3dba6f7dbcbc8c51d39a0edd45625"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/record.py",
+      "size": 2199,
+      "sha256": "abb3eea43cb3067c98db0be1dc47e3a033377de32df24887610dda1fff29c011"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/schema.py",
+      "size": 271,
+      "sha256": "3076410cbba2116169000476b3166b4eda6d42ba379ce4f11f54b94482d47bd8"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/scope.py",
+      "size": 11552,
+      "sha256": "a92da7c59ce05a7d22c810e17384fee82557f69a13b116b2564f775ed58a49e9"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/canon_mobile/trust.py",
+      "size": 2870,
+      "sha256": "f67f04d8fe7919d692dc4991b3797c47361a2fd3c2ddd8522ed98827ec65b960"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/tests/test_mobile.py",
+      "size": 4190,
+      "sha256": "d55ee74323b57f4faeaf1c55bbc692cf87884c89ea23cf9cdb172d51b64a990f"
+    },
+    {
+      "path": "02_Development_Environments/MobileThrone/tests/test_scope.py",
+      "size": 6260,
+      "sha256": "c9e5145135faf73f856ea07d740844fccc82767d7f64d812687af6de9cef6938"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/COVENANT.md",
+      "size": 1605,
+      "sha256": "42be67256eb61dec8321273a11b14a36910ef6f5242f58479bb283e99fc62bee"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/GATE.profile",
+      "size": 103,
+      "sha256": "fe305e7920b75a7ac8ddcbb2c825556616b4cff8ab13e1aee548573ecead103a"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/MORNINGSTAR_SEED.json",
+      "size": 663,
+      "sha256": "7ace31acce096e9fe1d9c3c8bfa4a012d65a1aa16aab66dd00a83a0ecb1aa434"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/SCOPE.md",
+      "size": 974,
+      "sha256": "aaebaa07c4ad55c8c8abdeb88289791248632998c8a26996507c8ce1cd711a63"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/morningstar_seed.py",
+      "size": 3998,
+      "sha256": "7423f08dd4890619e5311c1742271525bedbd794cbbb6291b89d5ec1cb52fae8"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/test_morningstar.py",
+      "size": 3930,
+      "sha256": "f80afa63a704feba6702c814c7cae2c76e6ce1f45586d164d737f222ab29fdf3"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/defense/README.md",
+      "size": 2478,
+      "sha256": "6bb3fef9578e173c514c5ec38db719b01b9b4482113396c6f113d10216a5a469"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/defense/__init__.py",
+      "size": 265,
+      "sha256": "fc53d10a471026e3bf8699ee53b88f9f161a216c6ad209fd2c50adc25fc0bf6f"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/defense/controller.py",
+      "size": 21662,
+      "sha256": "94ddba7229c64032fb9866d13d91674779ce86a58aa816e82f74212e8a2830e4"
+    },
+    {
+      "path": "02_Development_Environments/MorningStar/defense/test_controller.py",
+      "size": 7048,
+      "sha256": "a6de4406ce515fc9bf9cee11aa5f46d384d4029bca00d41cf1e0183f8c7223e3"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/README.md",
+      "size": 2150,
+      "sha256": "34426fe481d8d4b496e73173e44a17ff8043acb4b1a37cb6813ee72ed0b86d91"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/__init__.py",
+      "size": 250,
+      "sha256": "5432069996a44e71054c3c6fa863e4a2ead4a0f187d96f2c69d8d0cbbbfc8533"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/__main__.py",
+      "size": 99,
+      "sha256": "36d58eb29568226cb3b50bfe64f0bd0fb2e495834d166ba7dd11270a78377d1e"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/authority.py",
+      "size": 5546,
+      "sha256": "80407de5c9ea4e093b947b9c6eeb289df0474f6db70680ef4d4a1370f68c60ea"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/cli.py",
+      "size": 2477,
+      "sha256": "6de9943f8cd58938ddd18a9f793c3f0ca3efbe60aef8acfb79db59d6453c6970"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/commit.py",
+      "size": 7976,
+      "sha256": "97765cfe00ebbf76fef114319d80e701961b5944d5cd0dc24d55643544f7c09d"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/compiler.py",
+      "size": 2603,
+      "sha256": "9d32f8d336ae3bdb6f70b1fb91ec090110e77c57b962ccc03874e8714902d202"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/governed.py",
+      "size": 8262,
+      "sha256": "a712cc4d18b24ca1efedcd4858769cf3bd7370cdb4ce4f49e93d072d0e1cd44d"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/opcodes.py",
+      "size": 1443,
+      "sha256": "56e2f7eb046892fc16fdf702b908545704cc262514a891a8d179761f4f595835"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/anx/vm.py",
+      "size": 2845,
+      "sha256": "1c72dd271cf1cbda4dfaa4253d62c30a41a89ad35569044c361a83139442c1fe"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/programs/genesis.sov",
+      "size": 251,
+      "sha256": "3690a167085e7df898ec440473db580ec617174ab04ae3bd36266a6ffb2c4f31"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_authority.py",
+      "size": 4880,
+      "sha256": "bb48f648b633f59fd4744bccc1d0d76409fe17e860c883228a07edd91bfbfcc2"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_cli.py",
+      "size": 1064,
+      "sha256": "cd48e0da46b509dbaeef7321274647de79bc312a45e18e55266c5a5b98de8dcc"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_commit.py",
+      "size": 8487,
+      "sha256": "8767cdea461e9f4b4b1b64ae87c0a3463671ed3f53e27663fba03700de6bce00"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_governed.py",
+      "size": 2179,
+      "sha256": "c3d167d122353268c46bc294e210b13aad0a715651652117bea78e767b8a7dd4"
+    },
+    {
+      "path": "02_Development_Environments/OneStack/tests/test_toolchain.py",
+      "size": 3125,
+      "sha256": "a054d536a5bf932a65a820979ab37b80244cd581dd77c5abaf623e197608e676"
+    },
+    {
+      "path": "02_Development_Environments/RemainingSubsystems/README.md",
+      "size": 967,
+      "sha256": "53493da99836d6421c24b5b69b37d7dd84f27f5dc7d4ef7ca1ca69d2d72d78ba"
+    },
+    {
+      "path": "02_Development_Environments/RemainingSubsystems/remaining_subsystems.py",
+      "size": 5553,
+      "sha256": "1059438ea72eb4f64a6be410ba12111002a98ae609cd7ee870265a03e19f4bf0"
+    },
+    {
+      "path": "02_Development_Environments/RemainingSubsystems/test_remaining_subsystems.py",
+      "size": 1204,
+      "sha256": "b0322b2a2d710f9865687888bbae3cb55f61d7dc76013617c2cad72bebc8a7a3"
+    },
+    {
+      "path": "03_Operations/README.md",
+      "size": 2173,
+      "sha256": "ec592d8424cff37265dede55062475615f63b2f36a1dcbeb77dd8217368714cc"
+    },
+    {
+      "path": "03_Operations/tests/test_ax_ops.py",
+      "size": 2329,
+      "sha256": "848f7b1290f2e7cb47e6700b12b2c1f70ee2d0a620015df67a67a62ceadf6fa1"
+    },
+    {
+      "path": "03_Operations/tests/test_ax_policy.py",
+      "size": 1292,
+      "sha256": "61519237febbd649abcd5d2a4502a63f8527a4e3f52120223a3625d1efcfff41"
+    },
+    {
+      "path": "03_Operations/tools/ax_ops.py",
+      "size": 9956,
+      "sha256": "c3f394c6202c79d068cd377371cd4d8d3ea89860076c53d40537be2358661422"
+    },
+    {
+      "path": "03_Operations/tools/ax_policy.py",
+      "size": 2863,
+      "sha256": "c2b10756fa0bed2b19b83b1878176d19468b31bfe3f889a7e24b8d377c27b2af"
+    },
+    {
+      "path": "05_Runtime/arcanexus.py",
+      "size": 14926,
+      "sha256": "be67e5edd18bff071dc1ee796ec2c0a586277f335b6c54321b74ec220c951b80"
+    },
+    {
+      "path": "05_Runtime/arcanexus.py.pre_ops_mobile.bak",
+      "size": 12502,
+      "sha256": "07c7f540d16e094a9e12a4917e8d250f868fafdf17928148b0e61358caa8df7b"
+    },
+    {
+      "path": "05_Runtime/command_registry.py",
+      "size": 3047,
+      "sha256": "a2acb064dadbeff2a75587086ffc1490905dbcc735085e0afcc585fa37cd9726"
+    },
+    {
+      "path": "05_Runtime/familiar_engine.py",
+      "size": 4081,
+      "sha256": "4f7982a6fba53c1ccec20fa99d4cb0c9ea8cd6c3f5f015831d45c0cbc87de9eb"
+    },
+    {
+      "path": "05_Runtime/operator_runtime.py",
+      "size": 4550,
+      "sha256": "15db022fda68fb4be289b971422c3e12177581a278f249d705d634337be2776b"
+    },
+    {
+      "path": "05_Runtime/operator_runtime.py.pre_registry.bak",
+      "size": 4713,
+      "sha256": "fa2f36242a3d59ec666e2bc3f83a492d2c146c9b69e865db29f7736ea9a10dd2"
+    },
+    {
+      "path": "05_Runtime/state.json",
+      "size": 180,
+      "sha256": "a5d2f8a06eb9b9c16c44bbc6a5448c17479b186e87c8c0e4a9dbd3008523e1a5"
+    },
+    {
+      "path": "05_Runtime/test_command_registry.py",
+      "size": 1671,
+      "sha256": "cb709983d4bf49688193bf4b234b063aac76395be7e7bc7bf6f56daaf4f415ef"
+    },
+    {
+      "path": "05_Runtime/test_familiar_engine.py",
+      "size": 2244,
+      "sha256": "3da0b030f22f1bafc382600455f42b9a6e1b0ecb5a1cca8452bd235e480b460a"
+    },
+    {
+      "path": "05_Runtime/test_operator_runtime.py",
+      "size": 2767,
+      "sha256": "42ece18bd6bade8a3fb3503d9c588198c32fda4aaa2b2c3750be5b9ce200cb7a"
+    },
+    {
+      "path": "06_Ledger/chain.py",
+      "size": 6366,
+      "sha256": "eb4bb25f759d31cf1d94b3d5bddc0f1f866ff8aa8e2a8af9163cab9d84360c46"
+    },
+    {
+      "path": "06_Ledger/events.jsonl",
+      "size": 1243,
+      "sha256": "57a7b4ca7d4c19a5ad48e88c6b9b126c27d3033da8b1146283af2cad6f115e64"
+    },
+    {
+      "path": "06_Ledger/events.jsonl.lock",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "06_Ledger/tests/test_chain.py",
+      "size": 3989,
+      "sha256": "e271279acf17b5ba6efee11f923187fab9585a91243bd9caf65de8b3f8689777"
+    },
+    {
+      "path": "07_Mind/README.md",
+      "size": 643,
+      "sha256": "6470a896ef75e67c832abbed1c0023e946c39e91a6a5bc6e08d524e731f08ba4"
+    },
+    {
+      "path": "07_Mind/dream.jsonl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "07_Mind/loom_weaver.py",
+      "size": 2588,
+      "sha256": "4b877f7f4dfc9ce2421a8a4afdc8557fadcc1c0f3af7811981dc87bd593e5953"
+    },
+    {
+      "path": "07_Mind/mind_core.py",
+      "size": 6635,
+      "sha256": "5d80626c67de8c889e0b48fea61181ac9b0c00cfe60ca7e7e08339b8a244328a"
+    },
+    {
+      "path": "07_Mind/procedural.json",
+      "size": 33,
+      "sha256": "6dc022c1b2238120d0cef00b44071858ce0e9d7c359ba7c9613803b13868e6d5"
+    },
+    {
+      "path": "07_Mind/self.json",
+      "size": 97,
+      "sha256": "bba4f2dc9c57f25b8e6d753eeacda759acaf4e666f496da6be42272d66c7b1f7"
+    },
+    {
+      "path": "07_Mind/semantic.jsonl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "07_Mind/tests/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "07_Mind/tests/test_loom_weaver.py",
+      "size": 1961,
+      "sha256": "1dbab787e9be9550f004885bf98e14d854abcdb846ce252bdf86fb0ed0882856"
+    },
+    {
+      "path": "07_Mind/tests/test_mind_core.py",
+      "size": 3760,
+      "sha256": "d11376272911e5e8a144507408c2ad1decd617589e1c8bf6aa750934484e1df0"
+    },
+    {
+      "path": "08_Models/README.md",
+      "size": 3631,
+      "sha256": "40d742bd1318b1a8fcb2a40b4f5c0dfa9cb1dc627687cdb3cde5412344da74dd"
+    },
+    {
+      "path": "08_Models/SHA256SUMS",
+      "size": 321,
+      "sha256": "7b456e541b354c1e103f67807ce8e11e0320e23f53d40e2ca2bbc8aa79d7d1cd"
+    },
+    {
+      "path": "08_Models/code/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+      "size": 397807584,
+      "sha256": "5a3b97e03ffaadeefa9aac749669a28b13ac6a30391c96f9633f78af4045b483"
+    },
+    {
+      "path": "08_Models/experimental/Qwen3-0.6B-Uncensored-Q3_K_M.gguf",
+      "size": 347126944,
+      "sha256": "34d03546d2c9c61e496038d7be48dd591b6a7dbc3b7c5636840cf88e06a2600e"
+    },
+    {
+      "path": "08_Models/experimental/SHA256SUMS",
+      "size": 100,
+      "sha256": "01c73e5a4ed9250aac75f8140cb99b4c218a81c1fd4ac5818adf4a209dc2497f"
+    },
+    {
+      "path": "08_Models/general/Qwen3-0.6B.Q4_K_M.gguf",
+      "size": 484220000,
+      "sha256": "7af3fdf842f87b24672f8a7f1dd50404043f0bfb71093ff91c31d2b49df4631d"
+    },
+    {
+      "path": "09_Mirror/README.md",
+      "size": 593,
+      "sha256": "81bf244dc85a80e72ce8748256e5e97a047f3f3de229cac550b329bbf4a4b4fe"
+    },
+    {
+      "path": "09_Mirror/push.sh",
+      "size": 1017,
+      "sha256": "530cbcd57c88a04a7bca32d735793ba569f81b2829d34d5a84f1600a22264e8c"
+    },
+    {
+      "path": "09_Mirror/verify.sh",
+      "size": 126,
+      "sha256": "37c4c8536d7cba806a0bc8b0e7ed610d5b030f62aa166000c08a4f597743a27b"
+    },
+    {
+      "path": "13_Release_Governance/RELEASE_READINESS.md",
+      "size": 2572,
+      "sha256": "ccb1715492dfb86fd6e8ae3c085f4949231da3c3fb281c65a43412df69552590"
+    },
+    {
+      "path": "13_Release_Governance/build_xcover_release.py",
+      "size": 10702,
+      "sha256": "9d4afe01bbb8ad8b28ed9c2b3f8e1bbce65b6bbf27e50ab486aa2bd0577ba855"
+    },
+    {
+      "path": "13_Release_Governance/build_xcover_release_v1_0_1.py",
+      "size": 13365,
+      "sha256": "948f76b2b92af65b22975024960d7a88b6ca4c71853c6e5bce06962754787afd"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0.zip",
+      "size": 68624,
+      "sha256": "203a8a394f2f52fd43f932cf86fe66bc09611a27fd3eaa9035bf80da3512b7bd"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0.zip.sha256",
+      "size": 94,
+      "sha256": "ea5f6febf2e3c0f1091e97fc32ead9d441f98b8abb399a87ea6bbcdc1012b36d"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1.zip",
+      "size": 96754,
+      "sha256": "c40daa6ea325c2ecfb1be71ab7ec358da87d7c58f1c6b7857c531cf9fcd1874e"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1.zip.sha256",
+      "size": 94,
+      "sha256": "e6244522dcf4096999bb8696d8a3f005cfcd320e5274ca44fabb5c9fec183364"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/INSTALL_TERMUX.md",
+      "size": 685,
+      "sha256": "6a3d2c75a354c1c33473fd90f20c6b9e0065688aeb0dda3c6dd36d15f366485c"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/MANIFEST.sha256",
+      "size": 5317,
+      "sha256": "a1a84a4998f113492352c461addca1085dadffb9d785c2ada588312a56759873"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/README.md",
+      "size": 1394,
+      "sha256": "82a2b6c8e1506a7b2fad821e9cc038a2a40db316ec6b73eaad048bce4ce50bb4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/RELEASE_SCOPE.md",
+      "size": 1875,
+      "sha256": "39f8c487cbc4b371d609f6e20c6c36a63e24a742d2be2d25cb52b6cdf6ec24b4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/SECURITY.md",
+      "size": 665,
+      "sha256": "8093f886c6abbd930fe3430a59ad606f5311f27460d73fe27342adcfa691b71c"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/TEST_RESULTS.md",
+      "size": 771,
+      "sha256": "388362b0d29d512953cb05cc61ecde1907aed391c8b072b728d7d5a4add335ff"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/install_termux.sh",
+      "size": 724,
+      "sha256": "48a1ab84eaa31e7215d57080b4922d6c9f10a69ed559561c940a587a16eacdef"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/test_release.sh",
+      "size": 765,
+      "sha256": "916df6080a20f20cd77de80b567d819b596855b224efc3de29c376b31bab3857"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/00_Void/UNIFIED_REALITY_SPEC.md",
+      "size": 12446,
+      "sha256": "c5dc3e29bdfca8e7ef9588d1c566821dea71fa1bb6c1da16c7e2e2cc77247d9b"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/MorningStar/COVENANT.md",
+      "size": 839,
+      "sha256": "eb0b8b6110a3ba5adfe68159a537670149228ed7e080b912960274038fd16de4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/MorningStar/GATE.profile",
+      "size": 103,
+      "sha256": "fe305e7920b75a7ac8ddcbb2c825556616b4cff8ab13e1aee548573ecead103a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/MorningStar/MORNINGSTAR_SEED.json",
+      "size": 663,
+      "sha256": "7ace31acce096e9fe1d9c3c8bfa4a012d65a1aa16aab66dd00a83a0ecb1aa434"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/MorningStar/SCOPE.md",
+      "size": 542,
+      "sha256": "e75e83327f853873786ee535e7bfb888886441dcd4ba29fd6b606b32e9a5b00c"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/MorningStar/morningstar_seed.py",
+      "size": 3998,
+      "sha256": "7423f08dd4890619e5311c1742271525bedbd794cbbb6291b89d5ec1cb52fae8"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/MorningStar/test_morningstar.py",
+      "size": 3930,
+      "sha256": "f80afa63a704feba6702c814c7cae2c76e6ce1f45586d164d737f222ab29fdf3"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/README.md",
+      "size": 2150,
+      "sha256": "34426fe481d8d4b496e73173e44a17ff8043acb4b1a37cb6813ee72ed0b86d91"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/__init__.py",
+      "size": 250,
+      "sha256": "5432069996a44e71054c3c6fa863e4a2ead4a0f187d96f2c69d8d0cbbbfc8533"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/__main__.py",
+      "size": 99,
+      "sha256": "36d58eb29568226cb3b50bfe64f0bd0fb2e495834d166ba7dd11270a78377d1e"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/authority.py",
+      "size": 5546,
+      "sha256": "80407de5c9ea4e093b947b9c6eeb289df0474f6db70680ef4d4a1370f68c60ea"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/cli.py",
+      "size": 2477,
+      "sha256": "6de9943f8cd58938ddd18a9f793c3f0ca3efbe60aef8acfb79db59d6453c6970"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/commit.py",
+      "size": 7976,
+      "sha256": "97765cfe00ebbf76fef114319d80e701961b5944d5cd0dc24d55643544f7c09d"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/compiler.py",
+      "size": 2603,
+      "sha256": "9d32f8d336ae3bdb6f70b1fb91ec090110e77c57b962ccc03874e8714902d202"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/governed.py",
+      "size": 8262,
+      "sha256": "a712cc4d18b24ca1efedcd4858769cf3bd7370cdb4ce4f49e93d072d0e1cd44d"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/opcodes.py",
+      "size": 1443,
+      "sha256": "56e2f7eb046892fc16fdf702b908545704cc262514a891a8d179761f4f595835"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/anx/vm.py",
+      "size": 2845,
+      "sha256": "1c72dd271cf1cbda4dfaa4253d62c30a41a89ad35569044c361a83139442c1fe"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/programs/genesis.sov",
+      "size": 251,
+      "sha256": "3690a167085e7df898ec440473db580ec617174ab04ae3bd36266a6ffb2c4f31"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/tests/test_authority.py",
+      "size": 4880,
+      "sha256": "bb48f648b633f59fd4744bccc1d0d76409fe17e860c883228a07edd91bfbfcc2"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/tests/test_cli.py",
+      "size": 1064,
+      "sha256": "cd48e0da46b509dbaeef7321274647de79bc312a45e18e55266c5a5b98de8dcc"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/tests/test_commit.py",
+      "size": 8487,
+      "sha256": "8767cdea461e9f4b4b1b64ae87c0a3463671ed3f53e27663fba03700de6bce00"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/tests/test_governed.py",
+      "size": 2179,
+      "sha256": "c3d167d122353268c46bc294e210b13aad0a715651652117bea78e767b8a7dd4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/OneStack/tests/test_toolchain.py",
+      "size": 3125,
+      "sha256": "a054d536a5bf932a65a820979ab37b80244cd581dd77c5abaf623e197608e676"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/RemainingSubsystems/README.md",
+      "size": 967,
+      "sha256": "53493da99836d6421c24b5b69b37d7dd84f27f5dc7d4ef7ca1ca69d2d72d78ba"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/RemainingSubsystems/remaining_subsystems.py",
+      "size": 5553,
+      "sha256": "1059438ea72eb4f64a6be410ba12111002a98ae609cd7ee870265a03e19f4bf0"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/02_Development_Environments/RemainingSubsystems/test_remaining_subsystems.py",
+      "size": 1204,
+      "sha256": "b0322b2a2d710f9865687888bbae3cb55f61d7dc76013617c2cad72bebc8a7a3"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/arcanexus.py",
+      "size": 14926,
+      "sha256": "be67e5edd18bff071dc1ee796ec2c0a586277f335b6c54321b74ec220c951b80"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/command_registry.py",
+      "size": 3047,
+      "sha256": "a2acb064dadbeff2a75587086ffc1490905dbcc735085e0afcc585fa37cd9726"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/familiar_engine.py",
+      "size": 4081,
+      "sha256": "4f7982a6fba53c1ccec20fa99d4cb0c9ea8cd6c3f5f015831d45c0cbc87de9eb"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/operator_runtime.py",
+      "size": 4550,
+      "sha256": "15db022fda68fb4be289b971422c3e12177581a278f249d705d634337be2776b"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/state.json",
+      "size": 131,
+      "sha256": "0e72be5773d452d3e8b750904e62b1834c67d5ae0c3363b07563f11b9f0cef8f"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/test_command_registry.py",
+      "size": 1671,
+      "sha256": "cb709983d4bf49688193bf4b234b063aac76395be7e7bc7bf6f56daaf4f415ef"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/test_familiar_engine.py",
+      "size": 2244,
+      "sha256": "3da0b030f22f1bafc382600455f42b9a6e1b0ecb5a1cca8452bd235e480b460a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/05_Runtime/test_operator_runtime.py",
+      "size": 2767,
+      "sha256": "42ece18bd6bade8a3fb3503d9c588198c32fda4aaa2b2c3750be5b9ce200cb7a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/06_Ledger/chain.py",
+      "size": 6366,
+      "sha256": "eb4bb25f759d31cf1d94b3d5bddc0f1f866ff8aa8e2a8af9163cab9d84360c46"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/06_Ledger/events.jsonl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/06_Ledger/tests/test_chain.py",
+      "size": 3989,
+      "sha256": "e271279acf17b5ba6efee11f923187fab9585a91243bd9caf65de8b3f8689777"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/07_Mind/README.md",
+      "size": 643,
+      "sha256": "6470a896ef75e67c832abbed1c0023e946c39e91a6a5bc6e08d524e731f08ba4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/07_Mind/loom_weaver.py",
+      "size": 2588,
+      "sha256": "4b877f7f4dfc9ce2421a8a4afdc8557fadcc1c0f3af7811981dc87bd593e5953"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/07_Mind/mind_core.py",
+      "size": 6635,
+      "sha256": "5d80626c67de8c889e0b48fea61181ac9b0c00cfe60ca7e7e08339b8a244328a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/07_Mind/tests/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/07_Mind/tests/test_loom_weaver.py",
+      "size": 1961,
+      "sha256": "1dbab787e9be9550f004885bf98e14d854abcdb846ce252bdf86fb0ed0882856"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.0/07_Mind/tests/test_mind_core.py",
+      "size": 3760,
+      "sha256": "d11376272911e5e8a144507408c2ad1decd617589e1c8bf6aa750934484e1df0"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/INSTALL_TERMUX.md",
+      "size": 799,
+      "sha256": "cbfa80785cb45bf471d6de706af721aa767e822c7c86cb9aef6ad55ae018ac35"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/MANIFEST.sha256",
+      "size": 7469,
+      "sha256": "c799de33bf1ae20da947844548ed4f764153237379b12d2f8b88989c337a0d9e"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/README.md",
+      "size": 1813,
+      "sha256": "13cc46722c826a7f5e3627d140df577fd1e2a5c61f4ec001715d14c76c6c0970"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/RELEASE_SCOPE.md",
+      "size": 2133,
+      "sha256": "6cea082427f7d14e411c06fe53114f128964cf8a85538d82f1f29de90e50b78a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/SECURITY.md",
+      "size": 1018,
+      "sha256": "b2e736cba48525f8c72dcdde616c980ecaaa537157b87ef38d5dfc47a4808464"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/TEST_RESULTS.md",
+      "size": 771,
+      "sha256": "388362b0d29d512953cb05cc61ecde1907aed391c8b072b728d7d5a4add335ff"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/install_termux.sh",
+      "size": 855,
+      "sha256": "98bde0037e8a0b2626ebfc68b66d41e30ee6da0f1ec79a55825995d933e5b853"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/test_release.sh",
+      "size": 1001,
+      "sha256": "bec34878222795fcf8827d21393a03381a04c6b51a7d509caed9aabaf85384fd"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/00_Void/UNIFIED_REALITY_SPEC.md",
+      "size": 12446,
+      "sha256": "c5dc3e29bdfca8e7ef9588d1c566821dea71fa1bb6c1da16c7e2e2cc77247d9b"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/README.md",
+      "size": 6338,
+      "sha256": "85982420901c5e5b5f43420ec0c1ed452a79ed31642cfd2ffd931fe582dba414"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/requirements.txt",
+      "size": 21,
+      "sha256": "f685c09ecf0ad8034b1fa1fbe7e610bbf838fcec373795d7afe56dd2055e0d25"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/__init__.py",
+      "size": 102,
+      "sha256": "18e7420ddac170bd32e7d390e8cf6abc0b084d59a69b743ab97cf0ba0f496bf4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/chain.py",
+      "size": 1497,
+      "sha256": "27b856d2dab83b6e34811209466476aeb528b325e0586ffccd783355cd80fa70"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/cli.py",
+      "size": 5850,
+      "sha256": "9bd8d9ebcd9bbd9b166bb56d50f6f8df92db4293061ffae73e642c4536b3ef1f"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/node.py",
+      "size": 1759,
+      "sha256": "ff7d9ae7d778ac0dfecb17d18f66730760dd940e266e7e9d33a590d818c91c06"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/receipts.py",
+      "size": 2133,
+      "sha256": "cf75a2fa6929174d55902de97b955bda13e3dba6f7dbcbc8c51d39a0edd45625"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/record.py",
+      "size": 2199,
+      "sha256": "abb3eea43cb3067c98db0be1dc47e3a033377de32df24887610dda1fff29c011"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/schema.py",
+      "size": 271,
+      "sha256": "3076410cbba2116169000476b3166b4eda6d42ba379ce4f11f54b94482d47bd8"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/scope.py",
+      "size": 11552,
+      "sha256": "a92da7c59ce05a7d22c810e17384fee82557f69a13b116b2564f775ed58a49e9"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/canon_mobile/trust.py",
+      "size": 2870,
+      "sha256": "f67f04d8fe7919d692dc4991b3797c47361a2fd3c2ddd8522ed98827ec65b960"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/tests/test_mobile.py",
+      "size": 4190,
+      "sha256": "d55ee74323b57f4faeaf1c55bbc692cf87884c89ea23cf9cdb172d51b64a990f"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MobileThrone/tests/test_scope.py",
+      "size": 6260,
+      "sha256": "c9e5145135faf73f856ea07d740844fccc82767d7f64d812687af6de9cef6938"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MorningStar/COVENANT.md",
+      "size": 839,
+      "sha256": "eb0b8b6110a3ba5adfe68159a537670149228ed7e080b912960274038fd16de4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MorningStar/GATE.profile",
+      "size": 103,
+      "sha256": "fe305e7920b75a7ac8ddcbb2c825556616b4cff8ab13e1aee548573ecead103a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MorningStar/MORNINGSTAR_SEED.json",
+      "size": 663,
+      "sha256": "7ace31acce096e9fe1d9c3c8bfa4a012d65a1aa16aab66dd00a83a0ecb1aa434"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MorningStar/SCOPE.md",
+      "size": 542,
+      "sha256": "e75e83327f853873786ee535e7bfb888886441dcd4ba29fd6b606b32e9a5b00c"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MorningStar/morningstar_seed.py",
+      "size": 3998,
+      "sha256": "7423f08dd4890619e5311c1742271525bedbd794cbbb6291b89d5ec1cb52fae8"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/MorningStar/test_morningstar.py",
+      "size": 3930,
+      "sha256": "f80afa63a704feba6702c814c7cae2c76e6ce1f45586d164d737f222ab29fdf3"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/README.md",
+      "size": 2150,
+      "sha256": "34426fe481d8d4b496e73173e44a17ff8043acb4b1a37cb6813ee72ed0b86d91"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/__init__.py",
+      "size": 250,
+      "sha256": "5432069996a44e71054c3c6fa863e4a2ead4a0f187d96f2c69d8d0cbbbfc8533"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/__main__.py",
+      "size": 99,
+      "sha256": "36d58eb29568226cb3b50bfe64f0bd0fb2e495834d166ba7dd11270a78377d1e"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/authority.py",
+      "size": 5546,
+      "sha256": "80407de5c9ea4e093b947b9c6eeb289df0474f6db70680ef4d4a1370f68c60ea"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/cli.py",
+      "size": 2477,
+      "sha256": "6de9943f8cd58938ddd18a9f793c3f0ca3efbe60aef8acfb79db59d6453c6970"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/commit.py",
+      "size": 7976,
+      "sha256": "97765cfe00ebbf76fef114319d80e701961b5944d5cd0dc24d55643544f7c09d"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/compiler.py",
+      "size": 2603,
+      "sha256": "9d32f8d336ae3bdb6f70b1fb91ec090110e77c57b962ccc03874e8714902d202"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/governed.py",
+      "size": 8262,
+      "sha256": "a712cc4d18b24ca1efedcd4858769cf3bd7370cdb4ce4f49e93d072d0e1cd44d"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/opcodes.py",
+      "size": 1443,
+      "sha256": "56e2f7eb046892fc16fdf702b908545704cc262514a891a8d179761f4f595835"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/anx/vm.py",
+      "size": 2845,
+      "sha256": "1c72dd271cf1cbda4dfaa4253d62c30a41a89ad35569044c361a83139442c1fe"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/programs/genesis.sov",
+      "size": 251,
+      "sha256": "3690a167085e7df898ec440473db580ec617174ab04ae3bd36266a6ffb2c4f31"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/tests/test_authority.py",
+      "size": 4880,
+      "sha256": "bb48f648b633f59fd4744bccc1d0d76409fe17e860c883228a07edd91bfbfcc2"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/tests/test_cli.py",
+      "size": 1064,
+      "sha256": "cd48e0da46b509dbaeef7321274647de79bc312a45e18e55266c5a5b98de8dcc"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/tests/test_commit.py",
+      "size": 8487,
+      "sha256": "8767cdea461e9f4b4b1b64ae87c0a3463671ed3f53e27663fba03700de6bce00"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/tests/test_governed.py",
+      "size": 2179,
+      "sha256": "c3d167d122353268c46bc294e210b13aad0a715651652117bea78e767b8a7dd4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/OneStack/tests/test_toolchain.py",
+      "size": 3125,
+      "sha256": "a054d536a5bf932a65a820979ab37b80244cd581dd77c5abaf623e197608e676"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/RemainingSubsystems/README.md",
+      "size": 967,
+      "sha256": "53493da99836d6421c24b5b69b37d7dd84f27f5dc7d4ef7ca1ca69d2d72d78ba"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/RemainingSubsystems/remaining_subsystems.py",
+      "size": 5553,
+      "sha256": "1059438ea72eb4f64a6be410ba12111002a98ae609cd7ee870265a03e19f4bf0"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/02_Development_Environments/RemainingSubsystems/test_remaining_subsystems.py",
+      "size": 1204,
+      "sha256": "b0322b2a2d710f9865687888bbae3cb55f61d7dc76013617c2cad72bebc8a7a3"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/03_Operations/README.md",
+      "size": 2173,
+      "sha256": "ec592d8424cff37265dede55062475615f63b2f36a1dcbeb77dd8217368714cc"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/03_Operations/tests/test_ax_ops.py",
+      "size": 2329,
+      "sha256": "848f7b1290f2e7cb47e6700b12b2c1f70ee2d0a620015df67a67a62ceadf6fa1"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/03_Operations/tests/test_ax_policy.py",
+      "size": 1292,
+      "sha256": "61519237febbd649abcd5d2a4502a63f8527a4e3f52120223a3625d1efcfff41"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/03_Operations/tools/ax_ops.py",
+      "size": 9956,
+      "sha256": "c3f394c6202c79d068cd377371cd4d8d3ea89860076c53d40537be2358661422"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/03_Operations/tools/ax_policy.py",
+      "size": 2863,
+      "sha256": "c2b10756fa0bed2b19b83b1878176d19468b31bfe3f889a7e24b8d377c27b2af"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/arcanexus.py",
+      "size": 14926,
+      "sha256": "be67e5edd18bff071dc1ee796ec2c0a586277f335b6c54321b74ec220c951b80"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/command_registry.py",
+      "size": 3047,
+      "sha256": "a2acb064dadbeff2a75587086ffc1490905dbcc735085e0afcc585fa37cd9726"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/familiar_engine.py",
+      "size": 4081,
+      "sha256": "4f7982a6fba53c1ccec20fa99d4cb0c9ea8cd6c3f5f015831d45c0cbc87de9eb"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/operator_runtime.py",
+      "size": 4550,
+      "sha256": "15db022fda68fb4be289b971422c3e12177581a278f249d705d634337be2776b"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/state.json",
+      "size": 131,
+      "sha256": "0e72be5773d452d3e8b750904e62b1834c67d5ae0c3363b07563f11b9f0cef8f"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/test_command_registry.py",
+      "size": 1671,
+      "sha256": "cb709983d4bf49688193bf4b234b063aac76395be7e7bc7bf6f56daaf4f415ef"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/test_familiar_engine.py",
+      "size": 2244,
+      "sha256": "3da0b030f22f1bafc382600455f42b9a6e1b0ecb5a1cca8452bd235e480b460a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/05_Runtime/test_operator_runtime.py",
+      "size": 2767,
+      "sha256": "42ece18bd6bade8a3fb3503d9c588198c32fda4aaa2b2c3750be5b9ce200cb7a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/06_Ledger/chain.py",
+      "size": 6366,
+      "sha256": "eb4bb25f759d31cf1d94b3d5bddc0f1f866ff8aa8e2a8af9163cab9d84360c46"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/06_Ledger/events.jsonl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/06_Ledger/tests/test_chain.py",
+      "size": 3989,
+      "sha256": "e271279acf17b5ba6efee11f923187fab9585a91243bd9caf65de8b3f8689777"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/07_Mind/README.md",
+      "size": 643,
+      "sha256": "6470a896ef75e67c832abbed1c0023e946c39e91a6a5bc6e08d524e731f08ba4"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/07_Mind/loom_weaver.py",
+      "size": 2588,
+      "sha256": "4b877f7f4dfc9ce2421a8a4afdc8557fadcc1c0f3af7811981dc87bd593e5953"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/07_Mind/mind_core.py",
+      "size": 6635,
+      "sha256": "5d80626c67de8c889e0b48fea61181ac9b0c00cfe60ca7e7e08339b8a244328a"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/07_Mind/tests/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/07_Mind/tests/test_loom_weaver.py",
+      "size": 1961,
+      "sha256": "1dbab787e9be9550f004885bf98e14d854abcdb846ce252bdf86fb0ed0882856"
+    },
+    {
+      "path": "13_Release_Governance/dist/ArcaneXus-XCover-v1.0.1/07_Mind/tests/test_mind_core.py",
+      "size": 3760,
+      "sha256": "d11376272911e5e8a144507408c2ad1decd617589e1c8bf6aa750934484e1df0"
+    },
+    {
+      "path": "99_Reports/FINAL_CONVERGENCE_INSPECTION_20261117.txt",
+      "size": 40143,
+      "sha256": "c4e5ebfab020369d661900402bb4c90eb8be73428b0dbfca6721a8aff6337364"
+    },
+    {
+      "path": "99_Reports/FINAL_RELEASE_VERIFICATION_20261117.txt",
+      "size": 5631,
+      "sha256": "376c74bf1f1dc7bf2c466dd218042a10dd071993a9aaef9b1492dee11cb3329a"
+    },
+    {
+      "path": "99_Reports/FINAL_RELEASE_VERIFICATION_20261117_v1.0.1.txt",
+      "size": 6780,
+      "sha256": "c5e014aedd8b32642280a37b15bfbc1d0bccd358938b17dcc0f76830822f4806"
+    },
+    {
+      "path": "99_Reports/MAX_CONVERGENCE_20261116.md",
+      "size": 3125,
+      "sha256": "b6b5f0d4b25fde630d994f9ab713d8cc10d6bdedc6e456698d64bf7aeb92c101"
+    },
+    {
+      "path": "99_Reports/RELEASE_CONVERGENCE_20261117.md",
+      "size": 4535,
+      "sha256": "25ad7ed4938dd7ec3e13ce8fbd09167fa7e76fc279d527f5cd89e59cb3385aa8"
+    },
+    {
+      "path": "99_Reports/XCOVER_STORAGE_AUDIT_20261117.md",
+      "size": 4097,
+      "sha256": "4da4c7baba812dfb7b04e119800c6cd5caf6fa80caf5aee5b4c1c96214f53406"
+    },
+    {
+      "path": "99_Reports/arcanexus_max_reconcile.py",
+      "size": 8244,
+      "sha256": "4b4bded5c1b2adda89c3cdf4f5529d894e8f298c61bddc705f94ba355f02b9ad"
+    },
+    {
+      "path": "99_Reports/baseline_20261116_223107.md",
+      "size": 9031,
+      "sha256": "2c306ab20cd0b2bb3086746cd10bf101a642473fee230da8088a15a4db8ec2c3"
+    },
+    {
+      "path": "99_Reports/max_artifact_audit.py",
+      "size": 1219,
+      "sha256": "2848399e538b4715809206a797e84acd4b8fbf4059ff7d97618dedd811825d13"
+    },
+    {
+      "path": "99_Reports/sim_01_08_report.json",
+      "size": 4503,
+      "sha256": "c832917eff6f664747569d1442f3b2c4204291c6d5a9290c507282a819c595f9"
+    },
+    {
+      "path": "99_Reports/inventory_20261116_223107/hashes.txt",
+      "size": 1685,
+      "sha256": "ed1c7f90b2da5947bec206245c1ef8dc3c674abecd95b9c0b4b788d6528c8610"
+    }
+  ]
+}

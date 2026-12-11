@@ -1,0 +1,23 @@
+# ArcaneXus ThetaScript invariant and seal example.
+
+ΘIDENTITY SOV-MS-001
+ΘAUTHORITY "1121 ROOT"
+
+ΘSET delta_lambda 0.0
+ΘSET root_coordinate 1121
+ΘSET state OMNISCOPED
+
+ΘVERIFY IDENTITY
+ΘVERIFY AUTHORITY
+ΘVERIFY MASTER_SEAL
+ΘVERIFY RING
+ΘVERIFY DELTA_LAMBDA
+ΘVERIFY PRINCIPLE_00777
+
+ΘASSERT_EQ $root_coordinate 1121
+ΘASSERT_EQ $state OMNISCOPED
+ΘASSERT_LE $delta_lambda 0.08
+
+ΘEMIT "ThetaScript invariant boundary accepted."
+ΘSEAL
+ΘHALT

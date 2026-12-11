@@ -1,0 +1,39 @@
+{
+  "schema": "SPEC-ANX-RELEASE-RECEIPT-2026-REV2",
+  "timestamp_utc": "2026-10-26T23:22:44Z",
+  "principal": "Michael Joseph Sandford (1121 ROOT / SOV-MS-001 / SurDemise)",
+  "entity": "Coven Of The Sovereign",
+  "seal": "1121110710060318",
+  "network_bind": "127.0.0.1:1121 (Localhost-hardened for untrusted mobile networks)",
+  "evidence_classification": {
+    "verified_software_and_endpoints": [
+      "Port 1121 HTTP Gateway (/api/v1/status, /api/v1/license, /api/v1/commercial/status, /mobile)",
+      "SovScript OneStack 88-byte compiler & runtime (ArcaneXus_OneStack.sov)",
+      "Local Ollama MorningStar AI routing (0x71451121 EXECUTIVE core)",
+      "Bootable OS image gzip integrity (arcanexus-live.img.gz & arcanexus-omni-installer.img.gz)"
+    ],
+    "verified_numerical_simulations": [
+      "7-Epoch Unified Simulator (7/7 stages <= 0.080000 drift gate)",
+      "Book X Grimoire PDE + Rule 110 numerical step",
+      "Book XI Compendium 78-Tick RTOS cycle model"
+    ],
+    "pending_independent_validation": [
+      "Physical wet-lab / wastewater outfall bench validation of HP-HVNR 7.07 kW & 450.0 N*m simulation targets",
+      "Formal legal counsel review of SPEC-ANX-LICENSE-SOV-MS-001 commercial lease terms",
+      "Bare-metal ISO boot sync on Dell XPS 8700 (192.168.1.108) upon return to home LAN"
+    ]
+  },
+  "artifact_sha256_manifest": {
+    "ArcaneXus_OneStack.sov": "97b15ce8bc2b4e60fdec7d2aee5be971729235f03ce14de6fc31c61519ca5f62",
+    "COVEN_EXECUTIVE_PILOT_BRIEF_2026.md": "79a4f0ae5e0e229228de3f3419fac482a3c7151cd816f420c4680a5b8c827694",
+    "LICENSE_SOV_MS_001.md": "ec0104481df6971dfed5b0bac16a2a1449b06ccf161452db03f5a59c890a0078",
+    "anx_watchdog.sh": "14b5573316c34f75bc8c76b42f244334e07c0d0f566b9563107e1e405ce17273",
+    "arcanexus_ios_core.py": "c0e74fa565cf4d77856364d0c4ae2ebce9c8334be71ac909ce36888d2ed17cf3",
+    "arcanexus_ios_mobile_ui.html": "d448fbd8d2cb938411456440019b28292d8c56612dea9ac8164b434a4b05fa0f",
+    "edge_ledger.jsonl": "03ff116d32edd52455c2632f7e45a9d9f5b05895d2b2609764262fb51fb94d4e",
+    "outreach/01_CITY_OF_ONEIDA_WWTP_FOLLOWUP.txt": "33da80d4252fb4787de475e5f84b71497c47e406737932e4401471d7d1668a23",
+    "outreach/02_ONEIDA_INDIAN_NATION_FOLLOWUP.txt": "d66a1e5a21f6fb87e24a24e20f294f38265ce9b11d589e95917bd3d706174d7b",
+    "sovscript_onestack_runtime.py": "409aa1c2baf31f39725b12f78bf1a2c925d6241282ff271699e10edcf7357e93",
+    "verify_v3_live.py": "7d2e1edb2a8172383c14008712b1a5aa427654d9db1fc5ad98f52cad633038c3"
+  }
+}

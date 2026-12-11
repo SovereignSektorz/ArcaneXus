@@ -1,0 +1,151 @@
+import glob, json, os, re, subprocess, time
+from pathlib import Path
+
+HOME = Path.home()
+STATE_PATH = HOME / "ArcaneXus/06_Wallet_Integration/wallet_state.json"
+
+# 1. Harvest every unique EVM (0x...), Rustchain (RTC...), and Solana address in local files
+evm_set = {
+    "0x173E4467356c13682fDeb1f512A0d3cD5BFFBA11",
+    "0xdd0db373783b2AF09788A2720c87367344e8C282",
+    "0x150818606b7cfef3d6acc408009e9878ff34db61",
+    "0x55082a8499f65336222668167c5045561591ed9b",
+    "0xAbc2C3DAfFa4c1963299DA225c25f2aa7d4ddf62",
+    "0xC345C07229307d4f1c7935aD2cAe48e390215808",
+    "0x53Db454a5eac9e42618d4405C92F463A8A562776",
+    "0xF56366Ed5731A5d424e686eb594FC8982BcEbbe1",
+    "0x85A19c533C87CcbF9459b609C05c733BF189890e",
+}
+rtc_set = {
+    "RTCcaece697b88c529929e235601b4d6e38158e76f3",
+    "RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82",
+    "RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69",
+}
+sol_set = {
+    "BGNQH4e8YjVVmarFmwng7Ja8tf7GuBYTua6znxZhSxgo",
+}
+
+IGNORE_TOKENS = {
+    "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "0x6b175474e89094c44da98b954eedeac495271d0f",
+    "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+    "0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
+    "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+    "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+    "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+    "0x4200000000000000000000000000000000000006",
+    "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+    "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+    "0x0000000000000000000000000000000000000000",
+}
+
+for base_dir in [HOME / "ArcaneXus", HOME / "arcanexus_ops"]:
+    if not base_dir.exists():
+        continue
+    for root, dirs, files in os.walk(base_dir):
+        dirs[:] = [d for d in dirs if d not in ("node_modules", ".git", "__pycache__")]
+        for fn in files:
+            p = Path(root) / fn
+            try:
+                txt = p.read_text(errors="ignore")
+            except Exception:
+                continue
+            for m in re.findall(r"\b0x[a-fA-F0-9]{40}\b", txt):
+                if m.lower() not in IGNORE_TOKENS and not m.lower().startswith("0x0000000"):
+                    evm_set.add(m)
+            for m in re.findall(r"\bRTC[a-fA-F0-9]{40}\b", txt):
+                rtc_set.add(m)
+
+# Deduplicate EVM addresses case-insensitively
+evm_dedup = {}
+for a in sorted(evm_set):
+    evm_dedup.setdefault(a.lower(), a)
+
+print(f"DISCOVERED: {len(evm_dedup)} EVM | {len(rtc_set)} RustChain RTC | {len(sol_set)} Solana\n")
+
+def curl_json(url, payload=None, extra_headers=None):
+    cmd = ["curl", "-sS", "-k", "-L", "--max-time", "12"]
+    if extra_headers:
+        for k, v in extra_headers.items():
+            cmd += ["-H", f"{k}: {v}"]
+    if payload is not None:
+        cmd += ["-X", "POST", "-H", "Content-Type: application/json", "-d", json.dumps(payload)]
+    cmd.append(url)
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0 or not r.stdout.strip():
+        return None
+    try:
+        return json.loads(r.stdout)
+    except Exception:
+        return {"raw": r.stdout.strip()[:160]}
+
+CHAINS = {
+    "0x1": ("Ethereum", "ETH", "https://ethereum-rpc.publicnode.com", [("USDC", "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48", 6), ("USDT", "0xdAC17F958D2ee523a2206206994597C13D831ec7", 6)]),
+    "0x89": ("Polygon", "POL", "https://polygon-bor-rpc.publicnode.com", [("USDC", "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359", 6), ("USDC.e", "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174", 6)]),
+    "0x2105": ("Base", "ETH", "https://base-rpc.publicnode.com", [("USDC", "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", 6)]),
+    "0xa4b1": ("Arbitrum", "ETH", "https://arbitrum-one-rpc.publicnode.com", [("USDC", "0xaf88d065e77c8cC2239327C5EDb3A432268e5831", 6)]),
+    "0xa": ("Optimism", "ETH", "https://optimism-rpc.publicnode.com", [("USDC", "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85", 6)]),
+}
+
+non_zero = []
+evm_results = {}
+
+print("=== 1. ALL EVM WALLETS (ETH, POLYGON, BASE, ARBITRUM, OPTIMISM) ===")
+for low, addr in evm_dedup.items():
+    evm_results[addr] = {}
+    hits = []
+    for cid, (cname, sym, rpc, toks) in CHAINS.items():
+        res = curl_json(rpc, {"jsonrpc": "2.0", "id": 1, "method": "eth_getBalance", "params": [addr, "latest"]})
+        wei = int(res["result"], 16) if res and res.get("result") not in (None, "0x") else 0
+        if wei > 0:
+            val = wei / 1e18
+            hits.append(f"{cname}: {val:.6f} {sym}")
+            non_zero.append(f"EVM {addr} | {cname}: {val:.6f} {sym}")
+        evm_results[addr][cid] = {"native": wei / 1e18, "tokens": {}}
+        for tsym, taddr, dec in toks:
+            data = "0x70a08231" + low[2:].rjust(64, "0")
+            tres = curl_json(rpc, {"jsonrpc": "2.0", "id": 1, "method": "eth_call", "params": [{"to": taddr, "data": data}, "latest"]})
+            raw = int(tres["result"], 16) if tres and tres.get("result") not in (None, "0x") else 0
+            if raw > 0:
+                tval = raw / (10 ** dec)
+                hits.append(f"{cname}: {tval:.6f} {tsym}")
+                non_zero.append(f"EVM {addr} | {cname}: {tval:.6f} {tsym}")
+            evm_results[addr][cid]["tokens"][tsym] = raw / (10 ** dec)
+    print(f"  {addr} -> {', '.join(hits) if hits else '0'}")
+
+print("\n=== 2. RUSTCHAIN RTC WALLETS (DIRECT NODE 50.28.86.131) ===")
+rtc_results = {}
+for raddr in sorted(rtc_set):
+    data = curl_json(f"https://50.28.86.131/wallet/balance?miner_id={raddr}", extra_headers={"Host": "rustchain.org"})
+    rtc_results[raddr] = data
+    print(f"  {raddr} -> {json.dumps(data)}")
+    if isinstance(data, dict) and float(data.get("amount_rtc", 0) or 0) > 0:
+        non_zero.append(f"RTC {raddr} | RustChain: {data['amount_rtc']} RTC")
+
+print("\n=== 3. SOLANA MAINNET WALLETS ===")
+sol_results = {}
+for saddr in sorted(sol_set):
+    sres = curl_json("https://api.mainnet-beta.solana.com", {"jsonrpc": "2.0", "id": 1, "method": "getBalance", "params": [saddr]})
+    lamports = (sres or {}).get("result", {}).get("value", 0)
+    sol = lamports / 1e9
+    sol_results[saddr] = sol
+    print(f"  {saddr} -> {sol:.6f} SOL")
+    if lamports > 0:
+        non_zero.append(f"SOL {saddr} | Solana: {sol:.6f} SOL")
+
+print("\n=== CONSOLIDATED NON-ZERO BALANCES ===")
+print("\n".join(non_zero) if non_zero else "NONE")
+
+STATE_PATH.write_text(json.dumps({
+    "node": "1121 ROOT",
+    "identity": "SOV-MS-001",
+    "primaryMetaMask": "0x173E4467356c13682fDeb1f512A0d3cD5BFFBA11",
+    "lastFullMultiChainScan": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+    "nonZero": non_zero,
+    "evm": evm_results,
+    "rustchain": rtc_results,
+    "solana": sol_results,
+}, indent=2))

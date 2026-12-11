@@ -1,0 +1,30 @@
+{
+  "spec_id": "SPEC-ANX-HUB-APK-TERMUX-2026",
+  "timestamp_utc": "2026-10-27T20:48:43Z",
+  "authority": "Michael Joseph Sandford (1121 ROOT / SOV-MS-001 / SurDemise)",
+  "master_seal": "1121110710060318",
+  "package_name": "com.arcanexus.hub",
+  "version_name": "3.0.0-SOV-MS-001",
+  "version_code": 300,
+  "apk_size_bytes": 37620,
+  "apk_sha256": "90e88c857270d8c1def4cf559c201eda919db654fc33a17bec9607fd7308c3a1",
+  "ui_html_bytes": 31864,
+  "ui_html_sha256": "4e01826495d6aab1187c763dc4d02c4725bc2f5e0c005c8e400ba451f7766cf5",
+  "staged_apk_paths": [
+    "/working_dir/arcanexus_apk_build/bin/ArcaneXus_Hub_v3.0_Signed.apk",
+    "/working_dir/arcanexus_apk_build/bin/ArcaneXus_AI_v2.0_Signed.apk",
+    "/working_dir/arcanexus_apk_build/bin/aligned.apk",
+    "/working_dir/ArcaneXus/release/ArcaneXus_Hub_v3.0_Signed.apk"
+  ],
+  "verification_gates": {
+    "gate_01_non_stub_apk_size": true,
+    "gate_02_binary_axml_magic": true,
+    "gate_03_dalvik_dex_checksum_and_sha1": true,
+    "gate_04_pkcs7_cms_rsa_signature": true,
+    "gate_05_sovereign_hub_v3_assets_bundled": true,
+    "gate_06_phase0_stub_replaced": true
+  },
+  "all_gates_passed": true,
+  "ledger_entry_hash": "38dea5c376d3d1803fe98424a8e48a85a44f15926dfd48b8944a6749cfb11d63",
+  "potel_hmac_sha256": "ae9ffce2f8b1cc29e4fcb35612c88f28bccf97c7680b9bd0727c8ab7c3d5ede0"
+}

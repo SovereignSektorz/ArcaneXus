@@ -42,3 +42,10 @@ truth/
 state/gate.token
 *.pem
 .env
+!arx_audit/
+!*.apk
+06_Wallet_Integration/gdrive_crypto_full/ArcaneXus/bounty_hub_20261209/gdrive_staged_extra/ArcaneXus_Sovereign_Backups/latest/ledger.jsonl
+06_Wallet_Integration/node_modules/
+**/ArcaneXus_Sovereign_Backups/*/ledger.jsonl
+audits/full_audit_*.txt
+audits/full_audit_*.txt

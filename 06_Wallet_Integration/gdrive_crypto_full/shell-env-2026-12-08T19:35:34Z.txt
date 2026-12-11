@@ -1,0 +1,11 @@
+=== SHELL ENV FIX 2026-12-08T19:35:34Z ===
+fix-shell-env.sh: line 8: /tmp/env.tmp: No such file or directory
+cat: /tmp/env.tmp: No such file or directory
+env roots -> /data/data/com.termux/files/home/ArcaneXus
+/data/data/com.termux/files/home/ArcaneXus
+/data/data/com.termux/files/home/arcanexus_ops
+bashrc syntax ok
+zshrc syntax ok
+/data/data/com.termux/files/home/.zshrc:1
+/data/data/com.termux/files/home/.bashrc:1
+shell: /data/data/com.termux/files/usr/bin/bash

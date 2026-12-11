@@ -1,0 +1,49 @@
+{
+  "master_boot_record": {
+    "system_anchor": "SOV-MS-001",
+    "system_designation": "1121_ROOT",
+    "architect": "Michael Sandford",
+    "hardware_node": "Dell XPS 8700 Primary Compute Node",
+    "master_seal": "1121110710060318",
+    "master_sha256_digest": "75bb34e2973a91621160c7f0d9d0dae9a42e339f165523a5ba97d268e524345c",
+    "apex_vote_condition": "G_E * G_O * G_C == 1"
+  },
+  "council_signatures": {
+    "01_EXECUTIVE": {
+      "role": "G_E (Authority & Orchestration)",
+      "capability_mask": "0x71451121",
+      "sig_hash": "da8fea453d926e88419a007b80a48dc83627f4ac8c1cbd9cf89f9481bb94dd1c",
+      "attestation": "AFFIRMATIVE_SEALED"
+    },
+    "02_EXPLORER": {
+      "role": "G_X (State-Space Discovery)",
+      "capability_mask": "0x71451122",
+      "sig_hash": "08151416f030179b4b4c83e180639965102012b615fa10fe203e8c5f12e7ea1a",
+      "attestation": "AFFIRMATIVE_SEALED"
+    },
+    "03_VALIDATOR": {
+      "role": "G_V (Theta-Gate & Invariant Verifier)",
+      "capability_mask": "0x71451123",
+      "sig_hash": "d835fcbe7e447d7405ff9a41d225ba1c03395afa7e4b30bd0eda55777c001b9c",
+      "attestation": "AFFIRMATIVE_SEALED"
+    },
+    "04_ECONOMIST": {
+      "role": "G_M (Compute & Telemetry Ledger)",
+      "capability_mask": "0x71451124",
+      "sig_hash": "f713c0f81999a206ef7e2eb2f16892449519e186c17c72a3193bd3228a24c8ad",
+      "attestation": "AFFIRMATIVE_SEALED"
+    },
+    "05_ORCHESTRATOR": {
+      "role": "G_O (Task DAG Execution)",
+      "capability_mask": "0x71451125",
+      "sig_hash": "7a36879fbf420bae63d1385fce4a94f031b467161e1bb059583645f5991c21b9",
+      "attestation": "AFFIRMATIVE_SEALED"
+    },
+    "06_CHRONICLE": {
+      "role": "G_C (Immutable Hash Logger)",
+      "capability_mask": "0x71451126",
+      "sig_hash": "3389e9c8368a0c0196ad2b5d5cbcf02c590ecc3d18c431fca452733b3dc9c287",
+      "attestation": "AFFIRMATIVE_SEALED"
+    }
+  }
+}

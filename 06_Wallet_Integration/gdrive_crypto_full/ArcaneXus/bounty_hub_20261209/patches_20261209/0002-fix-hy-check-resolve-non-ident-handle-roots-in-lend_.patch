@@ -1,0 +1,162 @@
+From 07634f63cda81248e73e58c573cfe1bec5600c82 Mon Sep 17 00:00:00 2001
+From: SurDemise <michael_sandford@VoidSpace.local>
+Date: Wed, 28 Oct 2026 22:23:10 -0400
+Subject: [PATCH 2/3] fix(hy-check): resolve non-ident handle roots in
+ lend_handle_args and extend_call_loans_to_view (A2 / O7)
+
+- In loans.rs (lend_handle_args and extend_call_loans_to_view), fall back to
+  collect_ref_roots(&a.value, ...) when a.value.root_ident() is None on
+  CallMode::Borrow package arguments (e.g., serde_json.array((holder{doc: d}).doc)
+  or serde_json.get(id_holder(h).doc, "k")).
+- Prevents mutating the underlying handle binding while a loop iterator or
+  BorrowHandle element view is live (HYB-E3101).
+- Add regression test suite a2_borrow_handle_roots_soundness.rs.
+---
+ compiler/crates/hy-check/src/loans.rs         | 38 ++++++----
+ .../tests/a2_borrow_handle_roots_soundness.rs | 72 +++++++++++++++++++
+ 2 files changed, 97 insertions(+), 13 deletions(-)
+ create mode 100644 compiler/crates/hy-check/tests/a2_borrow_handle_roots_soundness.rs
+
+diff --git a/compiler/crates/hy-check/src/loans.rs b/compiler/crates/hy-check/src/loans.rs
+index fcc4735f..93d14805 100644
+--- a/compiler/crates/hy-check/src/loans.rs
++++ b/compiler/crates/hy-check/src/loans.rs
+@@ -622,13 +622,19 @@ impl<'a> Checker<'a> {
+     ) {
+         let last = loop_end.unwrap_or(idx);
+         for a in cr.args {
+-            if let Some(name) = a.value.root_ident() {
+-                let arg_is_handle = self.shape_of_expr(st, &a.value).is_handle();
+-                if let Some(b) = self.lookup_binding(st, name) {
++            let mut names: Vec<String> = Vec::new();
++            if let Some(n) = a.value.root_ident() {
++                names.push(n.to_string());
++            } else {
++                collect_ref_roots(&a.value, &mut names);
++            }
++            let arg_is_handle = self.shape_of_expr(st, &a.value).is_handle();
++            for name in names {
++                if let Some(b) = self.lookup_binding(st, &name) {
+                     if (b.shape.is_handle() || arg_is_handle) && b.moved.is_none() {
+                         st.loans.push(Loan {
+                             target: LoanTarget::Handle {
+-                                handle: name.to_string(),
++                                handle: name.clone(),
+                             },
+                             created: idx,
+                             last,
+@@ -4659,18 +4665,24 @@ impl<'a> Checker<'a> {
+                 }
+                 Resolved::Package { pkg, method } => {
+                     if foreign::package_mode(&pkg, &method) == CallMode::Borrow {
+-                        for a in cr.args {
+-                            if let Some(root) = a.value.root_ident() {
++                            for a in cr.args {
++                                let mut arg_roots: Vec<String> = Vec::new();
++                                if let Some(r) = a.value.root_ident() {
++                                    arg_roots.push(r.to_string());
++                                } else {
++                                    collect_ref_roots(&a.value, &mut arg_roots);
++                                }
+                                 let arg_is_handle = self.shape_of_expr(st, &a.value).is_handle();
+-                                if self
+-                                    .lookup_binding(st, root)
+-                                    .map(|b| b.shape.is_handle() || arg_is_handle)
+-                                    .unwrap_or(false)
+-                                {
+-                                    roots.push(root.to_string());
++                                for root in arg_roots {
++                                    if self
++                                        .lookup_binding(st, &root)
++                                        .map(|b| b.shape.is_handle() || arg_is_handle)
++                                        .unwrap_or(false)
++                                    {
++                                        roots.push(root);
++                                    }
+                                 }
+                             }
+-                        }
+                     }
+                 }
+                 _ => {}
+diff --git a/compiler/crates/hy-check/tests/a2_borrow_handle_roots_soundness.rs b/compiler/crates/hy-check/tests/a2_borrow_handle_roots_soundness.rs
+new file mode 100644
+index 00000000..4756617e
+--- /dev/null
++++ b/compiler/crates/hy-check/tests/a2_borrow_handle_roots_soundness.rs
+@@ -0,0 +1,72 @@
++use hy_check::{check_file, Verdict};
++
++fn check(src: &str) -> hy_check::CheckResult {
++    let ast = hy_syntax::parse_file("test.hy", src).expect("test must parse");
++    check_file(&ast)
++}
++
++#[test]
++fn a2_loop_borrow_via_composite_literal_field_rejects_mutation() {
++    let src = "
++import \"rust/serde_json\"
++struct holder { doc serde_json.value }
++fn main() (err error) {
++    d := serde_json.parse(\"[1, 2]\")?
++    for _ in serde_json.array((holder{doc: d}).doc) {
++        serde_json.set(d, \"k\", 1)
++    }
++    return nil
++}
++";
++    let r = check(src);
++    assert_eq!(r.verdict, Verdict::Reject, "expected Reject, got {:?}", r.diagnostics);
++    assert!(
++        r.diagnostics.iter().any(|d| d.code == "HYB-E3101"),
++        "expected HYB-E3101 on mutating `d` inside loop over borrowed handle view, got {:?}",
++        r.diagnostics
++    );
++}
++
++#[test]
++fn a2_view_binding_from_composite_literal_or_call_field_rejects_mutation() {
++    let src = "
++import \"rust/serde_json\"
++struct holder { doc serde_json.value }
++fn id_holder(x holder) holder { return x }
++fn main() (err error) {
++    d := serde_json.parse(\"[]\")?
++    v := serde_json.get((holder{doc: d}).doc, \"k\")
++    serde_json.set(d, \"k\", 1)
++    _ = serde_json.int(v)
++    return nil
++}
++";
++    let r = check(src);
++    assert_eq!(r.verdict, Verdict::Reject, "expected Reject, got {:?}", r.diagnostics);
++    assert!(
++        r.diagnostics.iter().any(|d| d.code == "HYB-E3101"),
++        "expected HYB-E3101 on mutating `d` while view `v` is live, got {:?}",
++        r.diagnostics
++    );
++
++    let src_call = "
++import \"rust/serde_json\"
++struct holder { doc serde_json.value }
++fn id_holder(x holder) holder { return x }
++fn main() (err error) {
++    d := serde_json.parse(\"[]\")?
++    h := holder{doc: move d}
++    v := serde_json.get(id_holder(h).doc, \"k\")
++    serde_json.set(h.doc, \"k\", 1)
++    _ = serde_json.int(v)
++    return nil
++}
++";
++    let r2 = check(src_call);
++    assert_eq!(r2.verdict, Verdict::Reject, "expected Reject, got {:?}", r2.diagnostics);
++    assert!(
++        r2.diagnostics.iter().any(|d| d.code == "HYB-E3101"),
++        "expected HYB-E3101 on mutating `h.doc` while call-projected view `v` is live, got {:?}",
++        r2.diagnostics
++    );
++}
+-- 
+2.56.1
+

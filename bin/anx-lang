@@ -1,0 +1,2 @@
+#!/data/data/com.termux/files/usr/bin/sh
+exec python3 "$HOME/ArcaneXus/runtime/arcanexus_language_runtime.py" "$@"

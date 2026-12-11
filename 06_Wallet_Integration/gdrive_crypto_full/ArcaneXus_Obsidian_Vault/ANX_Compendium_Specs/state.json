@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "authority": "UNVERIFIED",
+  "write_gate": "LOCKED_REVIEW_REQUIRED",
+  "policy": "REVIEW",
+  "node": "XCover",
+  "created": "2026-11-17T00:43:42.040870+00:00"
+}

@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec node "$HOME/ArcaneXus/06_Wallet_Integration/wallet_cli.mjs" "$@"

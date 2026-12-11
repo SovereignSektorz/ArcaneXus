@@ -1,0 +1,36 @@
+{
+  "acceptance": {
+    "artifact_executable": true,
+    "artifact_present": true,
+    "balance_verification": "NOT_PERFORMED",
+    "clean_exit": true,
+    "funds_command": true,
+    "help_command": true,
+    "human_approval_required": true,
+    "identity_command": true,
+    "interactive_launch": true,
+    "python_compile": true,
+    "status_command": true,
+    "transfer_authorization": "DISABLED",
+    "verify_command": true
+  },
+  "artifact": {
+    "path": "/home/SurDemise/ArcaneXus/bin/morningstar.py",
+    "sha256": "ceb404bffac1d0f075b9585217fc209a786d7058c470553dd33faab226a8ae78"
+  },
+  "component": "MorningStar AI",
+  "identity": "SOV-MS-001",
+  "node": "XCOVER_PRO_EDGE",
+  "result": "PASS",
+  "root_coordinate": "1121 ROOT",
+  "runtime": {
+    "platform": "Linux localhost 6.17.0-PRoot-Distro #1 SMP PREEMPT_DYNAMIC Fri, 10 Oct 2025 00:00:00 +0000 aarch64 GNU/Linux",
+    "python": "Python 3.14.10"
+  },
+  "system": "ArcaneXus",
+  "test_output": {
+    "sha256": "4f2488968bf6f98636e29e67efff584b44a4b2386f44df4f21f5fee5492d93ff"
+  },
+  "timestamp_utc": "2026-12-10T19:21:30Z",
+  "verification_state": "TESTED"
+}

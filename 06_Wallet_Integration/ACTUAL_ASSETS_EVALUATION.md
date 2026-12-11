@@ -1,0 +1,197 @@
+# ArcaneXus Actual Assets Evaluation
+- **Generated (UTC):** 2026-12-10T07:28:45Z
+- **Estimated Real On-Chain Total (USD):** `$28.1076` (partial_prices=False)
+- **Spot Prices (USD):** ETH=1485.23 | POL=0.06378 | SOL=60.68
+- **EVM Addresses Audited:** 16
+
+## 1. Real Non-Zero On-Chain EVM Balances
+- **Discovered EVM Address** (`0x010A63e7Ee6E4925d2a71Bc93EA5374c9678869b`) on **Base**: `0.0` ETH | `0.187251` USDC | `0.0` USDT (~`$0.1873` USD, has_gas=True)
+- **Audit Wallet 5** (`0xAbc2C3DAfFa4c1963299DA225c25f2aa7d4ddf62`) on **Base**: `0.0` ETH | `4.1` USDC | `0.0` USDT (~`$4.1` USD, has_gas=False)
+- **Audit Wallet 6** (`0xC345C07229307d4f1c7935aD2cAe48e390215808`) on **Ethereum**: `0.00040316` ETH | `22.979781` USDC | `0.0` USDT (~`$23.5786` USD, has_gas=True)
+- **Audit Wallet 6** (`0xC345C07229307d4f1c7935aD2cAe48e390215808`) on **Base**: `0.00016272` ETH | `0.0` USDC | `0.0` USDT (~`$0.2417` USD, has_gas=True)
+
+## 2. Solana
+- `BGNQH4e8YjVVmarFmwng7Ja8tf7GuBYTua6znxZhSxgo`: `0.0` SOL (~`$0.0` USD)
+
+## 3. RustChain (RTC)
+- `RTC01c9a1429c1cb97efed26d897edf8fabefb90017`: `no_response`
+- `RTC032b8ba07d46898a229c38eae14c0363c7333397`: `no_response`
+- `RTC048bbdc9122fdd695eebd51016af7e17dc675c8d`: `no_response`
+- `RTC065f73f2840eee3e90c96b9066692edf9bea7979`: `no_response`
+- `RTC06ad58b068acdcbb958926526475a5523acb5378`: `no_response`
+- `RTC0816b68b604630945c94cde35da4641a926aa4fd`: `no_response`
+- `RTC086a089026f341bf0922a7906a0dbffab647ae40`: `no_response`
+- `RTC0a5aee7551721b7ca0d8c0c11a636318d8bc07ce`: `no_response`
+- `RTC0b3ffa0f6b65bd8cf173c09d348a822af6f45a0f`: `no_response`
+- `RTC0d53e3b68bf1c9a6bd344b52e8815e3ad2cbcc4c`: `no_response`
+- `RTC0e62bb8c049d071f1460319169cf8a3259f3203f`: `no_response`
+- `RTC0f6979d82b098d5cc1a1a467e7f52c8f265740bc`: `no_response`
+- `RTC12677170bc3eee64b288b51fb8dd288264674503`: `no_response`
+- `RTC14241718572ec3bd1c0c4ee26ed2fc4bf6fca15`: `no_response`
+- `RTC1432bed68b5e4fb7c4fb056d5668ab57cbb1e9b5`: `no_response`
+- `RTC14d3c9f74c32190aa140fd302a8e2c1dcd26076d`: `no_response`
+- `RTC14f06ee294f327f5685d3de5e1ed501cffab33e7`: `no_response`
+- `RTC15bcdfa72666734786d7a455488bc786e09508d5`: `no_response`
+- `RTC17c0d21f04f6f65c1a85c0aeb5d4a305d57531096`: `no_response`
+- `RTC19948cfc1bdbb989567d1b64147e4093788e306b`: `no_response`
+- `RTC1SPARCStationWallet12345`: `no_response`
+- `RTC1d48d848a5aa5ecf2c5f01aa5fb64837daaf2f35`: `no_response`
+- `RTC1e717c3f925cc9336138248f91e320321399a5a6`: `no_response`
+- `RTC1f0eb0f3fc026799047ac0ed6353b9f3baf5664e`: `no_response`
+- `RTC277528748bc77ae29f39d4eab6a39c3e9a1c3f90`: `no_response`
+- `RTC287ad6d568edc4e4214f97167e32cf4ebb381584`: `no_response`
+- `RTC294f0fc129b741cfc2ebe9c74dfb0a4e6cedbcee`: `no_response`
+- `RTC2a82678a496d3db3634b78d60e7c4725e9feb660`: `no_response`
+- `RTC2c5054a8d6548c097f018cea395b085cf215179f`: `no_response`
+- `RTC2f88fa83f61ef1202d9f9dbad0c1d2f7ac1cb730`: `no_response`
+- `RTC2fe3c33c77666ff76a1cd0999fd4466ee81250ff`: `no_response`
+- `RTC30239409d78aeb0cd04ec31105c6c6c653ce4b95`: `no_response`
+- `RTC3117c87a0f7a019a1fefbc68c394f7b26dfdc1ef`: `no_response`
+- `RTC3225699505920fb9b064f8443dad5964027e8f07`: `no_response`
+- `RTC333c67c67b276e22ebef979b5409f5ce33e81967`: `no_response`
+- `RTC36cdadf2dbb0a31735fc7354f5113e04b7cdcb79`: `no_response`
+- `RTC3744642e306cfd52262f2ffd74008af78a438dfc`: `no_response`
+- `RTC3978703c37b9ecdb39101496f00e7bcbc2e559e1`: `no_response`
+- `RTC3a9ac6e23b85a0d06460d04aa0b0d3be1cdaac11`: `no_response`
+- `RTC3bc8cdc02b4585ba371ca7fd4c5002ab50ecb41c`: `no_response`
+- `RTC3c062866fc89d8519af0153becf1b22af84b0325`: `no_response`
+- `RTC3d39bb1205797a4d9b128870646571a8beca5c5b`: `no_response`
+- `RTC3ff9e1d17798d98199ea03c42831dc12b9a2c8d1`: `no_response`
+- `RTC417552d59baac33b7fa8998ddcdbe569f22da47d`: `no_response`
+- `RTC4176c97922bf7140eb18882d0d08753d3eeea2a2`: `no_response`
+- `RTC4230f6b0717c049c905295a49b6e97cf3674bf96`: `no_response`
+- `RTC44ffd09c89a9c9438c9281df141dd38570f0f387`: `no_response`
+- `RTC45ca8effefdeb5d8bdfcdd6be88a76bcbfaaa3ca`: `no_response`
+- `RTC49514292857680c682eb80df744955276b9d2491`: `no_response`
+- `RTC49fc41c7dfc8c0b85689ad2836f2b091e22f6e09`: `no_response`
+- `RTC52098cb47e4e81cc4e088a2f439685fb807a6b25`: `no_response`
+- `RTC52ae6f9953e1fe743f4008358752eec46aaec3ce`: `no_response`
+- `RTC5487ea678cab85780d9228ab5c79a00376fdeb0f`: `no_response`
+- `RTC54e60fbc77d9f8473c514bf7d722d52356d02698`: `no_response`
+- `RTC552c912f8d31192896f21d4132cc11ecb65c8011`: `no_response`
+- `RTC559d48a02333c48f962baacf6b68a8ec025959dd`: `no_response`
+- `RTC569e112ad4963c6bb79086c924ea07ffd5ae9f50`: `no_response`
+- `RTC5728099f64adb6afb381d63f87c15481020059de`: `no_response`
+- `RTC5796f238e863e12b52f0f2faaa8b9afd20f6eec0`: `no_response`
+- `RTC583b3514ddfb06f477e4bbb375e4047875c98b6e`: `no_response`
+- `RTC5a86d7510d404390b08ada8efe08d9c0108ed853`: `no_response`
+- `RTC5b195156d0b14ca787a56bf786326570128ea3a6`: `no_response`
+- `RTC5c492135ec1cbf328e642ce09b419d71ae1bffbf`: `no_response`
+- `RTC5c616069e125a5cbdf14da8acf51a8037b2a8742`: `no_response`
+- `RTC5cc4f1a8a9d93d6c41847ee0177595905da298a0`: `no_response`
+- `RTC60e4858af9cf254168d3032773f38bc46ebb2665`: `no_response`
+- `RTC66017003b8ea03b46c7836d7f618039c3a086769`: `no_response`
+- `RTC66fdcfa23de859105a6065398d11bfe6b4eceab9`: `no_response`
+- `RTC6a63ea02f6863152ab9b084ba1b8aafbd928dd78`: `no_response`
+- `RTC6ab7afb258967efaedc70fcd9db8d2f3efd71d48`: `no_response`
+- `RTC6b2c509406752f7ac03f0480a5c965234265487c`: `no_response`
+- `RTC6e6271ba90169f6798d4034e6bbe913e2d4c37c6`: `no_response`
+- `RTC6e943dcfd9e9aedc45cdb972c62e027d1c3ac23f`: `no_response`
+- `RTC6f840af10b0f91ba400ab601d6bbefa670fce621`: `no_response`
+- `RTC712a770f3f9b558c3b92563a4f994cd7ef865e53`: `no_response`
+- `RTC71d709f38fbc2c79371d17b806efaa8bc453e771`: `no_response`
+- `RTC7377f843fdacea2e041ee0c0d2cf310557ea11b7`: `no_response`
+- `RTC74c30651c7621a4cd7c5b41c731885f8c4dd18e0`: `no_response`
+- `RTC75082cc0c1176212070bca45ec55f4d49f5fdd07`: `no_response`
+- `RTC760704240ab61bc28e972aee965f4c3da78ff82d`: `no_response`
+- `RTC77348349f80b46b3a3de75123fdfe4562aba926d`: `no_response`
+- `RTC7838ed02c0beedabdc88c32d6cfbe6e4837eff2c`: `no_response`
+- `RTC7be68f41360f8edc9013fd6cb997b6b07a45e57a`: `no_response`
+- `RTC7cc581dca67665c6ca1ec764140e3d7a8681524d`: `no_response`
+- `RTC7cd55b71d9987599edceaa62196b51b68050c72f`: `no_response`
+- `RTC834cbe55452ab786f3b85c449b888cf935613da0`: `no_response`
+- `RTC84b79b60887e414671f890d9501633a208707a32`: `no_response`
+- `RTC8937a6b74550532e6a239821b999a50bdf87caec`: `no_response`
+- `RTC899d97c08bed6c82c198f979cf27668604350329`: `no_response`
+- `RTC8b1a736365ad9c02356be7670bd5377a7e423c30`: `no_response`
+- `RTC8b1fb717791b0a7b72649342b5c7c7bd822786af`: `no_response`
+- `RTC8ef5de373e70f974d637c83f0cfbe10dfa8de2ed`: `no_response`
+- `RTC9337f4a13f7e437f1c3436eaba3b4f27509bef1f`: `no_response`
+- `RTC954e7ac516b4cf773961f67ad3f3c88b6419b99c`: `no_response`
+- `RTC973498f72747cd1637e395521319c0ad61c0f68c`: `no_response`
+- `RTC97b5bb89da2b5ca6aa2c99a8cf59222e38224f68`: `no_response`
+- `RTC9a81117d336f765074d836ff4af88659afde2370`: `no_response`
+- `RTC9a9e9fad5e523b37eec321f0bc905ddac314875f`: `no_response`
+- `RTC9abd3e2dec079bee31ea49449798f9443fa9940d`: `no_response`
+- `RTC9b840c5d162548ed8e45df7d6db3d9e7c29ed112`: `no_response`
+- `RTC9c8901d9acad1aae925a20e425337a3c1dc29a7a`: `no_response`
+- `RTC9cd19b51c3c58e93990b7c04ce7e41c9058ad371`: `no_response`
+- `RTC9e1730039edd38df989a57b13fca83e0268654f8`: `no_response`
+- `RTCa1dc4cd5b3d81a084c83d67bf4660fb62695b647`: `no_response`
+- `RTCa411c409a22ef33156fc925fb138bd4c13e7b57d`: `no_response`
+- `RTCa631ab2b749075fc6060e56f4e75c17122f2c9a3`: `no_response`
+- `RTCa66b0fcfd92ff9df13a72a67451f9c0711e7ae5c`: `no_response`
+- `RTCad5ebde93fc0780a8610bcefb11d01d8ad5deada`: `no_response`
+- `RTCae5c5b79df7cdc2301bf7b6854060eb6eb345fa3`: `no_response`
+- `RTCaef1c90db7ab6db5b2b0e961a08009d9fb5d4b12`: `no_response`
+- `RTCaf5b745bba356cda6f34a25c4e5ba7c67f2ee382`: `no_response`
+- `RTCb3aeaddc8c490723d1e5a8ed245d4dfbb937f5a7`: `no_response`
+- `RTCb6d8e67df9777e13d923dab1ae22ae1fb211f207`: `no_response`
+- `RTCb7b076572fb84eebf0a4aa9ea3821ba8d4147aa7`: `no_response`
+- `RTCb7c89d01f5abef18feb1f4e44db47e854d2a5349`: `no_response`
+- `RTCb87226437e133ba9da5914f2dfa84ab7319eaecd`: `no_response`
+- `RTCbb715d1a21c3cfea22b808b8fc1286aebe56538b`: `no_response`
+- `RTCbca0af25e98fb1b75f9274d6ae2026236ae804cf`: `no_response`
+- `RTCbccb40f2ad900e9d10cf82be2a26402aaaf35292`: `no_response`
+- `RTCbcfdc1de5ccf9ed05a6590b86149361592daa58d`: `no_response`
+- `RTCbde9a806ff5bf33735249bb2b5d520d277498d79`: `no_response`
+- `RTCbe2662ad47ac1d1dbfac0695b04d1c62c37cf9dc`: `no_response`
+- `RTCbe7ffe677c62b8fee8b8f044ba4f5d2d77180dbb`: `no_response`
+- `RTCc11f7d5d5a13566a5549da64777065ed6c843b4e`: `no_response`
+- `RTCc167dea420da0012e3836fdc8f92729238d952d3`: `no_response`
+- `RTCc1f27a9a52316f73a816ab596c317cf03b4c704e`: `no_response`
+- `RTCc87ce6e97568f1c93074fdb1212c1a8ee902dfa6`: `no_response`
+- `RTCcaece697b88c529929e235601b4d6e38158e76f3`: `no_response`
+- `RTCcb4375ce2eb6555dc49427b3daf34abbe449961e`: `no_response`
+- `RTCcc4ecd190f24b669d0bb6c10a322d2fe516e9c00`: `no_response`
+- `RTCd115c7f7ed247fcda74e607b0ae2764768ef85b2`: `no_response`
+- `RTCd1d1c1d6e1bd14ce7aceb598e8c8bf236d96be28`: `no_response`
+- `RTCd3fddde88fee7b22ce3d488e3d968a269a62e813`: `no_response`
+- `RTCd51d689c4e8e7c85dadb4b9812413d198d7eccae`: `no_response`
+- `RTCd5efe35b2242b666c6bcbca175beb97e0301fe99`: `no_response`
+- `RTCd99fd936b2075f5f23709613de5659dff11dfbe4`: `no_response`
+- `RTCd9ecf02fc562f14f9c4bd292460e6c0d67f374d5`: `no_response`
+- `RTCda93e09e70656a1f58ce5080568775209426b888`: `no_response`
+- `RTCe1c4d2cae51372cd416fc42a84b00a7830e5ffec`: `no_response`
+- `RTCe1c83bc98fa6ceae834b8f390a376ad7726fd09d`: `no_response`
+- `RTCe291740b62fb4fb11fc52120aff033424f6aecb4`: `no_response`
+- `RTCe2e9341d53c125210763173b287cac7c193de5d3`: `no_response`
+- `RTCe62c960558eb595e63252d30ac373c7ad0f34da6`: `no_response`
+- `RTCe9abf2a01957f8285c0da4e512c08123681ef85a`: `no_response`
+- `RTCe9ee116b6ca0172f25155946b843810ea29f9779`: `no_response`
+- `RTCeb56c43a48d6874588ec555acdc9b397ada08a18`: `no_response`
+- `RTCecfcfbcfd6845627a7bc8cc6c2fc1cfafbf5712e`: `no_response`
+- `RTCedb6d5ad094e32eb8f4931702f41d0b1291a4bbe`: `no_response`
+- `RTCee06a7954a80965ed7b3aa7f129cc6dbf09200b7`: `no_response`
+- `RTCee241985e0f2ee04942f5a10764a59117f695916`: `no_response`
+- `RTCeeb4473611ca8d8e1cd98b193fc0110f73f5f1ae`: `no_response`
+- `RTCeef02f38c54abac9a169ca005204c262c9326f14`: `no_response`
+- `RTCefbecb5e9bfa4c4820eb02a99c461acc948a379d`: `no_response`
+- `RTCf3a9da9dd67bd464bbae18c13583890c14e5b81a`: `no_response`
+- `RTCf3ca83ef310846d083427ce6b55c2cd7c6b51b53`: `no_response`
+- `RTCf43a7dc14329b835d0f45b4ec9dbc8809796ada9`: `no_response`
+- `RTCf94273239f1210bad369389c9664aa8297d8a65a`: `no_response`
+- `RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82`: `no_response`
+- `RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69`: `no_response`
+- `RTCfc5c81d42f95f7de20301c5eece7d4d71d4ad3f9`: `no_response`
+- `RTCfd02bac18e67a85ac08e6b5f5305fe6f58d357b7`: `no_response`
+- `RTCfd664ecfa1607b38e3cbeea0e28d18a1ddabc857`: `no_response`
+- `RTCfe6c67fb996dc67d99072a02da0f1c954215f77b`: `no_response`
+- `RTCff53f4467db180c5415f45db0172bdb657dbdbba`: `no_response`
+
+## 4. Simulated / Internal Ledger Units (Non-Monetary / Not On-Chain)
+- **SOV** (Sovereign Covenant Token (SOV)): `22500.0`
+- **TKZ** (TriKoinz Settlement Asset (TKZ)): `3050.0`
+- **PRYS** (PrysmatiKoinz Ledger Unit (PRYS)): `482.5`
+
+## 5. Local Signer / Keystore / Seed File Paths (No Contents Read)
+- `[612 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/SEED-SEALED-2026-12-09.md`
+- `[13280 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus OS — Master Sovereign Architecture & Deployment Engine/02_Private_Master_Dev_Alpha/ArcaneXus OS Private Master Dev Alpha & Coven of Sovereignty Release Codex.docx`
+- `[874997 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus — Blueprints & Specs/ArcaneXus_MorningStar_Seed_IOS_Gated_Bridge_Spec.docx`
+- `[4628 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus_OS_MorningStar_AiOsHeLL/04_private_public_isp/launch_private_to_public_isp.sh`
+- `[663 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus_Obsidian_Vault/ANX_Compendium_Specs/MORNINGSTAR_SEED.json`
+- `[663 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus_Obsidian_Vault/Obsidian_ArcaneXus/source/morningstar/seed.json`
+- `[1058 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus_Obsidian_Vault/Obsidian_ArcaneXus/source/morningstar/seed.md`
+- `[663 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus_Obsidian_Vault/Storage_ArcaneXus/source/morningstar/seed.json`
+- `[1058 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/ArcaneXus_Obsidian_Vault/Storage_ArcaneXus/source/morningstar/seed.md`
+- `[4628 B]` `/data/data/com.termux/files/home/ArcaneXus/06_Wallet_Integration/gdrive_crypto_full/history info/launch_private_to_public_isp.sh`

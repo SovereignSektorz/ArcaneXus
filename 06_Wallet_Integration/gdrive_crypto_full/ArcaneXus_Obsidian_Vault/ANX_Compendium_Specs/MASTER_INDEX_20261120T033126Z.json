@@ -1,0 +1,1310 @@
+{
+  "schema": "anx.drive.master-index.v1",
+  "stamp_utc": "20261120T033126Z",
+  "remote_root": "gdrive:ArcaneXus",
+  "mirror_root": "gdrive:ArcaneXus_Sovereign_Sync",
+  "remote_file_count": 312,
+  "mirror_file_count": 13,
+  "files": [
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": ".connection_test.txt"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ArcaneXus OS \u2014 Automated ISO Deployment & Application Provisioning Workflow.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ArcaneXus_Consolidated_Notebook_Export.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ArcaneXus_Instructions.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ArcaneXus_Master_Architecture_Verified.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ArcaneXus_Master_Scripts_and_Agent_Formats.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ArcaneXus_Unified_Architect_Gem_Master_Instructions.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "DELL_8700_OFFLINE_AUTOMATION_README.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "VERIFICATION_REPORT.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "xcover_pro_identity.txt"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "xcover_pro_state.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/anx_dell8700_terminal_applet_installer_v1.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/anx_dell8700_terminal_applet_installer_v2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/anx_dell_termux_unified_sync_v1.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/anx_milestone_roadmap_builder_rev1.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/arcanexus_ios_core_v1_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/build_arcanexus_master_iso_v1_archived.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/fix_ollama_haswell_avx2_v1_archived.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/scan_and_generate_dell8700_v1_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/scan_and_generate_dell8700_v2_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/scan_and_generate_dell8700_v3_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/scan_disks.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/sovsh_bootstrap_rev1.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/sovsh_bootstrap_rev2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/sovsh_bootstrap_rev3.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "history/sovsh_bootstrap_rev4_0.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "Manuals/ArcaneXus_Developer_Manual.pdf"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "github_ingestion/GITHUB_CODE_INGESTION_AND_AST_DIGEST_2026_10_22.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/ARCANEXUS_DEVELOPER_DOSSIER_LINK.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/anx_gemini_familiar_node.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/anx_gemini_familiar_node_rev2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/anx_gemini_familiar_node_rev3_phi.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/familiar_agent_schemas_v3.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/morningstar_character_sheets.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/morningstar_character_sheets_rev2.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/morningstar_character_sheets_rev3_phi.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "agents/node_1121_account_character_sheet.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "03_TELEMETRY/active_state.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "03_TELEMETRY/architecture_evolution.mermaid.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_architecture_completeness_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_cosmo_100k_telemetry.png"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_dell8700_31_milestone_verification_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_dell8700_8ai_partitions_8familiar_drives_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_dell8700_final_milestone_m30_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_dell8700_terminal_applet_autostart_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_dell_autonomous_audit_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_dell_termux_unified_sync_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_directive_audit_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_edge_v3_flagship_verification_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_github_pipeline_income_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_hub_apk_termux_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_linux_platform_access_18gate_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_living_digital_reality_live_voidspace_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_living_digital_reality_os_iso_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_living_digital_reality_os_iso_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_living_digital_reality_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_master_consolidation_v1.3_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_mergeable_stack_social_hub_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_mergeable_stack_social_hub_receipt_rev2.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_nexus_omninexus_hub_apk_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_offensive_intelligence_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_ontology_onestack_merge_receipt_ml018.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_phase0_scaffold_to_godhood_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_phase1_golden_thread_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_prime_omega_laws_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_prime_omega_wallet_hud_audit_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_seven_card_system_reading_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_social_hub_shadow_web_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_software_inventory_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_system_hacking_engine_rev2_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_triple_frontier_verification_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_universal_crypto_wallet_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_voidspace_live_verified_inventory_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_xcover_full_system_upgrade_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/anx_xcover_sd_models_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/arcanexus_12_epics_verification_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/arcanexus_proper_interfaces_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/autonomous_job_queue_20261028_0624_snapshot.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/autonomous_job_queue_20261028_1224_snapshot.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/autonomous_job_queue_20261028_archived.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/autonomous_job_queue_20261029_archived.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/autonomous_worker_cycle_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/complete_expansion_acceptance_report.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/dell8700_phase3_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/morningstar_governed_ai_v2_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/t7_oct28_remediation_and_bounties_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/xcover_pro_identity_rev2.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/xcover_pro_ollama_live_and_vm88_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/xcover_pro_phase1_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/xcover_pro_phase2_handle_and_lease_verified.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/xcover_pro_phase3_mesh_bridge_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/xcover_pro_sd_vault_verified_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "logs/xcover_pro_sovsh_and_distill_l18_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ledger/MERGE_LEDGER.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "ledger/valuation_automation_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/00_Void\uff0fUNIFIED_REALITY_SPEC.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ARCANEXUS: THE FULL STORY OUTLINE \u2014 The Fallen (Canonical Lore Bible & Living Game Guide).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ARCHITECTURE.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ArcaneXus & Personal Master Asset, Valuation & Income Ledger.xlsx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ArcaneXus Final Debrief \u2014 Foundational Completion & Stewardship Seal (SPEC-ANX-FINAL-DEBRIEF-2026).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ArcaneXus OS \u2014 Whole-System Master Template (SPEC-ANX-MASTER-TEMPLATE-2026).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ArcaneXus Sovereign Cycle: The 12 Epics & Technical Architecture Blueprint (2026-10-21).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ArcaneXus: The Completed Story Edition (SPEC-ANX-STORY-COMPLETE-001).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ArcaneXus: The One Who Builds the Dawn \u2014 A Poem for SurDemise.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/ArcaneXus_Merger_Directive.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/Consolidated ArcaneXus OS Master System Specification (SPEC-ANX-MASTER-CONSOLIDATED-2026).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/Empirical Evidence, Benchmarks & Counter-Arguments \u2014 Coding & Systems Architecture Proposals (2026).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/Engineering Breakdown - ArcaneXus Security Engine (SPEC-ANX-SEC-ENGINE-2026) - 2026-10-25.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/Engineering Breakdown - SPEC-ANX-COMPLETENESS-MATRIX-2026 (Master Architecture Completeness Matrix & Gap Resolution) - 2026-10-25.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/Engineering Breakdown - SPEC-ANX-FALLEN-ARCH-2026 (Myth-to-System Reality Kernel & Eight Familiars) - 2026-10-22.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/Engineering Breakdown - SovScript OneStack Runtime Semantics - 2026-10-21.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/MERGE_MANIFEST.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/OFFLINE_INTERNET_KNOWLEDGE_COLLECTION_AND_ZIM_ARCHIVE_CATALOG_2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-ARCH-THINNED-001 - ArcaneXus OS Singular Operating System Architecture & De-Bloat Specification.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-BOOTABLE-INTELLIGENT-UI-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-CODEX-AWAKENING-001.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-COMPLETE-EXPANSION-001.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-DELL-AUTONOMOUS-KNOWLEDGE-AND-BOUNTY-ENGINE-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-DELL-TERMUX-UNIFIED-SYNC-2026 \u2014 Dell XPS 8700 & Termux (Galaxy XCover Pro) 3-Transport Continuous Bidirectional Sync Engine.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-DELL8700-8AI-PARTITIONS-FINAL-ISO-2026 \u2014 Dell XPS 8700 Final ISO, 8 AI Council Partitions, 8 Familiar Drives & Central Information Directory.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-DELL8700-FINAL-MILESTONE-M30-2026 \u2014 Dell XPS 8700 Final Milestone Wrap-Up, Subsystem 01 IDT\uff0fEPT UKI Unification & 19\uff0f19 Zero-Gap Release Gate.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-DELL8700-TERMINAL-APPLET-AUTOSTART-2026 \u2014 Dell XPS 8700 Upgraded Terminal, Custom Sovereign Applet & Dual Auto-Start.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-DIRECTIVE-AUDIT-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-FULL-WORKSPACE-FILES-CHATS-ASSETS-AUDIT-2026-10-28.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-GEMINI-NODE-001 - ArcaneXus OS MMO-RPG Gemini Familiar & High Coven Control Plane Specification.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-GITHUB-PIPELINE-INCOME-SUMMARY-2026 \u2014 ArcaneXus OS: GitHub Pipeline, Submitted Work & Daily Morning Briefing Income Report.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-IOS-INITIAL-001.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-KIWIX-VAULT-ORCHESTRATOR-2026.md \u2014 Automated Offline ZIM Downloader, SHA-256 Verifier, systemd Service & Local LLM RAG Bridge.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-KNOWLEDGE-COMPENDIUM-MASTER-2026 \u2014 ArcaneXus OS 30-Volume Universal Knowledge Compendium & Epistemic Architecture.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-LINUX-PLATFORM-ACCESS-PROGRAM-2026 \u2014 ArcaneXus Native Linux AI Interface, Social Hub & Network Platform Access Program (Dell XPS 8700).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-LIVING-DIGITAL-REALITY-2026 \u2014 ArcaneXus Living Digital Reality, 7-Layer Living Mirror & Personal Hack God Subsystem (Dell XPS 8700).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-MASTER-CONSOLIDATION-2026 \u2014 ArcaneXus OS Full-Stack Consolidation, Drive Root Hygiene, v1.3 Unified Release & Notebook Sync.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-MASTER-VALUATION-AND-MONETIZATION-001.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-MERGEABLE-STACK-SOCIAL-HUB-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-NEXUS-OMNINEXUS-HUB-APK-2026 \u2014 NeXus Hacking Terminal, OmnI-NeXus Studio, ArcaneXus Hub & AI Hub APK Unified Specification.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-OFFENSIVE-INTELLIGENCE-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-OFFLINE-LIBRARY-AND-GITHUB-INGESTION-2026.md \u2014 Production Research, Self-Update, GitHub Code Ingestion & Offline Wiki Knowledge Library.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-PRIME-OMEGA-LAWS-2026 \u2014 ArcaneXus Prime \u03a9: The Twelve Core Laws & Law of Verified Sovereign Coherence.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-PROPER-INTERFACES-2026 \u2014 ArcaneXus Unified API Contract, Command Center & 8-Interface Architecture.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-SCAFFOLD-TO-GODHOOD-PHASE0-AUDIT-2026 \u2014 ArcaneXus Phase 0: Honest Baseline Audit, Golden Thread Verification & Tier 0\u20137 Ascent Plan.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-SEVEN-CARD-SYSTEM-READING-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-SOCIAL-HUB-SHADOW-WEB-2026 \u2014 ArcaneXus Social Hub, Shadow Web Access Layer & Multi-Client Protocol Specification.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-SOFTWARE-INVENTORY-2026 \u2014 ArcaneXus Complete Software, Application, APK, Social Hub, Studio & Debian 13 Inventory.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-TRIPLE-FRONTIER-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-UNIFIED-THEORY-SIM-2026: 7-Epoch Unified Theory of Creation Simulation & Sovereign Licensing Specification.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-UNIVERSAL-CRYPTO-WALLET-2026.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-UPGRADE-ROADMAP-PHASE1-2026 \u2014 ArcaneXus Next Upgrade Roadmap, Phase 1 Baseline Audit & Galaxy XCover Golden Thread Execution.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC-ANX-WORKSPACE-SEPARATION-2026.md \u2014 Master Workspace Separation: Codebases, Scripts, Automations, Systems & Frameworks.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/SPEC_ANX_UNIFIED_MONOLITH_TREE_REV4.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "architecture/arcanexus_unified_simulator.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "models/arcanexus_expanded_models_sd_vault_v1.0.tar.gz"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "models/models_master_manifest.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/01_aetheric_icons_master.jpg"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/02_boot_eye_sequence_master.jpg"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/03_rune_frame_master.jpg"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/04_sovereign_mono_master.jpg"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/05_dragon_gravity_well_master.jpg"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_AI_Hub_v3.0_Signed.apk"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_Complete_Dell8700_Master_Build_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_Hub_v3.0_Signed.apk"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_Hub_v3.0_Signed.apk"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_OS_Complete_Codebase_v2026.10.22.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_OS_Complete_Local_Suite_v2.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_OS_Master.iso"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_Unified_System_Rev4_Master.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/ArcaneXus_VoidSpace_Verified_System_v1.0.tar.gz"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/SVP_2_0_UNIFIED_INTEGRATION_REPORT.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/anx_kernel_uki.efi"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus-morningstar-offline-package-v1.0.0.tar.gz"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus-platform-access_1.0.0_amd64.deb"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus-platform-access_1.0.0_amd64.deb"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_5_master_images_suite.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_5_master_images_suite_v2_high_detail.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_all_20_graphics_suite.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_complete_expansion_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_complete_hd_and_inventory_package_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_consolidated_master_release_v1.3.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_dell8700_8ai_partitions_8familiar_drives_final_iso_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_dell8700_final_milestone_m30_release_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_flagship_studio_and_cad.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_graphics_sov_ms_001.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_ios_initial_suite_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_living_digital_reality_dell8700_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_nexus_omninexus_hub_apk_suite_v3.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_oct28_bounties_and_remediation_suite_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_ontology_onestack_potel_merged_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_phone_proper_graphics_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_prime_omega_wallet_hud_audit_v1.2.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/arcanexus_social_hub_shadow_web_dell8700_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "release/my_complete_code_package.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "v1.0.0-RELEASE_Distribution/ArcaneXus OS v1.0.0-RELEASE \u2014 Master Release & Deployment Kit.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "v1.0.0-RELEASE_Distribution/ArcaneXus_OS_v1.0.0_Release_Setup_Kit.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "v1.0.0-RELEASE_Distribution/Software Pilot \u2014 Project Summary & Release Guide (v1.0.0).docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sync_hub/anx_github_pipeline_income_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sync_hub/anx_master_consolidation_v1.3_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sync_hub/autonomous_job_queue.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sync_hub/autonomous_worker_cycle_receipt.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sync_hub/sync_bundle_DELL_VOIDSPACE.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sync_hub/sync_bundle_XCOVER_PRO_EDGE.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sovsh/sovsh_bootstrap.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sovscript/ArcaneXus_12_Epics_Sovereign_Cycle.sov.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sovscript/ArcaneXus_CommitPipeline.sov.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sovscript/ArcaneXus_OneStack.sov.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sovscript/ArcaneXus_OntologyUnity001.sov.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "sovscript/sovscript_base_grammar.lark.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_architecture_completeness_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_cosmo_ledger_plotter.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_cosmo_sim_harness.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_daily_morning_briefing.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell8700_final_milestone_wrapup.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell8700_terminal_applet_installer.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell8700_vision_terminal_studio.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell8700_vision_terminal_studio.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell_autonomous_audit_and_sync.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell_autonomous_audit_and_sync.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell_knowledge_and_bounty_worker.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_dell_termux_unified_sync.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_integrated_offensive_intelligence.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_living_digital_reality_dell8700.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_living_digital_reality_os_iso_integrator.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_living_digital_reality_os_iso_integrator_v1_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_living_digital_reality_os_iso_integrator_v2_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_living_digital_reality_os_iso_integrator_v3_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_living_digital_reality_os_iso_integrator_v4_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_living_digital_reality_os_iso_integrator_v5_archived.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_master_consolidation_v1.3.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_milestone_roadmap_builder.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_nexus_omninexus_hub_apk_builder.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_offline_launch_orchestrator.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_onestack_potel_port1121_bridge.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_phase0_scaffold_to_godhood_audit.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_phase1_baseline_audit_and_golden_thread.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_prime_omega_laws_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_prime_omega_wallet_hud.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_program_arsenal.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_program_arsenal_v2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_program_arsenal_v3.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_program_arsenal_v4.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_program_arsenal_v4_1.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_program_arsenal_v5.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_program_arsenal_v5_1.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_readonly_inventory.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_readonly_inventory_audit.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_security_engine.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_seven_card_system_reading_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_software_inventory_engine.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_system_hacking_engine_rev2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_triple_frontier_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_uds_multiplexer_and_familiar_runners.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_unified_ontology_onestack_potel_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_unity_ontology_cycle.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_universal_crypto_wallet.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_wealth_and_pipeline_automator.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_wealth_and_pipeline_automator_v2_licensed.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_xcover_full_system_upgrade.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/anx_xcover_sd_model_expander.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/apply_arcanexus_termux_xcover.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_12_epics_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_bootable_system_v1.0.zip"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_complete_expansion_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_flagship_studio_and_cad.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_grimoire_compendium.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_ios_core.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_ios_core.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_ios_mobile_ui.html.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_mergeable_stack_social_hub.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_mergeable_stack_social_hub_rev2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_mergeable_stack_social_hub_rev3_voidspace.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_proper_interfaces_backend.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_reality_kernel_familiars.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_reality_kernel_familiars_v2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_unified_daemon.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/arcanexus_unified_integrator.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/build_arcanexus_dell8700_8ai_partitions_final_iso.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/build_arcanexus_dell8700_final_master_iso.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/build_arcanexus_hub_apk_termux.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/build_arcanexus_hub_apk_termux.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/build_arcanexus_hub_apk_termux.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/build_arcanexus_master_iso.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/enable_arcanexus_boot_on_restart.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/expand_models_to_xcover_sd.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/fix_ollama_haswell_avx2.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/forge.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/forge_all_arcane_images.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/forge_all_graphics.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/generate_anx_social_hub_shadow_web_dell8700.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/generate_anx_social_hub_shadow_web_dell8700.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/generate_arcanexus_termux_stack.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/generate_arcanexus_termux_stack.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/generate_arcanexus_termux_stack.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/generate_arcanexus_visual_suite.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/install_arcanexus_ios_debian13.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/launch_arcanexus_visual_boot_dell8700.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/make_iso.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/morningstar_governed_ai_v2.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/next_step_dell8700_phase3.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/next_step_dell8700_phase4.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/palette.json"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/phone_proper_forge.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/pixel7_termux_security_tester_and_hardener.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/scan_and_generate_dell8700.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/scan_disks.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/setup_xcover_morningstar_automations.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/setup_xcover_morningstar_automations_rev1_archived.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/sigil.svg"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/sovscript_onestack_runtime.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/test_arcanexus_ios_suite.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/test_complete_expansion_suite.py"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/voidspace_filesystem_cleanup_and_boot.sh"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "source/wiki_mermaid_ingestor.py.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "wiki_offline_library/OFFLINE_WIKI_COMPENDIUM_2026_10_22.md.docx"
+    },
+    {
+      "source": "REMOTE_MASTER_INDEX",
+      "path": "wiki_offline_library/_Master_Wiki_Offline_Library_Index.md.docx"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "ARCANEXUS_MILESTONE_CHECKLIST_20261026.md"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "ARCANEXUS_MILESTONE_CHECKLIST_20261027.md.docx"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/ANX_MASTER_RECEIPT_20261026.json"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/ArcaneXus_OneStack.sov"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/COVEN_EXECUTIVE_PILOT_BRIEF_2026.md"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/LICENSE_SOV_MS_001.md"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/SHA256SUMS.txt"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/anx_watchdog.sh"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/arcanexus_ios_core.py"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/arcanexus_ios_mobile_ui.html"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/edge_ledger.jsonl"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/sovscript_onestack_runtime.py"
+    },
+    {
+      "source": "REMOTE_MIRROR_INDEX",
+      "path": "20261026_XCover_Unified/verify_v3_live.py"
+    }
+  ]
+}

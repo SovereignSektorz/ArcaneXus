@@ -1,0 +1,9 @@
+#!/data/data/com.termux/files/usr/bin/sh
+if [ "$#" -lt 1 ]; then
+  echo "usage: thetascript PROGRAM.theta [--commit] [--dry-run] [--no-converge]" >&2
+  exit 2
+fi
+program="$1"
+shift
+exec python3 "$HOME/ArcaneXus/runtime/arcanexus_language_runtime.py" \
+  run "$program" --language theta "$@"

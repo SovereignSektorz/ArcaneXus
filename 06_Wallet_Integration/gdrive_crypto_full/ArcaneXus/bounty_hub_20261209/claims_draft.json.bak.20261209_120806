@@ -1,0 +1,770 @@
+{
+  "claims": [
+    {
+      "id": "bounty-gohybrid-moonshot-tier0-ast-186",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/release/completed_bounties/bounty-gohybrid-moonshot-tier0-ast-186/t7_execution_receipt.json",
+      "amount": "500.00 USD",
+      "wallet_or_rail": "0xdd0db373783b2AF09788A2720c87367344e8C282",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/186",
+      "rail_type": "bounty_claim_packet",
+      "instructions": "Submit claim for gdrive_receipt gdrive_staged/ArcaneXus/release/completed_bounties/bounty-gohybrid-moonshot-tier0-ast-186/t7_execution_receipt.json (500.00 USD) to 0xdd0db373783b2AF09788A2720c87367344e8C282 with proof https://github.com/limitlessprojects/Go-Hybrid/issues/186.",
+      "generated_at": "2026-12-09T15:30:47Z"
+    },
+    {
+      "id": "bounty-rustchain-utxo-sqlite-audit-2819",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/release/completed_bounties/bounty-rustchain-utxo-sqlite-audit-2819/t7_execution_receipt.json",
+      "amount": "200.00 USD",
+      "wallet_or_rail": "RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82",
+      "proof_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
+      "rail_type": "bounty_claim_packet",
+      "instructions": "Submit claim for gdrive_receipt gdrive_staged/ArcaneXus/release/completed_bounties/bounty-rustchain-utxo-sqlite-audit-2819/t7_execution_receipt.json (200.00 USD) to RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82 with proof https://github.com/Scottcjn/rustchain-bounties/issues/2819.",
+      "generated_at": "2026-12-09T15:30:47Z"
+    },
+    {
+      "id": "gh-bounty-4871616562",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/release/completed_bounties/gh-bounty-4871616562/t7_execution_receipt.json",
+      "amount": "25.00 USD",
+      "wallet_or_rail": "0xdd0db373783b2AF09788A2720c87367344e8C282",
+      "proof_url": "https://github.com/Vikingr2023/awesome-agent-bounties/issues/265",
+      "rail_type": "bounty_claim_packet",
+      "instructions": "Submit claim for gdrive_receipt gdrive_staged/ArcaneXus/release/completed_bounties/gh-bounty-4871616562/t7_execution_receipt.json (25.00 USD) to 0xdd0db373783b2AF09788A2720c87367344e8C282 with proof https://github.com/Vikingr2023/awesome-agent-bounties/issues/265.",
+      "generated_at": "2026-12-09T15:30:47Z"
+    },
+    {
+      "id": "gh-bounty-4872820644",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/release/completed_bounties/gh-bounty-4872820644/t7_execution_receipt.json",
+      "amount": "25.00 USD",
+      "wallet_or_rail": "0xdd0db373783b2AF09788A2720c87367344e8C282",
+      "proof_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/494",
+      "rail_type": "bounty_claim_packet",
+      "instructions": "Submit claim for gdrive_receipt gdrive_staged/ArcaneXus/release/completed_bounties/gh-bounty-4872820644/t7_execution_receipt.json (25.00 USD) to 0xdd0db373783b2AF09788A2720c87367344e8C282 with proof https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/494.",
+      "generated_at": "2026-12-09T15:30:47Z"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "RC-2819",
+      "platform": "RustChain",
+      "ref": "#2819",
+      "amount": "35 RTC",
+      "wallet_or_rail": "RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82",
+      "proof_url": "https://github.com/Scottcjn/Rustchain/pull/8597",
+      "status": "pending_merge",
+      "notes": "Rework pending merge before payout verification"
+    },
+    {
+      "id": "GH-4408",
+      "platform": "Go-Hybrid",
+      "ref": "#4408",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "pending_triage",
+      "notes": "Submission pending triage"
+    },
+    {
+      "id": "GI-2819",
+      "platform": "GitHub",
+      "ref": "#2819",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "imported",
+      "notes": "#2819"
+    },
+    {
+      "id": "RCPT-33267fedbd",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/ledger/valuation_automation_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "valuation_automation_receipt | receipt=gdrive_staged/ArcaneXus/ledger/valuation_automation_receipt.json"
+    },
+    {
+      "id": "RCPT-9a9adf3cbb",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_architecture_completeness_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "anx_architecture_completeness_receipt | receipt=gdrive_staged/ArcaneXus/logs/anx_architecture_completeness_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-MILESTONE-ROADMAP-DELL8-7bd65285d3",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_dell8700_31_milestone_verification_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-MILESTONE-ROADMAP-DELL8700-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_dell8700_31_milestone_verification_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-DELL8700-8AI-PARTITIONS-ec185f033d",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_dell8700_8ai_partitions_8familiar_drives_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-DELL8700-8AI-PARTITIONS-FINAL-ISO-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_dell8700_8ai_partitions_8familiar_drives_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-DELL8700-FINAL-MILESTON-c5bce77122",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_dell8700_final_milestone_m30_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-DELL8700-FINAL-MILESTONE-M30-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_dell8700_final_milestone_m30_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-DELL8700-TERMINAL-APPLE-07341a4eb7",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_dell8700_terminal_applet_autostart_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-DELL8700-TERMINAL-APPLET-AUTOSTART-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_dell8700_terminal_applet_autostart_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-DELL-AUTONOMOUS-AUDIT-D-1fc0b788c9",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_dell_autonomous_audit_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-DELL-AUTONOMOUS-AUDIT-DAEMON-2026-REV2 | receipt=gdrive_staged/ArcaneXus/logs/anx_dell_autonomous_audit_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-DELL-TERMUX-UNIFIED-SYN-dc47aacf9a",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_dell_termux_unified_sync_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-DELL-TERMUX-UNIFIED-SYNC-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_dell_termux_unified_sync_receipt.json"
+    },
+    {
+      "id": "RCPT-c573e8d5e1",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_directive_audit_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "anx_directive_audit_receipt | receipt=gdrive_staged/ArcaneXus/logs/anx_directive_audit_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-IOS-FLAGSHIP-V3-2026-c964a31b7f",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_edge_v3_flagship_verification_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-IOS-FLAGSHIP-V3-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_edge_v3_flagship_verification_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-GITHUB-PIPELINE-INCOME--32a26ee471",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_github_pipeline_income_receipt.json",
+      "amount": "recent_verified_fiat_receipt_usd=5.00 USD; near_term_github_bounties_est_usd=1055.00 USD; near_term_rustchain_est_rtc=50.00 RTC; medium_term_paid_articles_est_usd=1900.00 USD",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-GITHUB-PIPELINE-INCOME-SUMMARY-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_github_pipeline_income_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-HUB-APK-TERMUX-2026-REV-3ad257c504",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_hub_apk_termux_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-HUB-APK-TERMUX-2026-REV3 | receipt=gdrive_staged/ArcaneXus/logs/anx_hub_apk_termux_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-LIVING-DIGITAL-REALITY--2980de8d57",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_linux_platform_access_18gate_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-LIVING-DIGITAL-REALITY-OS-ISO-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_linux_platform_access_18gate_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-LIVING-DIGITAL-REALITY--198661f0af",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_living_digital_reality_live_voidspace_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-LIVING-DIGITAL-REALITY-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_living_digital_reality_live_voidspace_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-LIVING-DIGITAL-REALITY--e9752d651b",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_living_digital_reality_os_iso_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-LIVING-DIGITAL-REALITY-OS-ISO-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_living_digital_reality_os_iso_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-LIVING-DIGITAL-REALITY--b9489d8998",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_living_digital_reality_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-LIVING-DIGITAL-REALITY-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_living_digital_reality_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-MASTER-CONSOLIDATION-20-dc398821a0",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_master_consolidation_v1.3_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-MASTER-CONSOLIDATION-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_master_consolidation_v1.3_receipt.json"
+    },
+    {
+      "id": "RCPT-4e6a615939",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_mergeable_stack_social_hub_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "anx_mergeable_stack_social_hub_receipt | receipt=gdrive_staged/ArcaneXus/logs/anx_mergeable_stack_social_hub_receipt.json"
+    },
+    {
+      "id": "RCPT-2f4c5b6e4f",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_mergeable_stack_social_hub_receipt_rev2.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "anx_mergeable_stack_social_hub_receipt_rev2 | receipt=gdrive_staged/ArcaneXus/logs/anx_mergeable_stack_social_hub_receipt_rev2.json"
+    },
+    {
+      "id": "SPEC-ANX-NEXUS-OMNINEXUS-HUB-APK-ff7ebea17b",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_nexus_omninexus_hub_apk_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-NEXUS-OMNINEXUS-HUB-APK-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_nexus_omninexus_hub_apk_receipt.json"
+    },
+    {
+      "id": "RCPT-ab631850b6",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_offensive_intelligence_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "t7_commit_verified",
+      "notes": "anx_offensive_intelligence_receipt | receipt=gdrive_staged/ArcaneXus/logs/anx_offensive_intelligence_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-ONTOLOGY-ONESTACK-MERGE-ef0cac5206",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_ontology_onestack_merge_receipt_ml018.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "merged_verified_bitwise_coherent",
+      "notes": "SPEC-ANX-ONTOLOGY-ONESTACK-MERGED-RT-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_ontology_onestack_merge_receipt_ml018.json"
+    },
+    {
+      "id": "SPEC-ANX-SCAFFOLD-TO-GODHOOD-PHA-1f326bebb8",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_phase0_scaffold_to_godhood_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-SCAFFOLD-TO-GODHOOD-PHASE0-AUDIT-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_phase0_scaffold_to_godhood_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-UPGRADE-ROADMAP-PHASE1--156b5eb531",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_phase1_golden_thread_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-UPGRADE-ROADMAP-PHASE1-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_phase1_golden_thread_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-PRIME-OMEGA-LAWS-2026-69aa62492c",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_prime_omega_laws_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "ArcaneXus Prime \u03a9 \u2014 The Twelve Core Laws & The Law of Verified Sovereign Coherence | receipt=gdrive_staged/ArcaneXus/logs/anx_prime_omega_laws_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-PRIME-OMEGA-WALLET-HUD--f0f807b1b6",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_prime_omega_wallet_hud_audit_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-PRIME-OMEGA-WALLET-HUD-AUDIT-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_prime_omega_wallet_hud_audit_receipt.json"
+    },
+    {
+      "id": "RCPT-1b66c1fcfd",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_seven_card_system_reading_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "anx_seven_card_system_reading_receipt | receipt=gdrive_staged/ArcaneXus/logs/anx_seven_card_system_reading_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-SOCIAL-HUB-SHADOW-WEB-2-8cd427ee87",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_social_hub_shadow_web_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-SOCIAL-HUB-SHADOW-WEB-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_social_hub_shadow_web_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-SOFTWARE-INVENTORY-2026-dc259f3f08",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_software_inventory_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-SOFTWARE-INVENTORY-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_software_inventory_receipt.json"
+    },
+    {
+      "id": "RCPT-78639ea5ca",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_system_hacking_engine_rev2_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "t7_commit_verified",
+      "notes": "anx_system_hacking_engine_rev2_receipt | receipt=gdrive_staged/ArcaneXus/logs/anx_system_hacking_engine_rev2_receipt.json"
+    },
+    {
+      "id": "RCPT-a794a028f8",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_triple_frontier_verification_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "anx_triple_frontier_verification_receipt | receipt=gdrive_staged/ArcaneXus/logs/anx_triple_frontier_verification_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-UNIVERSAL-CRYPTO-WALLET-1915844cf6",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_universal_crypto_wallet_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-UNIVERSAL-CRYPTO-WALLET-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_universal_crypto_wallet_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-SOFTWARE-INVENTORY-2026-887a9c1980",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_voidspace_live_verified_inventory_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-SOFTWARE-INVENTORY-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_voidspace_live_verified_inventory_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-XCOVER-FULL-UPGRADE-202-d5d4a7900e",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_xcover_full_system_upgrade_receipt.json",
+      "amount": "b2b_pending_proposals_usd=160000.00 USD; near_mid_pending_pipeline_usd=3455.00 USD; settled_paid_to_date_usd=5.00 USD",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-XCOVER-FULL-UPGRADE-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_xcover_full_system_upgrade_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-XCOVER-SD-MODELS-2026-e0541a5074",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/anx_xcover_sd_models_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-XCOVER-SD-MODELS-2026 | receipt=gdrive_staged/ArcaneXus/logs/anx_xcover_sd_models_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-EPIC-CYCLE-001-e0e5bac3da",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/arcanexus_12_epics_verification_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "all_12_epics_compiled_and_verified",
+      "notes": "SPEC-ANX-EPIC-CYCLE-001 | receipt=gdrive_staged/ArcaneXus/logs/arcanexus_12_epics_verification_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-PROPER-INTERFACES-2026-8915565c42",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/arcanexus_proper_interfaces_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-PROPER-INTERFACES-2026 | receipt=gdrive_staged/ArcaneXus/logs/arcanexus_proper_interfaces_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-DELL-AUTONOMOUS-KNOWLED-2a04f43403",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/autonomous_worker_cycle_receipt.json",
+      "amount": "total_verified_payout_pipeline_usd=1750.00 USD; payout_usd=500.00 USD; payout_usd=500.00 USD; payout_usd=400.00 USD",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-DELL-AUTONOMOUS-KNOWLEDGE-AND-BOUNTY-ENGINE-2026 | receipt=gdrive_staged/ArcaneXus/logs/autonomous_worker_cycle_receipt.json"
+    },
+    {
+      "id": "RCPT-c058b9e892",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/dell8700_phase3_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "dell8700_phase3_receipt | receipt=gdrive_staged/ArcaneXus/logs/dell8700_phase3_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-MS-GOVERNED-AI-2026-V2-139407e789",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/morningstar_governed_ai_v2_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-MS-GOVERNED-AI-2026-V2 | receipt=gdrive_staged/ArcaneXus/logs/morningstar_governed_ai_v2_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-OCT28-AUTONOMOUS-REMEDI-1ed3c342e8",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/t7_oct28_remediation_and_bounties_receipt.json",
+      "amount": "new_bounty_pipeline_completed_usd=1100.00 USD; cumulative_dell_bounty_pipeline_completed_usd=2900.00 USD; payout_usd=500.00 USD; payout_usd=300.00 USD",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-OCT28-AUTONOMOUS-REMEDIATION-AND-BOUNTIES-2026 | receipt=gdrive_staged/ArcaneXus/logs/t7_oct28_remediation_and_bounties_receipt.json"
+    },
+    {
+      "id": "RCPT-0656a45f4b",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/xcover_pro_ollama_live_and_vm88_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "xcover_pro_ollama_live_and_vm88_receipt | receipt=gdrive_staged/ArcaneXus/logs/xcover_pro_ollama_live_and_vm88_receipt.json"
+    },
+    {
+      "id": "RCPT-f1b776c9fc",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/xcover_pro_phase1_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "xcover_pro_phase1_receipt | receipt=gdrive_staged/ArcaneXus/logs/xcover_pro_phase1_receipt.json"
+    },
+    {
+      "id": "RCPT-d68aa909ad",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/xcover_pro_phase3_mesh_bridge_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "xcover_pro_phase3_mesh_bridge_receipt | receipt=gdrive_staged/ArcaneXus/logs/xcover_pro_phase3_mesh_bridge_receipt.json"
+    },
+    {
+      "id": "RCPT-0392d877ae",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/xcover_pro_sd_vault_verified_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "xcover_pro_sd_vault_verified_receipt | receipt=gdrive_staged/ArcaneXus/logs/xcover_pro_sd_vault_verified_receipt.json"
+    },
+    {
+      "id": "RCPT-1794a6209e",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/logs/xcover_pro_sovsh_and_distill_l18_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "xcover_pro_sovsh_and_distill_l18_receipt | receipt=gdrive_staged/ArcaneXus/logs/xcover_pro_sovsh_and_distill_l18_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-GITHUB-PIPELINE-INCOME--b9c8e5db18",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/sync_hub/anx_github_pipeline_income_receipt.json",
+      "amount": "recent_verified_fiat_receipt_usd=5.00 USD; near_term_github_bounties_est_usd=1055.00 USD; near_term_rustchain_est_rtc=50.00 RTC; medium_term_paid_articles_est_usd=1900.00 USD",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-GITHUB-PIPELINE-INCOME-SUMMARY-2026 | receipt=gdrive_staged/ArcaneXus/sync_hub/anx_github_pipeline_income_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-MASTER-CONSOLIDATION-20-c93134da80",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/sync_hub/anx_master_consolidation_v1.3_receipt.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-MASTER-CONSOLIDATION-2026 | receipt=gdrive_staged/ArcaneXus/sync_hub/anx_master_consolidation_v1.3_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-DELL-AUTONOMOUS-KNOWLED-9a45fc79a2",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/ArcaneXus/sync_hub/autonomous_worker_cycle_receipt.json",
+      "amount": "total_verified_payout_pipeline_usd=1800.00 USD; payout_usd=25.00 USD; payout_usd=25.00 USD",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-DELL-AUTONOMOUS-KNOWLEDGE-AND-BOUNTY-ENGINE-2026 | receipt=gdrive_staged/ArcaneXus/sync_hub/autonomous_worker_cycle_receipt.json"
+    },
+    {
+      "id": "SPEC-ANX-HUB-APK-TERMUX-2026-88e087982c",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/history info/anx_hub_apk_termux_receipt_v1_superseded.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-HUB-APK-TERMUX-2026 | receipt=gdrive_staged/history info/anx_hub_apk_termux_receipt_v1_superseded.json"
+    },
+    {
+      "id": "SPEC-ANX-HUB-APK-TERMUX-2026-560d1ae6d1",
+      "platform": "gdrive_receipt",
+      "ref": "gdrive_staged/history info/anx_hub_apk_termux_receipt_v2_superseded.json",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "",
+      "status": "receipt_logged",
+      "notes": "SPEC-ANX-HUB-APK-TERMUX-2026 | receipt=gdrive_staged/history info/anx_hub_apk_termux_receipt_v2_superseded.json"
+    },
+    {
+      "id": "PR-4",
+      "platform": "SovereignSektorz/ArcaneXus",
+      "ref": "#4",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/SovereignSektorz/ArcaneXus/pull/4",
+      "status": "merged",
+      "notes": "Add authoritative ArcaneXus audit module"
+    },
+    {
+      "id": "PR-3",
+      "platform": "SovereignSektorz/ArcaneXus",
+      "ref": "#3",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/SovereignSektorz/ArcaneXus/pull/3",
+      "status": "merged",
+      "notes": "Add XCover runtime, telemetry, and knowledge gates"
+    },
+    {
+      "id": "PR-2",
+      "platform": "SovereignSektorz/ArcaneXus",
+      "ref": "#2",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/SovereignSektorz/ArcaneXus/pull/2",
+      "status": "open",
+      "notes": "Add read-only ArcaneXus operations controller"
+    },
+    {
+      "id": "PR-1",
+      "platform": "SovereignSektorz/ArcaneXus",
+      "ref": "#1",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/SovereignSektorz/ArcaneXus/pull/1",
+      "status": "open",
+      "notes": "Add rootless CANON mobile throne verifier"
+    },
+    {
+      "id": "PR-2268",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#2268",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2268",
+      "status": "closed",
+      "notes": "fix(hy-check): enforce T22 const-write checks on indirect callees, struct-field fn ptrs, and pointer/non-ident slice pop (Fixes #2267)"
+    },
+    {
+      "id": "PR-8597",
+      "platform": "Scottcjn/Rustchain",
+      "ref": "#8597",
+      "amount": "",
+      "wallet_or_rail": "RTCd5efe35b2242b666c6bcbca175beb97e0301fe99",
+      "proof_url": "https://github.com/Scottcjn/Rustchain/pull/8597",
+      "status": "open",
+      "notes": "[UTXO-BUG] Fix dual-write sender change mirror poisoning, self-transfer lockout, and mempool omitted-timestamp claim mismatch (bounty #2819)"
+    },
+    {
+      "id": "PR-2244",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#2244",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2244",
+      "status": "closed",
+      "notes": "test(hy-check): add Tier-0 static loan & destination root regression suite (#186)"
+    },
+    {
+      "id": "PR-17147",
+      "platform": "Scottcjn/rustchain-bounties",
+      "ref": "#17147",
+      "amount": "",
+      "wallet_or_rail": "RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82",
+      "proof_url": "https://github.com/Scottcjn/rustchain-bounties/pull/17147",
+      "status": "closed",
+      "notes": "feat(audit): add SQLite WAL UTXO dual-write & chain-ID replay harness (#2819)"
+    },
+    {
+      "id": "PR-2181",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#2181",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2181",
+      "status": "open",
+      "notes": "fix(hy-check): resolve non-ident destination roots in T22 and O5.2 call-store tracking (#2180)"
+    },
+    {
+      "id": "PR-2175",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#2175",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2175",
+      "status": "open",
+      "notes": "fix(hy-check): resolve non-ident handle roots in A2 borrow and view loans (#2174)"
+    },
+    {
+      "id": "PR-2173",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#2173",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2173",
+      "status": "closed",
+      "notes": "fix(hy-check): enforce non-owned origin and non-ident roots on CallMode::Consume (#2172)"
+    },
+    {
+      "id": "PR-2171",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#2171",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/2171",
+      "status": "open",
+      "notes": "fix(hy-check): enforce OwnHandle field-move roots and index uses (#2170)"
+    },
+    {
+      "id": "PR-1994",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#1994",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1994",
+      "status": "open",
+      "notes": "fix(hy-emit): handle parenthesized zero-result ?, select header ?, &(x), and elided map key structs (#1993)"
+    },
+    {
+      "id": "PR-1992",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#1992",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1992",
+      "status": "closed",
+      "notes": "fix(hy-emit): unwrap Expr::Paren on Expr::Field callees across emit_call and hoist_tries_call (#1991)"
+    },
+    {
+      "id": "PR-1990",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#1990",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1990",
+      "status": "open",
+      "notes": "fix(hy-emit): unwrap Expr::Paren across emit_call N5 new, conversions, set builtins, and pointer auto-addressing (#1989)"
+    },
+    {
+      "id": "PR-1988",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#1988",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1988",
+      "status": "open",
+      "notes": "fix(hy-check): enforce Rule N1 (HYB-E4001) in check_composite_nils across map keys, paren arrays, generics, move, and some (#1987)"
+    },
+    {
+      "id": "PR-1986",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#1986",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1986",
+      "status": "open",
+      "notes": "fix(hy-check): enforce bidirectional type invariance inside composite constructors and copy(dst, src) (#1985)"
+    },
+    {
+      "id": "PR-1982",
+      "platform": "limitlessprojects/Go-Hybrid",
+      "ref": "#1982",
+      "amount": "",
+      "wallet_or_rail": "",
+      "proof_url": "https://github.com/limitlessprojects/Go-Hybrid/pull/1982",
+      "status": "open",
+      "notes": "spike(wildcard): MMU-Sealed Zero-Copy PageArena[T] benchmark & SIGSEGV trap proof (#1978)"
+    }
+  ]
+}

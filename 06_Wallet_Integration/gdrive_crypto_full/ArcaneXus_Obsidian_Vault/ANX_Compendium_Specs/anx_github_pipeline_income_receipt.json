@@ -1,0 +1,50 @@
+{
+  "spec_id": "SPEC-ANX-GITHUB-PIPELINE-INCOME-SUMMARY-2026",
+  "authority": "Michael Joseph Sandford (Human Node 1121 ROOT / SOV-MS-001 / SurDemise)",
+  "master_seal": "1121110710060318",
+  "generated_at_local": "2026-10-29T12:38:37-04:00",
+  "law_i_primacy_of_reality_audit": {
+    "actual_rewarded_bounty_usd_to_date": 0.0,
+    "actual_rewarded_rtc_to_date": 0.0,
+    "recent_verified_fiat_receipt_usd": 5.0,
+    "recent_verified_fiat_source": "Cash App payment from Michelle Sandford (2026-10-28, Thread 1a1830db3f4f6579)",
+    "spendable_evm_wallet_address": "0xdd0db373783b2AF09788A2720c87367344e8C282",
+    "spendable_rtc_wallet_address": "RTCcaece697b88c529929e235601b4d6e38158e76f3",
+    "spendable_rtc_ed25519_pubkey": "364c266f8ed2b739a7fbb006e8a9c37ff44cdf71d336893ec9eb0e5f16e341b0",
+    "local_private_key_vault_path": "/home/michael_sandford/.arcanexus/universal_wallet/vault/spendable_keys_export.json"
+  },
+  "summary_counts": {
+    "total_submitted_work_pieces": 26,
+    "active_external_submissions": 21,
+    "github_external_bounty_prs_open": 11,
+    "github_bot_land_candidate_prs": 7,
+    "github_pending_shepherd_prs": 3,
+    "github_rustchain_bcos_labeled_prs": 1,
+    "paid_article_pitches_active": 6,
+    "paid_article_pitches_declined": 1,
+    "b2b_municipal_proposals_delivered": 4,
+    "internal_repo_prs": 4
+  },
+  "estimated_pipeline_value": {
+    "near_term_github_bounties_est_usd": 1055.0,
+    "near_term_rustchain_est_rtc": 50.0,
+    "medium_term_paid_articles_est_usd": 1900.0,
+    "long_term_b2b_pilots_est_usd": 160000.0,
+    "total_short_and_medium_term_est_usd": 2955.0
+  },
+  "local_dell_file_links": {
+    "completed_jobs_root": "/home/michael_sandford/ArcaneXus/completed_jobs",
+    "kestra_article_package": "/home/michael_sandford/ArcaneXus/completed_jobs/article-kestra-dag-shm-orchestration-2026",
+    "signoz_article_package": "/home/michael_sandford/ArcaneXus/completed_jobs/article-signoz-ebpf-otel-sqlite-2026",
+    "finmind_gdpr_package_archived_upstream": "/home/michael_sandford/ArcaneXus/completed_jobs/bounty-finmind-gdpr-sqlite-export-76",
+    "gohybrid_186_package": "/home/michael_sandford/ArcaneXus/completed_jobs/bounty-gohybrid-moonshot-tier0-ast-186/t7_execution_receipt.json",
+    "rustchain_2819_package": "/home/michael_sandford/ArcaneXus/completed_jobs/bounty-rustchain-utxo-sqlite-audit-2819/t7_execution_receipt.json",
+    "rustchain_live_pr_regression_test": "/home/michael_sandford/ArcaneXus/pr_submissions/Rustchain/node/test_utxo_2819_dualwrite_change_and_mempool_ts.py",
+    "spendable_keys_vault": "/home/michael_sandford/.arcanexus/universal_wallet/vault/spendable_keys_export.json",
+    "daily_morning_briefing_script": "/home/michael_sandford/ArcaneXus/source/anx_daily_morning_briefing.py",
+    "daily_morning_briefing_markdown": "/home/michael_sandford/ArcaneXus/logs/DAILY_MORNING_BRIEFING.md",
+    "pipeline_income_receipt_json": "/home/michael_sandford/ArcaneXus/logs/anx_github_pipeline_income_receipt.json"
+  },
+  "t7_commit_sha256": "506037be4a085858b845742e0273aae52d4675b35c2ab9eca6fd9157c87050fa",
+  "potel_hmac_sha256": "78049afc3d93906fd3af4dc2af9da5d30cb9804e90cb0d0f7a8a297ea9f83b09"
+}

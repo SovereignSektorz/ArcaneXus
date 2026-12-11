@@ -1,0 +1,33 @@
+{
+  "authority": "Michael Joseph Sandford (1121 ROOT / SOV-MS-001 / SurDemise \u2014 100% Sole Owner & Operator)",
+  "conflict_id": "CR-034",
+  "detected_node_role": "XCOVER_PRO_EDGE",
+  "install_summary": {
+    "status": "ALREADY_INSTALLED"
+  },
+  "master_seal": "1121110710060318",
+  "merge_ledger_id": "ML-2026-10-27-034",
+  "potel_hmac_sha256": "a88fefe8520591d577c72e01d75dcf9555dec6c6b24792ab2ddff0a138418fcd",
+  "receipt_sha256": "80b812f6a9dd473bfe1cb67b43835c34a483a7f2771a9452beb96792bab6b8e1",
+  "spec_id": "SPEC-ANX-DELL-TERMUX-UNIFIED-SYNC-2026",
+  "svp20_gates_passed": "6/6 PASS",
+  "sync_cycle_summary": {
+    "cloud_relay_synced": true,
+    "local_bundle_hmac": "008fae1e8a9080f73a9962a165cd8d76682159967051962a1e4e621ba94a26ae",
+    "node_role": "XCOVER_PRO_EDGE",
+    "offline_queue_depth": 5,
+    "peer_bundle_reconciled": {
+      "reason": "Already applied SYNC-DELL_VOIDSPACE-1795536154020",
+      "status": "SKIPPED_DUPLICATE"
+    },
+    "peer_probe": {
+      "peer_ip": null,
+      "peer_port": null,
+      "reachable": false,
+      "transport": "CLOUD_RCLONE_RELAY"
+    },
+    "rclone_remote": "gdrive:",
+    "spec_id": "SPEC-ANX-DELL-TERMUX-UNIFIED-SYNC-2026",
+    "timestamp_utc": "2026-12-02T03:59:12.564671+00:00"
+  }
+}

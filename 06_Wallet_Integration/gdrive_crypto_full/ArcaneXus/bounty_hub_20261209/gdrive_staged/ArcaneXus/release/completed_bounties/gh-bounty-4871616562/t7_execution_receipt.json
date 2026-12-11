@@ -1,0 +1,30 @@
+{
+  "spec_id": "SPEC-ANX-DELL-AUTONOMOUS-KNOWLEDGE-AND-BOUNTY-ENGINE-2026",
+  "job_id": "gh-bounty-4871616562",
+  "title": "[weilixiong/TentOfTrials] [$25 BOUNTY] [Python] Add independent log parser fixtures",
+  "job_type": "CODE_BOUNTY",
+  "target_url": "https://github.com/Vikingr2023/awesome-agent-bounties/issues/265",
+  "payout_usd": 25.0,
+  "ai_council_partition": "01_executive",
+  "familiar_drive": "drive_03_forge",
+  "enforced_lease_ttl_sec": 300,
+  "rag_chunks_used": [
+    "urn:anx:unity:cas:8e3332d1f0b2523e",
+    "urn:anx:unity:cas:27ed03e8f2818071",
+    "urn:anx:unity:cas:25a55a514ce70bef",
+    "urn:anx:unity:cas:f4bb81ba41a46dc1",
+    "urn:anx:unity:cas:ebeea1c55b754c51"
+  ],
+  "sandbox_test_passed": true,
+  "sandbox_test_output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK",
+  "t1_pre_digest": "ee23a0b1e690606606d35e58f9ab4c8a902440cf166bc8a0a58f86ef5b155280",
+  "t1_ast_guard": "T1_AST_GUARD_PASS",
+  "t3_delta_lambda": 0.000447,
+  "t5_post_digest": "dd46d36c556caa9e4a6198cd7b2838acbd401d73bec7d1d5c6e90f850cdfeff4",
+  "t7_commit_digest": "dd46d36c556caa9e4a6198cd7b2838acbd401d73bec7d1d5c6e90f850cdfeff4",
+  "t5_equals_t7": true,
+  "status": "COMPLETED_VERIFIED",
+  "primary_deliverable_path": "/home/michael_sandford/ArcaneXus/completed_jobs/gh-bounty-4871616562/solution.py",
+  "completed_utc": "2026-10-28T06:23:52.891330+00:00",
+  "potel_hmac_sha256": "267e03c2bdfff4e67ce38c140618c0d2b99daf3234a29d3efda914b7916e9897"
+}

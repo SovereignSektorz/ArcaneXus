@@ -1,0 +1,426 @@
+{
+  "node": "1121 ROOT",
+  "identity": "SOV-MS-001",
+  "primaryMetaMask": "0x173E4467356c13682fDeb1f512A0d3cD5BFFBA11",
+  "lastScan": "2026-12-10T02:30:17Z",
+  "nonZero": [
+    "Audit Wallet 6 (Funded ETH/Base) (0xC345C07229307d4f1c7935aD2cAe48e390215808) | Ethereum: 0.000403 ETH",
+    "Audit Wallet 6 (Funded ETH/Base) (0xC345C07229307d4f1c7935aD2cAe48e390215808) | Ethereum: 22.979781 USDC",
+    "Audit Wallet 6 (Funded ETH/Base) (0xC345C07229307d4f1c7935aD2cAe48e390215808) | Polygon: 0.000000 POL",
+    "Audit Wallet 6 (Funded ETH/Base) (0xC345C07229307d4f1c7935aD2cAe48e390215808) | Base: 0.000163 ETH",
+    "Audit Wallet 5 (Funded Base USDC) (0xAbc2C3DAfFa4c1963299DA225c25f2aa7d4ddf62) | Base: 4.100000 USDC",
+    "RTC RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69 | RustChain: 46.0 RTC"
+  ],
+  "evm": {
+    "0x173E4467356c13682fDeb1f512A0d3cD5BFFBA11": {
+      "label": "MetaMask Prime (1121 ROOT)",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0xC345C07229307d4f1c7935aD2cAe48e390215808": {
+      "label": "Audit Wallet 6 (Funded ETH/Base)",
+      "chains": {
+        "0x1": {
+          "native": 0.000403162745788411,
+          "tokens": {
+            "USDC": 22.979781,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 1.47e-13,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.000162722645824647,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0xAbc2C3DAfFa4c1963299DA225c25f2aa7d4ddf62": {
+      "label": "Audit Wallet 5 (Funded Base USDC)",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 4.1,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0xdd0db373783b2AF09788A2720c87367344e8C282": {
+      "label": "Spendable Bounty EVM (Go-Hybrid)",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0x150818606b7cfef3d6acc408009e9878ff34db61": {
+      "label": "Audit Wallet 3",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0x55082a8499f65336222668167c5045561591ed9b": {
+      "label": "Check Wallet 4",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0x53Db454a5eac9e42618d4405C92F463A8A562776": {
+      "label": "Check Wallet 7",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0xF56366Ed5731A5d424e686eb594FC8982BcEbbe1": {
+      "label": "Transfer Payout Wallet 8",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0x85A19c533C87CcbF9459b609C05c733BF189890e": {
+      "label": "Base USDC Fallback Wallet 9",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    },
+    "0x4E248Ba82B6f8A6D6a3EFfF48dFE402a8e6d01e3": {
+      "label": "Recovered Transfer Wallet",
+      "chains": {
+        "0x1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDT": 0.0,
+            "DAI": 0.0
+          }
+        },
+        "0x89": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDC.e": 0.0
+          }
+        },
+        "0x2105": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0,
+            "USDbC": 0.0
+          }
+        },
+        "0xa4b1": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        },
+        "0xa": {
+          "native": 0.0,
+          "tokens": {
+            "USDC": 0.0
+          }
+        }
+      }
+    }
+  },
+  "rustchain": {
+    "RTCcaece697b88c529929e235601b4d6e38158e76f3": {
+      "amount_i64": 0,
+      "amount_rtc": 0.0,
+      "miner_id": "RTCcaece697b88c529929e235601b4d6e38158e76f3"
+    },
+    "RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82": {
+      "amount_i64": 0,
+      "amount_rtc": 0.0,
+      "miner_id": "RTCf9a203ecaa53eea0f5e2f0ec9cba10e73a4fff82"
+    },
+    "RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69": {
+      "amount_i64": 46000000,
+      "amount_rtc": 46.0,
+      "miner_id": "RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69"
+    }
+  },
+  "solana": {
+    "BGNQH4e8YjVVmarFmwng7Ja8tf7GuBYTua6znxZhSxgo": 0.0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ai_council_partitions": 8,
+  "applet_state": {
+    "active_mode": "Prime",
+    "boot_count": 1,
+    "central_info_dir": "/mnt/infinity_central_info",
+    "delta_lambda": 0.00142,
+    "iso_sha256": "648967ccbed0cd46c21d7868ea9fc0c3fa8b4fd096906c7f793d5f76f848f13d",
+    "last_opened_utc": "2026-10-28T14:26:31.442034+00:00",
+    "last_updated_epoch": 1793197593.164875,
+    "origin_node": "DELL_VOIDSPACE",
+    "sync_seq": 1,
+    "t5_t7_digest": "c39199b9f5e69c0de2fd0ac42a9791a5839b9a7d7fea07798bf374482f10b45d",
+    "terminal_opens": 26
+  },
+  "authority": "Michael Joseph Sandford (1121 ROOT / SOV-MS-001 / SurDemise \u2014 100% Sole Owner & Operator)",
+  "central_master_registry_sha256": "92409c384315efa9d8bd107327c22f47640e6799c50c8a38c8a0b1d589d403b0",
+  "event_id": "SYNC-DELL_VOIDSPACE-1793197593176",
+  "familiar_drives": 8,
+  "hmac_sha256": "0984d8683aaf240b21de8f5fe33c99a4ff7292ef8f9765d8e2399285b934f6e4",
+  "iso_sha256": "648967ccbed0cd46c21d7868ea9fc0c3fa8b4fd096906c7f793d5f76f848f13d",
+  "last_updated_epoch": 1793197593.164875,
+  "master_seal": "1121110710060318",
+  "source_node": "DELL_VOIDSPACE",
+  "spec_id": "SPEC-ANX-DELL-TERMUX-UNIFIED-SYNC-2026",
+  "sync_seq": 1,
+  "t5_t7_digest": "c39199b9f5e69c0de2fd0ac42a9791a5839b9a7d7fea07798bf374482f10b45d"
+}
