@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "title": "Historical-Critical Study of Biblical and Classical Texts",
+  "scope": "Ancient Near Eastern and Greco-Roman composition through medieval preservation and transmission",
+  "method": {
+    "principle": "Interpret texts in their linguistic, literary, material, political, and social contexts; distinguish historical reconstruction from later theological reception.",
+    "methods": [
+      {"id":"PHILOLOGY","name":"Philology and translation history","purpose":"Track language, idiom, textual variants, and semantic change across Hebrew, Aramaic, Greek, Syriac, Coptic, and Latin."},
+      {"id":"SOURCE_FORM_REDACTION","name":"Source, form, and redaction criticism","purpose":"Analyze literary sources, genres, oral traditions, editorial shaping, and community settings."},
+      {"id":"ARCHAEOLOGY_EPIGRAPHY","name":"Archaeology and epigraphy","purpose":"Compare textual claims with material culture, inscriptions, coins, papyri, ostraca, and architecture."},
+      {"id":"CODICOLOGY_PALEOGRAPHY","name":"Codicology and paleography","purpose":"Study manuscript construction, scripts, scribal hands, dating, and reuse; combine methods cautiously."},
+      {"id":"TEXTUAL_CRITICISM","name":"Textual criticism","purpose":"Compare witnesses and reconstruct transmission histories without assuming one manuscript represents every earlier reading."}
+    ],
+    "limits": ["Ancient evidence is fragmentary and often partisan.","Convergence increases confidence but does not eliminate uncertainty.","A manuscript's date is not automatically the date of the work it transmits.","Textual integrity does not establish the truth of every narrated event."]
+  },
+  "periods": [
+    {"id":"ANE","period":"Ancient Near East","date_range":"second to first millennia BCE","topics":["Exodus traditions and New Kingdom Egypt","Merneptah Stele and earliest extra-biblical Israel reference","Mesopotamian law collections and treaty forms","Assyrian royal inscriptions and the kingdoms of Israel and Judah","Babylonian conquest and Judean exile","Second Isaiah and Persian imperial context"]},
+    {"id":"SECOND_TEMPLE","period":"Second Temple Judaism","date_range":"c. 516 BCE-70 CE","topics":["Qumran manuscripts and textual plurality","Proto-Masoretic, Septuagint-related, and Samaritan textual traditions","Jewish groups and diverse scriptural collections","Roman rule and the destruction of the Second Temple"]},
+    {"id":"EARLY_CHRISTIAN","period":"Early Christianity","date_range":"first-fourth centuries CE","topics":["Synoptic relationships and the hypothetical Q source","Gospel composition and Roman Judean context","Pauline and Gospel manuscript transmission","Non-canonical Christian literature","Formation and regional recognition of the New Testament collection","Nicaea, Constantinople, Ephesus, and Chalcedon"]},
+    {"id":"MEDIEVAL","period":"Medieval preservation and transmission","date_range":"sixth-fifteenth centuries CE","topics":["Latin monastic scriptoria and manuscript reuse","Caroline minuscule","Byzantine Greek minuscule","Abbasid translation movement and Syriac-Arabic scholarship","Toledo and Norman Sicily translation networks"]}
+  ],
+  "case_studies": [
+    {"id":"EXODUS","title":"Exodus and cultural memory","anchors":["New Kingdom Egypt","Song of the Sea","Mesopotamian law collections","Hittite treaties","Merneptah Stele"],"historical_question":"How did traditions of departure, liberation, and covenant develop into a foundational account of Israel's origins?","caution":"The Merneptah Stele attests a people called Israel in Canaan around 1208 BCE; it does not independently verify the biblical Exodus narrative."},
+    {"id":"KINGS","title":"Kings and imperial records","anchors":["Kurkh Monolith","Black Obelisk","Taylor Prism","Babylonian Chronicles","Assyrian eponym chronology"],"historical_question":"How do biblical evaluations of monarchs compare with Assyrian and Babylonian political records?","caution":"Royal inscriptions are ideological sources. Corroboration of a campaign or tribute does not mean both sources describe its outcome neutrally."},
+    {"id":"ISAIAH_40_55","title":"Second Isaiah and Persian policy","anchors":["Isaiah 40-55","Cyrus Cylinder","Babylonian-Persian transition"],"historical_question":"How do the chapters address Judean displacement and the emergence of Persian rule?","caution":"The Cyrus Cylinder is a Babylonian royal inscription and is not a direct decree naming Judean returnees."},
+    {"id":"QUMRAN","title":"Dead Sea Scrolls and textual plurality","anchors":["Qumran manuscripts","Masada","Bar Kokhba caves","Septuagint","Samaritan Pentateuch"],"historical_question":"What do pre-70 CE manuscript witnesses show about the plurality and later stabilization of Jewish scriptural texts?","caution":"The Qumran corpus is not simply a library representing every Jewish group; attribution of particular manuscripts to named sects remains debated."},
+    {"id":"GOSPELS","title":"Gospel composition and literary relationships","anchors":["Mark","Matthew","Luke","John","Josephus","Tacitus","Galilean archaeology"],"historical_question":"How did early Gospel authors reuse traditions and earlier writings within first-century Jewish and Roman settings?","caution":"Markan priority is widely held; Q is a scholarly hypothesis, not an extant manuscript. Dates and models of composition remain debated."},
+    {"id":"CANON","title":"New Testament canon formation","anchors":["P46","P52","Codex Vaticanus","Codex Sinaiticus","Athanasius Festal Letter 367","Hippo","Carthage"],"historical_question":"How did collections of Christian writings gain authority across regions and communities?","caution":"Canon formation was gradual and regionally uneven; councils did not create a universally accepted list in one single act."},
+    {"id":"COUNCILS","title":"Late antique doctrinal councils","anchors":["Nicaea 325","Constantinople 381","Ephesus 431","Chalcedon 451"],"historical_question":"How did imperial institutions, episcopal rivalry, theological vocabulary, and local church politics shape conciliar definitions?","caution":"Council acts and later ecclesial histories have distinct transmission histories; avoid treating all surviving records as verbatim stenography."},
+    {"id":"TRANSMISSION","title":"Medieval cross-cultural transmission","anchors":["Vivarium","Bobbio","St Gall","Monte Cassino","St Catherine's","Constantinople","Baghdad","Toledo","Norman Sicily"],"historical_question":"How did scribes, translators, libraries, and scholarly networks preserve and transform biblical and classical learning?","caution":"Transmission was not a simple one-way rescue narrative; texts were selected, revised, translated, excerpted, and sometimes lost."}
+  ],
+  "chronology": [
+    {"date":"c. 1208 BCE","event":"Merneptah Stele refers to Israel in Canaan.","confidence":"high"},
+    {"date":"853 BCE","event":"Battle of Qarqar; Kurkh Monolith names Ahab among the coalition rulers.","confidence":"high"},
+    {"date":"701 BCE","event":"Sennacherib's campaign against Judah; Assyrian sources describe Hezekiah's tribute and Jerusalem's confinement.","confidence":"high"},
+    {"date":"597 BCE","event":"Babylonian capture of Jerusalem and deportation of Jehoiachin.","confidence":"high"},
+    {"date":"586 BCE","event":"Destruction of Jerusalem and the First Temple in standard historical chronology.","confidence":"high"},
+    {"date":"70 CE","event":"Roman destruction of the Second Temple.","confidence":"high"},
+    {"date":"c. 200 CE","event":"Mishnah redaction conventionally associated with Judah ha-Nasi.","confidence":"moderate"},
+    {"date":"325 CE","event":"Council of Nicaea.","confidence":"high"},
+    {"date":"367 CE","event":"Athanasius's Festal Letter lists the 27 New Testament books.","confidence":"high"},
+    {"date":"381 CE","event":"Council of Constantinople.","confidence":"high"},
+    {"date":"431 CE","event":"Council of Ephesus.","confidence":"high"},
+    {"date":"451 CE","event":"Council of Chalcedon.","confidence":"high"},
+    {"date":"ninth century CE","event":"Greek minuscule script becomes important in Byzantine manuscript production.","confidence":"high"},
+    {"date":"eighth-tenth centuries CE","event":"Major Abbasid-era translation and scholarly activity in Baghdad and connected centers.","confidence":"high"},
+    {"date":"twelfth century CE","event":"Major Arabic-to-Latin and Greek-to-Latin translation activity in Iberia and Sicily.","confidence":"high"}
+  ],
+  "bibliography_starters": [
+    {"author":"Emanuel Tov","title":"Textual Criticism of the Hebrew Bible","type":"modern scholarly reference"},
+    {"author":"James C. VanderKam","title":"The Dead Sea Scrolls Today","type":"modern scholarly introduction"},
+    {"author":"Bruce M. Metzger and Bart D. Ehrman","title":"The Text of the New Testament: Its Transmission, Corruption, and Restoration","type":"modern scholarly reference"},
+    {"author":"Harry Y. Gamble","title":"Books and Readers in the Early Church","type":"modern scholarly study"},
+    {"author":"Sebastian P. Brock","title":"An Introduction to Syriac Studies","type":"modern scholarly introduction"},
+    {"author":"Dimitri Gutas","title":"Greek Thought, Arabic Culture","type":"modern scholarly study"},
+    {"author":"David C. Lindberg","title":"The Beginnings of Western Science","type":"modern scholarly study"},
+    {"author":"Primary witnesses","title":"Merneptah Stele; Kurkh Monolith; Black Obelisk; Taylor Prism; Babylonian Chronicles; Cyrus Cylinder; Dead Sea Scrolls; Codex Sinaiticus; Codex Vaticanus","type":"primary-source corpus"}
+  ]
+}
